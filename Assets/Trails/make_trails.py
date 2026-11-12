@@ -4,7 +4,7 @@
 #   T_Trail2_<Name>.png   512x128 trail textures (X = along the trail, Y = across the width, tile in X)
 #   T_TrailFX_<Name>.png  128x128 particle sprites
 #   trails_spec.json      every trail's layers + particles (the Studio template builder reads this)
-#   Renders/Render_Trail_<Id>.png   512x512 transparent: the same swoosh for every trail, drawn with that
+#   <repo>/Renders/Trails/Render_Trail_<Id>.png   512x512 transparent: the same swoosh for every trail, drawn with that
 #                                   trail's own textures, colours and particles
 import json
 import math
@@ -17,6 +17,7 @@ from PIL import Image, ImageDraw, ImageFilter
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 VFX = os.path.join(OUT, "..", "Treadmill_Themes", "VFX")
+RENDERS = os.path.join(OUT, "..", "..", "Renders", "Trails")   # all renders live in the top-level Renders folder
 W, H, SS = 512, 128, 2          # texture size, supersample
 TW, TH = W * SS, H * SS
 
@@ -562,8 +563,8 @@ def render_trail(tid, spec, geo, slots):
     base = Image.new("RGBA", (RS, RS), (0, 0, 0, 0))
     base.alpha_composite(shadow, (0, 10))
     img = Image.alpha_composite(base, img)
-    os.makedirs(os.path.join(OUT, "Renders"), exist_ok=True)
-    down(img, (512, 512)).save(os.path.join(OUT, "Renders", "Render_Trail_%s.png" % tid))
+    os.makedirs(RENDERS, exist_ok=True)
+    down(img, (512, 512)).save(os.path.join(RENDERS, "Render_Trail_%s.png" % tid))
 
 
 if __name__ == "__main__":
