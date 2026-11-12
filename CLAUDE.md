@@ -98,6 +98,7 @@ Toys run through the existing golf base code (stands, placing, income loop, coll
 - **Animations:** presents pop in (scale 0.02x → 1x, Back Out, 0.45s, nameplate added after) and shrink out on despawn (Back In, 0.35s); stolen ones vanish instantly.
 - **Nameplate** `PresentPlate`: the world-sized toy nameplate with lines Mutation / despawn countdown (`TimeLabel`) / Rarity / "Present".
 - **Prompts** use `Style = Custom` so `NpcShopsController` draws them like the shop/place prompts (hold ring).
+- **Mobile tap fix (2026-11-12, not playtested on a phone):** Roblox never handles touch for `Custom` prompts; `NpcShopsController` draws a BillboardGui with a `TouchButton` that calls `prompt:InputHoldBegin/End()`. That BillboardGui had `Active = false` (default), so its button never got taps and **no custom prompt worked on mobile**. Now `bb.Active = true`; the hold ends when that finger/mouse lifts (even off the button) or the prompt hides; direct-tap prompts (shops, place/pick up/steal toy) are debounced 0.4s because the `MobileShopPrompt` hitbox also catches the tap. Any new BillboardGui with buttons needs `Active = true`.
 
 ### Stealing, runs and the present inventory
 
