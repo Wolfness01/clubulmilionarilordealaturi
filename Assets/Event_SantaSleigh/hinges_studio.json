@@ -1,0 +1,194 @@
+{
+ "Santa_ArmL": {
+  "part": "Santa_ArmL",
+  "offset": [
+   -0.102,
+   0.591,
+   0.822
+  ]
+ },
+ "Santa_ArmL_Hand": {
+  "part": "Santa_ArmL",
+  "offset": [
+   0.268,
+   -0.539,
+   -1.078
+  ]
+ },
+ "Santa_ArmR": {
+  "part": "Santa_ArmR",
+  "offset": [
+   0.102,
+   0.591,
+   0.822
+  ]
+ },
+ "Santa_ArmR_Hand": {
+  "part": "Santa_ArmR",
+  "offset": [
+   -0.268,
+   -0.539,
+   -1.078
+  ]
+ },
+ "Reindeer1_LegFL": {
+  "part": "Reindeer1_LegFL",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer1_LegFR": {
+  "part": "Reindeer1_LegFR",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer1_LegBL": {
+  "part": "Reindeer1_LegBL",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer1_LegBR": {
+  "part": "Reindeer1_LegBR",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer1_Body_Collar": {
+  "part": "Reindeer1_Body",
+  "offset": [
+   0.0,
+   -0.693,
+   -1.143
+  ]
+ },
+ "Reindeer2_LegFL": {
+  "part": "Reindeer2_LegFL",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer2_LegFR": {
+  "part": "Reindeer2_LegFR",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer2_LegBL": {
+  "part": "Reindeer2_LegBL",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer2_LegBR": {
+  "part": "Reindeer2_LegBR",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer2_Body_Collar": {
+  "part": "Reindeer2_Body",
+  "offset": [
+   -0.0,
+   -0.693,
+   -1.143
+  ]
+ },
+ "Reindeer3_LegFL": {
+  "part": "Reindeer3_LegFL",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer3_LegFR": {
+  "part": "Reindeer3_LegFR",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer3_LegBL": {
+  "part": "Reindeer3_LegBL",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer3_LegBR": {
+  "part": "Reindeer3_LegBR",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer3_Body_Collar": {
+  "part": "Reindeer3_Body",
+  "offset": [
+   0.0,
+   -0.693,
+   -1.143
+  ]
+ },
+ "Reindeer4_LegFL": {
+  "part": "Reindeer4_LegFL",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer4_LegFR": {
+  "part": "Reindeer4_LegFR",
+  "offset": [
+   -0.0,
+   1.444,
+   0.045
+  ]
+ },
+ "Reindeer4_LegBL": {
+  "part": "Reindeer4_LegBL",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer4_LegBR": {
+  "part": "Reindeer4_LegBR",
+  "offset": [
+   -0.0,
+   1.436,
+   0.02
+  ]
+ },
+ "Reindeer4_Body_Collar": {
+  "part": "Reindeer4_Body",
+  "offset": [
+   -0.0,
+   -0.693,
+   -1.143
+  ]
+ }
+}

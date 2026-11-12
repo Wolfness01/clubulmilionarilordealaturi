@@ -1,0 +1,20 @@
+# Archives (Renders/ folder is already tracked)
+*.rar
+*.zip
+
+# Personal Claude Code settings and MCP paths (each person has their own)
+.claude/settings.local.json
+.mcp.json
+
+# Blender autosave / backup files
+*.blend1
+*.blend2
+
+# Python cache from build scripts
+__pycache__/
+*.pyc
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
