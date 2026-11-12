@@ -456,20 +456,20 @@ If Cosmic at 500T feels too slow without 100K and 300K tiers, either add two lat
 
 ## Trails
 
-Cosmetic only (no Speed, Luck or cash effect). 10 trails (2026-11-10): 6 for cash, 1 Rebirth 10 reward, 3 Robux only. Cash prices are a proposal, spread over the whole run so there is always a next trail to save for (each step ~20-40×); they sit below the treadmill at the same stage so trails never block progression. Robux prices are a proposal too.
+Cosmetic only (no Speed, Luck or cash effect). 10 trails (2026-11-10; looks reworked 2026-11-12, each trail starts at the back of the equipment you ride, see CLAUDE.md "Trails"): 6 for cash, 1 Rebirth 10 reward, 3 Robux only. Cash prices are a proposal, spread over the whole run so there is always a next trail to save for (each step ~20-40×); they sit below the treadmill at the same stage so trails never block progression. Robux prices are a proposal too.
 
 | # | Trail | Unlock | Price | Look |
 | ---: | --- | --- | ---: | --- |
-| 1 | Snow Dust | Cash | 25K | Soft white-to-ice band, snow flecks, a few snowflakes |
-| 2 | Candy Cane | Cash | 500K | Red/white striped ribbon, peppermints dropping, sparkles |
-| 3 | Frost Bite | Cash | 10M | Icy band with ice shards, snowflakes, glints, frost mist |
-| 4 | Christmas Lights | Cash | 250M | A string of red/gold/green/blue bulbs, glowing light dots |
-| 5 | Aurora | Cash | 5B | Tall green-cyan-purple northern-lights band + bright core, glowing wisps |
-| 6 | Golden Ribbon | Cash | 100B | Shiny gold gift ribbon, coins dropping, gold glints |
-| 7 | Starfall | Rebirth 10 | Free at Rebirth 10 | Rainbow starlight band + white core, rainbow stars, shooting stars |
-| 8 | Present Parade | Robux | 99 R$ | Red-gold-green band, wrapped presents popping out behind you, confetti |
-| 9 | Blizzard | Robux | 199 R$ | Wide wind streaks + mist, swirling snowflakes and snow, gusts |
-| 10 | Frostfire | Robux | 349 R$ | Blue ice-fire band with an orange inner flame, blue flames, embers, ice flakes |
+| 1 | Snow Dust | Cash | 25K | A glittering blue-white snow path, snowflakes, snow puffs, twinkles |
+| 2 | Candy Cane | Cash | 500K | Red/white candy stripes with white piping, peppermint swirls and sweets flying up |
+| 3 | Frost Bite | Cash | 10M | Cracked ice path with a jagged edge, ice shards flying up, snowflakes, frost mist |
+| 4 | Christmas Lights | Cash | 250M | Two light strings with red/gold/green/blue bulbs, glowing colour dots |
+| 5 | Aurora | Cash | 5B | Wide green-cyan-purple northern-lights rays + a standing curtain, rising wisps |
+| 6 | Golden Ribbon | Cash | 100B | Shiny gold satin ribbon with light flashes, coins thrown up, gold glints |
+| 7 | Starfall | Rebirth 10 | Free at Rebirth 10 | Rainbow road with white stars + a bright core, gold/pink/blue stars |
+| 8 | Present Parade | Robux | 99 R$ | Red wrapping paper with a gold ribbon, wrapped presents and confetti popping out |
+| 9 | Blizzard | Robux | 199 R$ | The widest: wind streaks over blue haze + a standing gale, a storm of snowflakes and gusts |
+| 10 | Frostfire | Robux | 349 R$ | Blue ice flames with an orange inner flame + a standing blaze, blue fire, embers |
 
 ## Income Examples
 
