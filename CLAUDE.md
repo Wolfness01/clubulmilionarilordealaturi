@@ -6,6 +6,10 @@ Related docs (read them when the task touches their area):
 - Economy numbers: @EconomyDesign.md
 - Blender / 3D asset rules: @BLENDER.md
 
+## Shared repo (two people)
+
+This folder is a git repo shared by two people: `https://github.com/Wolfness01/clubulmilionarilordealaturi` (private, branch `main`). Before starting work, `git pull`; after changing docs or assets, commit with a short message and `git push`. If a pull reports a conflict (usually in this file), merge both versions, keeping both people's notes. `.mcp.json` and `.claude/settings.local.json` are per person and not tracked. The Roblox place itself is shared through Studio Team Create, not git.
+
 ## Project Overview
 
 **Steal a Present!** — a Roblox experience with a snow/Christmas theme. Players run into guarded plots, steal wrapped presents, and escape before the plot's enemy catches them. Stolen presents are placed on the player's personal plot, hatch (unwrap) after a timer, then the player opens them (later with a CS2-style roulette) to reveal a toy. Toys sit on the plot and generate $/second passive income.
