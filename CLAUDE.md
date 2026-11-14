@@ -219,6 +219,15 @@ Hourly rhythm (UTC clock, same on every server): **:00 Santa** (own system, `San
 - **Tuning:** `PresentData.Roulette` (`Cards`, `WinnerIndex`, `SpinSeconds`, `EasePower`, `RevealSeconds`, `MaxSeconds`). Rarity colours are a local table in `RouletteClient`.
 - Only the opener sees it. A second opening while one plays ends the first at once (its toy is placed).
 
+### Spin wheel animation v2 (2026-11-14, issue 27, **not playtested, sounds not listened to**)
+
+`StarterGui."Spin Wheel UI".SpinWheelUIController` (old version: `ServerStorage.Backups."SpinWheel_2026-11-14"`). The wheel images, layout and prizes are unchanged; only the spin and the reveal were remade. Tuning in the `FX` table at the top of the script.
+- **Timing:** the whole spin lasts `SpinnerConfig.UI_SPINNING_DURATION` (**6.5s**, was 4.6): wind-up 0.45 + spin 5.7 + settle 0.35. The server grants the prize after the same delay (`SpinnerServerHandler` `REWARD_GRANT_DELAY`), so change the length only there. The "Spin (n)" count is frozen during the spin so a "+2 Spins" prize can't show early.
+- **Spin:** driven per frame (time-based, not a tween): the wheel pulls back 24° and shrinks a little, launches, slows on `1-(1-u)^3.2` (the last slice takes ~1-2s), overshoots 3° and rocks back. A tick + arrow flick at every slice line (pitch and volume follow the speed). Below 150°/s the finale starts: backdrop darker, wheel pulses on each tick, quiet heartbeat (`Pop` at half pitch, `HeartbeatEnabled`).
+- **Near miss:** the wheel no longer stops in the slice centre. 45% of spins stop 34-43% of a slice away from the centre, on the side of a rarer neighbour (just before its line, or just past it); the rest land within ±30%. The prize is still the server's roll (200k simulated landings, 0 wrong).
+- **Landing:** pop, ring burst in the tier colour (`SpinnerConfig.TierColors`), wheel bump, the winning slice's icon + texts pulse, a short beat (0.3s Common … 0.7s Mythic), then the reward popup (`SpinAsset.RewardGUI` template: card pops in, rays tinted by tier, flash, confetti 18-70 pieces, stays 1.7-3.6s by tier; `WOOW` on Legendary / Mythic). A new spin can start while the popup is up (it replaces it).
+- All motion uses scale sizes (`setScaled` scales an object around its centre without a UIScale), so it follows the existing layout on every screen.
+
 ### Present models
 
 - `ServerStorage.Presents.<Rarity>.<Default|Gold|Emerald|Diamond>`: 10 rarity presents from `Assets/Presents/` (sizes grow with rarity), 40 prebuilt variants. Wrap = textured MeshPart `Wrap`; mutated variants add a `SurfaceAppearance` (ColorMap = the wrap texture, `Color` tint Gold (255,215,90) / Emerald (70,255,130) / Diamond (150,215,255)), recolour the `Ribbon` (Gold SmoothPlastic, Emerald Foil, Diamond Ice) and carry the golf mutation particles on an invisible `MutationVFX` part. Pivots were reset after import.
