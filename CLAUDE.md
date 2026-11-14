@@ -24,7 +24,7 @@ This place is a **duplicate of Brainrot Golf**. The Studio place still contains 
 |---|---|---|
 | Toys (96) | All built and in Studio, 4 mutation variants each, golf mutation VFX, nameplates, base incomes | `Workspace.Toys` (showcase), `ServerStorage.Brainrots.Toys` (templates), `Shared.ToyData`, `Shared.ToyEconomy` |
 | Toys on your base | Placed, earn $/s, upgrade, offline cash, saved, sold | Golf pipeline via the **toy bridge** (see below) |
-| Timed events | Blizzard (:30-:40, 2x mutation chance on plot presents, 2x presents per plot, snowstorm) and Night (:15 and :45 for 1 min, 5x unwrap speed, dark); announcement + countdown chip (**not playtested**) | `Shared.EventData`, `EventService`, `EventClient`, `StealService` (see "Timed events") |
+| Timed events | Blizzard (:30-:40, 2x mutation chance on plot presents, 2x presents per plot, snowstorm) and Night (:10, :20, :45, :55 for 1 min, 5x unwrap speed, dark); announcement + countdown chip (**not playtested**) | `Shared.EventData`, `EventService`, `EventClient`, `StealService` (see "Timed events") |
 | New-player tutorial | Arrow + card guide: steal on Plot 1 → safe zone → place → wait → open → collect → upgrade → treadmill; new players only, `/tutorial` to test (**not playtested**) | `StealTutorialService`, `StealTutorialClient` (see "New-player tutorial") |
 | Presents on NPC plots | 12 plots always hold 8 presents each (16 during Blizzard), golf rarity + mutation rolls, despawn timers, pop-in/shrink animations, nameplates with despawn countdown | `ServerScriptService.StealService`, `Shared.PresentData` |
 | Stealing | Hold E (0.5s), one steal per run; the present is pending until you reach the safe zone (main island), then secured + saved; caught / died / left = lost | `StealService` (see "Enemy chase") |
@@ -138,7 +138,7 @@ Built 2026-11-11 at the user's request (a first scripted version had been remove
 
 ### Timed events: Blizzard and Night (built 2026-11-11, **not playtested**)
 
-Hourly rhythm (UTC clock, same on every server): **:00 Santa** (own system, `SantaEventData`), **:15 Night** 1 min, **:30 Blizzard** until :40, **:45 Night** 1 min.
+Hourly rhythm (UTC clock, same on every server): **:00 Santa** (own system, `SantaEventData`), **Night** 1 min at **:10, :20, :45, :55** (4x per hour, user 2026-11-14; was :15 and :45), **:30 Blizzard** until :40.
 - **Config** `Shared.EventData`: `Events.<Id>` (`DisplayName`, `Emoji`, `Duration`, `Effects`, `Tagline`, `Perks`, `Chip`, `ColorA/B`, `Ambience`), `Schedule` (`{Minute, Event}`), `ScheduleEnabled`, looks `EventData.Blizzard` / `EventData.Night`. `EventData.Active()` → id, def, seconds left; `EventData.Effect(name)` → multiplier now (1 = no event). A new event = a new entry in `Events` + `Schedule`.
 - **Server** `ServerScriptService.EventService`: `_G.GameEventStart(id, seconds?)`, `_G.GameEventStop()`; state = Workspace attributes `ActiveEvent`, `ActiveEventStartedAt`, `ActiveEventEndsAt` (`GetServerTimeNow`). The scheduler starts an event when its window is entered; a server that boots inside a window joins it for the time left. One event at a time (a new one replaces the running one).
 - **Blizzard** (`Effects = { MutationLuck = 2, PresentSpawns = 2 }`), all in `StealService` (marked `EVENT`):
@@ -501,7 +501,7 @@ IP rule: **no Grinch, Frosty, or Rudolph** by name or likeness (trademarked). Us
 | Rebirth | **Wired (checked 2026-11-10):** `RebirthService` (Remotes.Rebirth_Request) checks Speed (`leaderstats.Power` / `Strength`) against `EconomyConfig.Rebirth` (1K … 30B), resets only Speed (money, toys, items kept), saves `RebirthLevel`, max 10. Cash x(level+1) applied to live income (`PlotIncomeService`) and offline income via `PlayerData.GetMoneyMultiplier`; Rebirth 10 unlocks the Starfall trail (`ShopPurchaseService.grantSpecialUnlocks` on `RebirthLevel` change). `RebirthClient` shows level, money multipliers, Speed bar, hint "Resets your Speed. Money & toys stay!". Skip Rebirth: 10 live Developer Products (see "ROBUX"). Open: late rebirths are very slow (see EconomyDesign "Rebirth review") |
 | Spin wheel | Built (golf LuckyWheel): prizes in `SpinAsset.SpinnerReward`, free tickets (VIP x2), spin packs R$49 / R$199 live |
 | Friend boost | Planned; old values are being located |
-| Events | Santa (:00), Night (:15, :45), Blizzard (:30-:40) built (see "Timed events", "Flying Santa event") |
+| Events | Santa (:00), Night (:10, :20, :45, :55), Blizzard (:30-:40) built (see "Timed events", "Flying Santa event") |
 | Mutations | Only Default, Gold (x2), Emerald (x4), Diamond (x16); no event mutations (see `EconomyDesign.md`) |
 | Toys | 96-toy roster final in `EconomyDesign.md`. All 96 in Studio (91 Blender builds + 5 textured golf brainrots, see the roster IP notes). Base incomes and display names live in `ReplicatedStorage.Shared.ToyData` (keyed by ToyId = model prefix); showcase models carry golf-style nameplates. Build scripts + FBX in `Assets/<Rarity>/` (Uncommon still has `Toy_<Name>/` subfolders); shared helpers `Assets/_Shared/toy_lib.py`. In Studio: `Workspace.Toys.<Rarity>.<Toy name>` holds `<Id>_Default/Gold/Emerald/Diamond`, laid out on the `TEMP - TOYS <RARITY>` platforms |
 | Presents | 10 rarity models built; steal / carry / place / unwrap / open loop built (see above) |

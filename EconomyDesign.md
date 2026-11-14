@@ -184,7 +184,7 @@ Set 2026-11-09 (`ReplicatedStorage.Shared.PresentData`):
 | 15s | 30s | 50s | 1:30 | 3:00 | 5:00 | 10:00 | 18:00 | 33:00 | 1:00:00 |
 
 - When the timer ends the present waits ("Ready to open!") until the owner opens it. Opening gives a toy of the **present's rarity** (the roulette, when built, can use the drop table below).
-- Skip options: **Instant Unwrap with Robux (built)**; **watch an ad = 2x unwrap speed (built 2026-11-10)**; **Night event = 5x unwrap speed for 1 minute, twice an hour (built 2026-11-11, see Events)**.
+- Skip options: **Instant Unwrap with Robux (built)**; **watch an ad = 2x unwrap speed (built 2026-11-10)**; **Night event = 5x unwrap speed for 1 minute, 4 times an hour (built 2026-11-11, see Events)**.
 - **Ad unwrap:** after placing a **Rare or better** present, a small card slides in on the right ("2x Unwrap Speed", the present's name, a "Watch Ad" button, X to close; hides itself after 12s). It only shows when Roblox has a rewarded video ad ready. Watching the whole ad halves that present's remaining time, once per present. The ad reward is the Developer Product "2x Unwrap Speed (Ad Reward)" (3730244470, R$9, never sold for Robux in-game; `PresentData.AdUnwrap.ProductId`); in Studio the ad is simulated.
 - Unwrapping presents are saved with their end time and keep counting offline (2026-11-10).
 - Hatching presents can be stolen by other players with Robux (built 2026-11-10): same price as stealing a toy of that rarity + mutation (`StealConfig`, lowered ~half 2026-11-10; Default/Gold/Emerald/Diamond): Uncommon 9/12/15/25, Rare 25/29/35/75, Epic 49/59/75/149, Legendary 99/119/149/299, Mythic 175/199/249/499, Godly 299/349/425/899, Secret 499/599/725/1499, Divine 749/899/1099/2249, Celestial 1249/1499/1825/3749, Ancient 1649/1999/2399/4999. Special present R$499. Toys on stands cost the same; Special toys: Reindeer Plush 175, Golden Jingle Bell 299, Gingerbread House 499, Mini Christmas Tree 749, Toy Santa 1649.
@@ -277,13 +277,15 @@ Built 2026-11-11 (`ReplicatedStorage.Shared.EventData`; Santa in `SantaEventData
 | Minute | Event | Length | What it gives |
 |---|---|---:|---|
 | :00 | Flying Santa | ~1-1.5 min flight | 3 Santa's Gifts (Special presents) dropped on 3 random plots |
-| :15 | Night | 1 min | 5x unwrap speed (1 minute = 5 minutes of unwrapping); the world goes dark |
+| :10 | Night | 1 min | 5x unwrap speed (1 minute = 5 minutes of unwrapping); the world goes dark |
+| :20 | Night | 1 min | 5x unwrap speed |
 | :30 | Blizzard | 10 min (until :40) | 2x mutation chance on presents that appear on plots, 2x presents per plot (16); snowstorm everywhere |
 | :45 | Night | 1 min | 5x unwrap speed |
+| :55 | Night | 1 min | 5x unwrap speed |
 
 **Blizzard mutation odds** = the base chart × 2 (same numbers as the "Snowboard: +100% (x2)" chart under Luck), rolled when the present appears on a plot. Example Uncommon: 73% Default / 15% Gold / 10% Emerald / 2% Diamond instead of 86.5 / 7.5 / 5 / 1. The player's own Luck still rolls when the present is opened, on top of that (upward only), so a Blizzard present opened with a Snowboard ends close to the x4 odds. Presents won on the spin wheel during a Blizzard get the 2x too; Santa's Gifts never mutate.
 
-**Night maths:** each Night saves 4 minutes on every present that is unwrapping (8 minutes per hour). Any present with 5:00 or less left when a Night starts finishes during it (a fresh Godly or anything below); an Ancient (1 h) loses 4 minutes. Stacks with the ad boost (the halved time runs 5x faster) and Instant Unwrap.
+**Night maths:** each Night saves 4 minutes on every present that is unwrapping (16 minutes per hour, 4 Nights). Any present with 5:00 or less left when a Night starts finishes during it (a fresh Godly or anything below); an Ancient (1 h) loses 4 minutes. Stacks with the ad boost (the halved time runs 5x faster) and Instant Unwrap.
 
 Tuning: `EventData.Events.<Id>.Duration` / `Effects` (`MutationLuck`, `PresentSpawns`, `HatchSpeed`), `EventData.Schedule`. Test commands: `/blizzard [seconds]`, `/night [seconds]`, `/event stop`.
 
