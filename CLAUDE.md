@@ -225,6 +225,7 @@ Old HUD guis: `ServerStorage.Backups."HUD_2026-11-14"` (Money, Speed, both frien
 - `SidePanelClient` (LocalScript in the gui, tuning in `CONFIG`): live texts + icons bob/tilt + badges pulse. `Index.CategoryController` now sets `IndexFoundCount` (toys unlocked in any mutation) and `IndexTotalCount`.
 - Icons from the pack ("1st Outline 256px", group-owned): Blue Book `133970690915849`, Red Shopping Bag `124355743823353`, Rebirth `104371679032338`, Wheel `119409309845196`; Friend reuses `139170718201095`.
 - Not done: the "Pets" bar and Quests / daily round buttons of the reference (no such systems yet).
+- **v3 (same day, user: studs + arrange better):** previous look saved as `ServerStorage.Backups."SideButtons_2026-11-15_v2"`. Index and Shop faces carry a `Studs` frame: 3 rows of LEGO studs built from UI circles (`Side` shadow, `Top`, `Shine`; no image, so they scale on every screen), drawn under the texts. Rebirth / Wheel are centred under the bars (±0.22 around the bars' centre), the Friends bar is as wide as the bars, the bar icons are a bit bigger. A stud tile image was also drawn (`Assets/UI/make_stud_tile.py` → `T_UI_Stud.png`) but not uploaded: `Assets/UI` is not an approved upload folder.
 
 ### Money HUD count-up (2026-11-14, not playtested)
 
