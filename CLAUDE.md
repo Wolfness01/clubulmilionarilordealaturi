@@ -337,7 +337,7 @@ Treadmills replace the golf **weights 1:1** (user: "replicate the weight system"
 
 Same progression as Brainrot Golf; Speed = the golf Power (`leaderstats.Power`, player attribute `Strength`, `PlayerData.AddStrength`, saved, reset by rebirth).
 - **Two separate speeds (user, 2026-11-09):** trained Speed applies **only inside the NPC plots**; everywhere else (main island, bases, spawn, shops) everyone walks at `SpeedData.DefaultWalkSpeed` = 36 (golf 24 × 1.5, 2026-11-12).
-- `Shared.SpeedData`: all tuning values. **v3 (2026-11-14, issues 11 + 16, not playtested; v2 in `ServerStorage.Backups.SpeedData_2026-11-14`):** walk curve `WalkSpeedFor(speed) = min(36 + 16·log10(max(speed,1)), 180)` (first v3 try the same day: 14 / 160; user: a little faster at the top) (v2 was 16 + 11·log10, cap 120: at ~51 Speed you outran plots 1-4, and the plots were slower than the island); plot requirements `Plots[n].RequiredSpeed` from golf `EconomyConfig.PowerZones` with `RequiredSpeedOverride` for plots 2-5 (user: 50 for plot 3 was too easy): 1 / **100** / **500** / **2K** / **8K** / 33K / 225K / 1.05M / 3.6M / 10.5M / 30M / 250M (first v3 try 1 / 8 / 50 / 300 / 2.2K; v2 1 / 2 / 50 / 75 / 2.2K); `EnemyWalkSpeed(plot)` = walk speed at **that plot's** requirement × 0.98 (v2: the rarity's requirement × 0.95, × 1.05 on plots 2 and 4) → enemies 35.3 / 66.6 / 77.6 / 87.0 / 96.5 / 106.1 / 119.2 / 129.7 / 138.1 / 145.4 / 152.5 / 167.0; full table in EconomyDesign.md "Speed System". Plot zone settings; training tick (`TickSeconds` = golf 1.326s) and 2x settings.
+- `Shared.SpeedData`: all tuning values. **v3 (2026-11-14, issues 11 + 16, not playtested; v2 in `ServerStorage.Backups.SpeedData_2026-11-14`):** walk curve `WalkSpeedFor(speed) = min(36 + 18·log10(max(speed,1)), 200)` (same day: 14 / 160 → 16 / 180 → 18 / 200, user: faster at the top) (v2 was 16 + 11·log10, cap 120: at ~51 Speed you outran plots 1-4, and the plots were slower than the island); plot requirements `Plots[n].RequiredSpeed` from golf `EconomyConfig.PowerZones` with `RequiredSpeedOverride` for plots 2-5 (user: 50 for plot 3 was too easy): 1 / **100** / **500** / **2K** / **8K** / 33K / 225K / 1.05M / 3.6M / 10.5M / 30M / 250M (first v3 try 1 / 8 / 50 / 300 / 2.2K; v2 1 / 2 / 50 / 75 / 2.2K); `EnemyWalkSpeed(plot)` = walk speed at **that plot's** requirement × 0.98 (v2: the rarity's requirement × 0.95, × 1.05 on plots 2 and 4) → enemies 35.3 / 70.6 / 82.9 / 93.5 / 104.1 / 115.0 / 129.7 / 141.5 / 150.9 / 159.1 / 167.2 / 183.4; full table in EconomyDesign.md "Speed System". Plot zone settings; training tick (`TickSeconds` = golf 1.326s) and 2x settings.
 - `EnemyData` overwrites each enemy's `WalkSpeed` with `SpeedData.EnemyWalkSpeed(Plot)` and adds `RequiredSpeed` (matches the old hand-typed numbers; Snowman 53.8 vs 53.9 rounding).
 - `ServerScriptService.SpeedService` (replaces the golf `DefaultWalkSpeed` script, now disabled): every 0.25s sets each Humanoid's `WalkSpeed`: inside the plot zone (one box around every `Workspace.Plots.*.platforma plot` floor, built from the floor parts by `Zones`, since the plots grew on 2026-11-11: X −193.5..−27.5, Z 131..2693, gaps between plots included so a chase never slows down) the Speed curve, everywhere else `DefaultWalkSpeed` 24. Skips anchored (treadmill) and admin-frozen humanoids. Sets player attributes `InPlots`, `RealWalkSpeed`. With low Speed the plots are slower than the island (16 at 1 Speed); see the gentler-curve proposal if that feels bad.
 - **Treadmill training** (`TreadmillService`, golf weight training 1:1): while running, every 1.326s `SpeedPerTick × PlayerData.GetSwingPowerMultiplier` (x2 Speed pass, attribute `SwingPowerMultiplier`) × the 2x. Uses `Remotes.WeightTraining` with the golf messages, so the golf clients work as before: **`WeightPowerGainVfxClient`** ("+N Speed" popup flying into the Speed HUD, re-enabled) and **`WeightBoostPromptClient`** (purple clickable X2 button every 1-5s, 2.75s to click, next tick doubled; re-enabled). `TreadmillClient` plays the golf `Sounds.power` and fires `Remotes.WeightPowerSoundPlayed` on each tick. `ShopPurchaseService` still has the old golf weight-training code; it never starts (no weight tools), and it ignores claims it doesn't own.
@@ -414,17 +414,17 @@ Final assignments (confirmed by the user 2026-11-09). All 12 are modeled, rigged
 | Plot | Rarity | Enemy | `EnemyId` | Chase WalkSpeed (v3, 2026-11-14) |
 |---:|---|---|---|---:|
 | 1 | Uncommon | Gingerbread Man | `Gingerbread` | 35.3 |
-| 2 | Uncommon | Penguin Squad (5 penguins, locked formation) | `PenguinSquad` | 66.6 |
-| 3 | Rare | Evil Elf | `EvilElf` | 77.6 |
-| 4 | Rare | Nutcracker Soldier (cursed wooden toy, lever jaw, sabre) | `Nutcracker` | 87.0 |
-| 5 | Epic | Evil Skeleton (frosty, torn Santa hat, candy-cane scythe) | `EvilSkeleton` | 96.5 |
-| 6 | Legendary | Evil Snowman (bucket helmet, twig claws) | `EvilSnowman` | 106.1 |
-| 7 | Mythic | Ice Yeti | `IceYeti` | 119.2 |
-| 8 | Godly | Evil Polar Bear | `PolarBear` | 129.7 |
-| 9 | Secret | Krampus | `Krampus` | 138.1 |
-| 10 | Divine | Frost Bird ("opium bird" meme) | `FrostBird` | 145.4 |
-| 11 | Celestial | Evil Walrus (giant) | `Walrus` | 152.5 |
-| 12 | Ancient | Evil Santa (boss) | `Santa` | 167.0 |
+| 2 | Uncommon | Penguin Squad (5 penguins, locked formation) | `PenguinSquad` | 70.6 |
+| 3 | Rare | Evil Elf | `EvilElf` | 82.9 |
+| 4 | Rare | Nutcracker Soldier (cursed wooden toy, lever jaw, sabre) | `Nutcracker` | 93.5 |
+| 5 | Epic | Evil Skeleton (frosty, torn Santa hat, candy-cane scythe) | `EvilSkeleton` | 104.1 |
+| 6 | Legendary | Evil Snowman (bucket helmet, twig claws) | `EvilSnowman` | 115.0 |
+| 7 | Mythic | Ice Yeti | `IceYeti` | 129.7 |
+| 8 | Godly | Evil Polar Bear | `PolarBear` | 141.5 |
+| 9 | Secret | Krampus | `Krampus` | 150.9 |
+| 10 | Divine | Frost Bird ("opium bird" meme) | `FrostBird` | 159.1 |
+| 11 | Celestial | Evil Walrus (giant) | `Walrus` | 167.2 |
+| 12 | Ancient | Evil Santa (boss) | `Santa` | 183.4 |
 
 **Enemy size grows exponentially with plot (user, 2026-11-09):** height = `5 × 6^((plot−1)/11)` studs, each plot ~17.7% taller: Gingerbread 6.2, Penguins 5.9 (each), Evil Elf 7.8, Nutcracker 10.2, Evil Skeleton 12.0, Evil Snowman 14.1, Ice Yeti 13.3, Polar Bear 15.6, Krampus 18.4, Frost Bird 21.7, Walrus 25.5, Evil Santa 30.0. The user then asked for Gingerbread, Nutcracker, Snowman and Skeleton bigger (×1.25 on the curve) and the Elf a bit bigger (×1.12), so those five sit above the curve (Snowman is now taller than the Yeti). Done in Studio with `Model:ScaleTo` (HipHeight scales with it), feet kept on the same ground; the Penguin `Formation` slots in `EnemyData` were scaled by the same factor (×1.086). The Blender files are unchanged, so the hip heights noted below for Frost Bird and Walrus are the pre-scale values; re-scale after any re-import.
 
