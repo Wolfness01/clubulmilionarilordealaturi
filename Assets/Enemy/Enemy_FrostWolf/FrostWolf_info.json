@@ -1,0 +1,59 @@
+{
+ "enemy": "FrostWolf",
+ "total_tris": 1500,
+ "height": 4.2,
+ "size_blender": [
+  1.7,
+  7.088,
+  4.2
+ ],
+ "tris_per_part": {
+  "LowerTorso": 148,
+  "UpperTorso": 128,
+  "Head": 220,
+  "EyeGlow": 88,
+  "Jaw": 80,
+  "Tail1": 44,
+  "Tail2": 88,
+  "LeftUpperArm": 44,
+  "LeftLowerArm": 88,
+  "LeftHand": 44,
+  "LeftUpperLeg": 44,
+  "LeftLowerLeg": 88,
+  "LeftFoot": 44,
+  "RightUpperArm": 44,
+  "RightLowerArm": 88,
+  "RightHand": 44,
+  "RightUpperLeg": 44,
+  "RightLowerLeg": 88,
+  "RightFoot": 44
+ },
+ "bones": [
+  "Root",
+  "HumanoidRootNode",
+  "LowerTorso",
+  "UpperTorso",
+  "Head",
+  "Jaw",
+  "EyeGlow",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot",
+  "Tail1",
+  "Tail2"
+ ],
+ "notes": {
+  "EyeGlow": "Neon",
+  "rig": "quadruped on R15 names",
+  "pack": "clone 3-4x in Studio, squad like the Penguin Squad"
+ }
+}

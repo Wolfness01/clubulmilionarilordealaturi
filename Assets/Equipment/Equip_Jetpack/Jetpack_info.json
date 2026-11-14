@@ -1,0 +1,70 @@
+{
+ "item": "Jetpack",
+ "total_tris": 1584,
+ "size_blender": [
+  2.105,
+  1.772,
+  3.64
+ ],
+ "z_shift": 0.85,
+ "parts": {
+  "SM_Equip_Jetpack": {
+   "tris": 1472,
+   "size_blender": [
+    2.105,
+    1.772,
+    2.74
+   ],
+   "center_blender": [
+    0.0,
+    0.286,
+    2.27
+   ],
+   "center_studio": [
+    -0.0,
+    2.27,
+    0.286
+   ]
+  },
+  "SM_Equip_Jetpack_Flames": {
+   "tris": 112,
+   "size_blender": [
+    1.7,
+    0.6,
+    0.9
+   ],
+   "center_blender": [
+    0.0,
+    0.67,
+    0.45
+   ],
+   "center_studio": [
+    -0.0,
+    0.45,
+    0.67
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Back (weld to UpperTorso; pack front plate at the back of the torso)",
+  "back_contact_blender": [
+   0,
+   0.0,
+   1.45
+  ],
+  "nozzles_blender": [
+   [
+    0.55,
+    0.6699999999999999,
+    0.08000000000000007
+   ],
+   [
+    -0.55,
+    0.6699999999999999,
+    0.08000000000000007
+   ]
+  ],
+  "flames": "SM_Equip_Jetpack_Flames: Neon, scale on Y (Studio) while flying"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

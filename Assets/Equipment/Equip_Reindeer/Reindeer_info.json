@@ -1,0 +1,172 @@
+{
+ "item": "Reindeer",
+ "total_tris": 1844,
+ "size_blender": [
+  3.181,
+  5.703,
+  6.332
+ ],
+ "z_shift": -0.0,
+ "parts": {
+  "SM_Equip_Reindeer": {
+   "tris": 1140,
+   "size_blender": [
+    3.181,
+    5.703,
+    4.872
+   ],
+   "center_blender": [
+    0.0,
+    -0.669,
+    3.896
+   ],
+   "center_studio": [
+    -0.0,
+    3.896,
+    -0.669
+   ]
+  },
+  "SM_Equip_Reindeer_LegFL": {
+   "tris": 176,
+   "size_blender": [
+    0.5,
+    0.62,
+    2.075
+   ],
+   "center_blender": [
+    0.62,
+    -1.45,
+    1.038
+   ],
+   "center_studio": [
+    -0.62,
+    1.038,
+    -1.45
+   ]
+  },
+  "SM_Equip_Reindeer_LegFR": {
+   "tris": 176,
+   "size_blender": [
+    0.5,
+    0.62,
+    2.075
+   ],
+   "center_blender": [
+    -0.62,
+    -1.45,
+    1.038
+   ],
+   "center_studio": [
+    0.62,
+    1.038,
+    -1.45
+   ]
+  },
+  "SM_Equip_Reindeer_LegBL": {
+   "tris": 176,
+   "size_blender": [
+    0.5,
+    0.63,
+    2.075
+   ],
+   "center_blender": [
+    0.62,
+    1.435,
+    1.038
+   ],
+   "center_studio": [
+    -0.62,
+    1.038,
+    1.435
+   ]
+  },
+  "SM_Equip_Reindeer_LegBR": {
+   "tris": 176,
+   "size_blender": [
+    0.5,
+    0.63,
+    2.075
+   ],
+   "center_blender": [
+    -0.62,
+    1.435,
+    1.038
+   ],
+   "center_studio": [
+    0.62,
+    1.038,
+    1.435
+   ]
+  }
+ },
+ "hinges": {
+  "LegFL": {
+   "blender": [
+    0.62,
+    -1.45,
+    2.05
+   ],
+   "studio": [
+    -0.62,
+    2.05,
+    -1.45
+   ]
+  },
+  "LegFR": {
+   "blender": [
+    -0.62,
+    -1.45,
+    2.05
+   ],
+   "studio": [
+    0.62,
+    2.05,
+    -1.45
+   ]
+  },
+  "LegBL": {
+   "blender": [
+    0.62,
+    1.35,
+    2.05
+   ],
+   "studio": [
+    -0.62,
+    2.05,
+    1.35
+   ]
+  },
+  "LegBR": {
+   "blender": [
+    -0.62,
+    1.35,
+    2.05
+   ],
+   "studio": [
+    0.62,
+    2.05,
+    1.35
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider sits astride",
+  "seat_top_z": 3.05,
+  "rider_hips_y": 0.2,
+  "stirrups_z": 1.5,
+  "stirrups_x": 0.85,
+  "reins_hands_blender": [
+   [
+    0.3,
+    -0.55,
+    3.45
+   ],
+   [
+    -0.3,
+    -0.55,
+    3.45
+   ]
+  ]
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

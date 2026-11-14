@@ -1,0 +1,54 @@
+{
+ "enemy": "FrostZombie",
+ "total_tris": 1732,
+ "height": 7.125,
+ "size_blender": [
+  3.908,
+  1.594,
+  7.125
+ ],
+ "tris_per_part": {
+  "LowerTorso": 88,
+  "UpperTorso": 184,
+  "Head": 272,
+  "EyeGlow": 88,
+  "Jaw": 92,
+  "LeftUpperArm": 136,
+  "LeftLowerArm": 100,
+  "LeftHand": 176,
+  "RightUpperArm": 44,
+  "RightLowerArm": 88,
+  "RightHand": 176,
+  "LeftUpperLeg": 44,
+  "LeftLowerLeg": 44,
+  "LeftFoot": 44,
+  "RightUpperLeg": 44,
+  "RightLowerLeg": 56,
+  "RightFoot": 56
+ },
+ "bones": [
+  "Root",
+  "HumanoidRootNode",
+  "LowerTorso",
+  "UpperTorso",
+  "Head",
+  "Jaw",
+  "EyeGlow",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot"
+ ],
+ "notes": {
+  "EyeGlow": "Neon (cyan)",
+  "ice": "set the ICE colour parts to Ice / Glass in Studio if wanted"
+ }
+}

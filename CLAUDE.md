@@ -172,6 +172,29 @@ Hourly rhythm (UTC clock, same on every server): **:00 Santa** (own system, `San
 
 `ReplicatedFirst.LoadingScreen` (LocalScript, UI built in code, tuning in `CONFIG`) shows at once and removes the default Roblox screen. Animated: falling snow, bouncing/wobbling 🎁, pulsing title with a shimmering red-gold-green gradient, scrolling candy-cane progress bar, "Loading..." dots, rotating tips every 3s. **Reworked 2026-11-12 (user: UI images and terrain loaded very slowly, the screen didn't wait for them; not playtested):** v1 only preloaded the shop images and closed after 14s at most. Stages now: world (`game:IsLoaded`, 0-25%) → **map** (meshes + textures of `CONFIG.MapRoots` = Workspace `Insula main`, `Plots`, `SkyDecor`, snow, plus the Lighting `Sky` and `MaterialService`, 25-60%) → **menus** (every `StarterGui` child except `CONFIG.BackgroundGuis` = Index + unused starter pack, 60-82%) → **enemies** (`LateMapRoots`, 82-92%) → wait for the character (max 8s) + 1.2s so terrain and parts around the camera build behind the screen → Ready. Batch timeout 8s (a slow batch keeps loading in the background), screen capped at 40s, SKIP after 10s, minimum 2.2s. After the screen: `IconModels`, Index images and the showcase folders (`Toys`, `TreadmillShowcase`) in the background. Streaming is off in this place, so terrain arrives with `game:IsLoaded`; its visual build is what the settle wait covers. The bar always creeps toward the stage end so it never freezes. Sets `ClientCriticalImagePreloadComplete` / `ClientImagePreloadComplete` (nothing reads them). The old `StarterPlayerScripts.AssetPreloaderClient` is **disabled**: it waited 10s on the missing golf folder `ReplicatedStorage."Brainrots Blackedout"` (stuck on "Loading images... 0%").
 
+### New enemies + equipment (modeled 2026-11-14, NOT in Studio yet: issues 34 / 35)
+
+Built headless in Blender with `Assets/_Shared/gear_lib.py` (Builder boxes / profiles / cylinders, one palette texture, export, `<name>_info.json`, 1024² transparent orthographic shop render). Rebuild one with `blender --background --factory-startup --python <its build script>`. The user imports the FBX by hand; animations and sounds come after the import.
+- **Equipment** (`Assets/Equipment/Equip_<Name>/`, renders `Renders/Equipment/Render_<Name>.png`, all rest on z 0, face −Y):
+  - Reindeer (1.8K tris): mount, sit astride, dark nose (no Rudolph). Legs `_LegFL/FR/BL/BR` hinged at the top.
+  - Santa's Sled (3.4K): sleigh + 2 reindeer, Sit pose, 11 studs long. Leg pairs `_Deer1LegsF/B`, `_Deer2LegsF/B`, lanterns `_Glow` (Neon).
+  - Jetpack (1.6K): new **Back** kind (weld to UpperTorso), candy-striped tanks, `_Flames` (Neon).
+  - Polar Bear mount (2.0K): friendly riding bear (not the Plot 8 enemy), legs separate.
+  - Candy Cane Pogo (1.3K): rider **stands** on the pegs, `_Spring` squashes per bounce.
+  - Befana's Broom (0.8K): hovering broom, `_Bristles` sway, `_Glow` lantern + star.
+  - Ice Motorbike (1.4K): `_WheelF/_WheelB` spin at their hinges, `_Glow`.
+  - Firework Rocket (0.9K): ridden astride, `_Flame` (Neon).
+  - Each `<Name>_info.json` has part sizes, hinge points in Blender and **Studio axes** and the riding layout (seat height, grips, stirrups). Layout z values are build coordinates: add `z_shift`.
+  - The animal mounts are over the 1.5K equipment budget (BLENDER.md); accepted for now.
+- **Enemies** (`Assets/Enemy/Enemy_<Name>/SK_Enemy_<Name>.fbx`, renders `Renders/Enemies/Render_<Name>.png`): rigid rigs with one mesh per bone named like the bone, R15 names + extras, like the existing enemies (`HumanoidRootPart` added in Studio, `EyeGlow` → Neon):
+  - Yule Cat (1.5K tris, 6.2 tall): four legs on R15 names (`gear_lib.quad_bones`: arms = front legs, legs = back legs) + Jaw / Tail1-2.
+  - Frost Wolf (1.5K, 4.2 tall): same quadruped rig; clone 3-4 for the **Frost Wolf Pack** squad (`Render_FrostWolfPack.png`).
+  - Ornament Spider (2.4K): 8 legs on the 4 limb chains, 2 legs each.
+  - Wind-Up Teddy (2.0K, 7.6 tall): biped + `Key` bone to spin.
+  - Candy Cane Serpent (4.0K): **no limbs** (`LowerTorso` coil, `UpperTorso` neck, `Tail1-4`): needs its own slither style.
+  - Frost Zombie (1.7K, 7.1 tall): biped + Jaw.
+  - Heights are build sizes; scale them by the enemy size rule after the import. Plots, Speed and plot info are TBD (issue 34).
+
 ### Base ladders (fixed 2026-11-14, not playtested)
 
 The floor 2 / floor 3 ladders (`ServerStorage."Etaje Baze"."Etaj 2"/"Etaj 3".Scara`, placed by `BaseBuilder` at base level 1+ / 9+) sit in one plane at the front of the middle stairwell (x −203.4..−195.4, z −18..−10 relative to Baza 1). Before: floor 2 had no landing (the ladder ended next to a 1-stud front strip with a 1.3-stud gap), and floor 3's front ledge sat right over the side you climb from on floor 2, so heads hit it; with equipment it was worse (the riding poses switch `Animate` off and change HipHeight). Old templates: `ServerStorage.Backups."EtajeBaze_Ladders_2026-11-14"`.

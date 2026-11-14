@@ -1,0 +1,58 @@
+{
+ "enemy": "YuleCat",
+ "total_tris": 1520,
+ "height": 6.2,
+ "size_blender": [
+  2.75,
+  7.88,
+  6.2
+ ],
+ "tris_per_part": {
+  "LowerTorso": 44,
+  "UpperTorso": 224,
+  "Head": 292,
+  "EyeGlow": 88,
+  "Jaw": 68,
+  "Tail1": 44,
+  "Tail2": 88,
+  "LeftUpperArm": 44,
+  "LeftLowerArm": 44,
+  "LeftHand": 80,
+  "LeftUpperLeg": 44,
+  "LeftLowerLeg": 44,
+  "LeftFoot": 80,
+  "RightUpperArm": 44,
+  "RightLowerArm": 44,
+  "RightHand": 80,
+  "RightUpperLeg": 44,
+  "RightLowerLeg": 44,
+  "RightFoot": 80
+ },
+ "bones": [
+  "Root",
+  "HumanoidRootNode",
+  "LowerTorso",
+  "UpperTorso",
+  "Head",
+  "Jaw",
+  "EyeGlow",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot",
+  "Tail1",
+  "Tail2"
+ ],
+ "notes": {
+  "EyeGlow": "Neon",
+  "rig": "quadruped on R15 names"
+ }
+}

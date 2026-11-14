@@ -1,0 +1,69 @@
+{
+ "item": "FireworkRocket",
+ "total_tris": 940,
+ "size_blender": [
+  1.99,
+  8.133,
+  2.387
+ ],
+ "z_shift": -0.4,
+ "parts": {
+  "SM_Equip_FireworkRocket": {
+   "tris": 876,
+   "size_blender": [
+    1.99,
+    6.583,
+    2.387
+   ],
+   "center_blender": [
+    0.0,
+    -0.342,
+    1.193
+   ],
+   "center_studio": [
+    -0.0,
+    1.193,
+    -0.342
+   ]
+  },
+  "SM_Equip_FireworkRocket_Flame": {
+   "tris": 64,
+   "size_blender": [
+    1.046,
+    1.8,
+    1.1
+   ],
+   "center_blender": [
+    0.0,
+    3.6,
+    0.85
+   ],
+   "center_studio": [
+    -0.0,
+    0.85,
+    3.6
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider sits astride on top",
+  "seat_top_z": 2.2,
+  "rider_hips_y": 0.6,
+  "foot_rests_z": 1.09,
+  "foot_rests_x": 0.82,
+  "grips_blender": [
+   [
+    0.5,
+    -0.78,
+    2.7
+   ],
+   [
+    -0.5,
+    -0.78,
+    2.7
+   ]
+  ],
+  "flame": "SM_Equip_FireworkRocket_Flame: Neon, flicker while moving (like the Sled turbo)"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

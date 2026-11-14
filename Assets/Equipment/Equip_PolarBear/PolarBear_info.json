@@ -1,0 +1,165 @@
+{
+ "item": "PolarBear",
+ "total_tris": 2004,
+ "size_blender": [
+  2.76,
+  5.89,
+  4.15
+ ],
+ "z_shift": -0.0,
+ "parts": {
+  "SM_Equip_PolarBear": {
+   "tris": 948,
+   "size_blender": [
+    2.76,
+    5.89,
+    2.5
+   ],
+   "center_blender": [
+    0.0,
+    -0.745,
+    2.9
+   ],
+   "center_studio": [
+    -0.0,
+    2.9,
+    -0.745
+   ]
+  },
+  "SM_Equip_PolarBear_LegFL": {
+   "tris": 264,
+   "size_blender": [
+    0.95,
+    1.45,
+    2.25
+   ],
+   "center_blender": [
+    0.85,
+    -1.725,
+    1.125
+   ],
+   "center_studio": [
+    -0.85,
+    1.125,
+    -1.725
+   ]
+  },
+  "SM_Equip_PolarBear_LegFR": {
+   "tris": 264,
+   "size_blender": [
+    0.95,
+    1.45,
+    2.25
+   ],
+   "center_blender": [
+    -0.85,
+    -1.725,
+    1.125
+   ],
+   "center_studio": [
+    0.85,
+    1.125,
+    -1.725
+   ]
+  },
+  "SM_Equip_PolarBear_LegBL": {
+   "tris": 264,
+   "size_blender": [
+    0.95,
+    1.45,
+    2.25
+   ],
+   "center_blender": [
+    0.85,
+    1.275,
+    1.125
+   ],
+   "center_studio": [
+    -0.85,
+    1.125,
+    1.275
+   ]
+  },
+  "SM_Equip_PolarBear_LegBR": {
+   "tris": 264,
+   "size_blender": [
+    0.95,
+    1.45,
+    2.25
+   ],
+   "center_blender": [
+    -0.85,
+    1.275,
+    1.125
+   ],
+   "center_studio": [
+    0.85,
+    1.125,
+    1.275
+   ]
+  }
+ },
+ "hinges": {
+  "LegFL": {
+   "blender": [
+    0.85,
+    -1.55,
+    2.2
+   ],
+   "studio": [
+    -0.85,
+    2.2,
+    -1.55
+   ]
+  },
+  "LegFR": {
+   "blender": [
+    -0.85,
+    -1.55,
+    2.2
+   ],
+   "studio": [
+    0.85,
+    2.2,
+    -1.55
+   ]
+  },
+  "LegBL": {
+   "blender": [
+    0.85,
+    1.45,
+    2.2
+   ],
+   "studio": [
+    -0.85,
+    2.2,
+    1.45
+   ]
+  },
+  "LegBR": {
+   "blender": [
+    -0.85,
+    1.45,
+    2.2
+   ],
+   "studio": [
+    0.85,
+    2.2,
+    1.45
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider sits astride",
+  "seat_top_z": 3.55,
+  "rider_hips_y": 0.3,
+  "stirrups_z": 1.85,
+  "stirrups_x": 1.22,
+  "grip_blender": [
+   0,
+   -0.4,
+   4.05
+  ]
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

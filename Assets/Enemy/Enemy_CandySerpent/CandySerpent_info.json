@@ -1,0 +1,38 @@
+{
+ "enemy": "CandySerpent",
+ "total_tris": 3952,
+ "height": 4.904,
+ "size_blender": [
+  3.581,
+  9.116,
+  4.904
+ ],
+ "tris_per_part": {
+  "LowerTorso": 1748,
+  "UpperTorso": 776,
+  "Head": 240,
+  "EyeGlow": 88,
+  "Jaw": 92,
+  "Tail1": 228,
+  "Tail2": 228,
+  "Tail3": 304,
+  "Tail4": 248
+ },
+ "bones": [
+  "Root",
+  "HumanoidRootNode",
+  "LowerTorso",
+  "UpperTorso",
+  "Head",
+  "Jaw",
+  "EyeGlow",
+  "Tail1",
+  "Tail2",
+  "Tail3",
+  "Tail4"
+ ],
+ "notes": {
+  "EyeGlow": "Neon (mint)",
+  "rig": "no limbs: needs a slither style"
+ }
+}

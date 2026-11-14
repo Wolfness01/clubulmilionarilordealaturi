@@ -1,0 +1,81 @@
+{
+ "item": "CandyPogo",
+ "total_tris": 1272,
+ "size_blender": [
+  2.44,
+  1.305,
+  5.059
+ ],
+ "z_shift": 0.03,
+ "parts": {
+  "SM_Equip_CandyPogo": {
+   "tris": 916,
+   "size_blender": [
+    2.44,
+    1.305,
+    3.819
+   ],
+   "center_blender": [
+    0.0,
+    0.347,
+    3.149
+   ],
+   "center_studio": [
+    -0.0,
+    3.149,
+    0.347
+   ]
+  },
+  "SM_Equip_CandyPogo_Spring": {
+   "tris": 356,
+   "size_blender": [
+    0.457,
+    0.48,
+    1.24
+   ],
+   "center_blender": [
+    0.0,
+    0.0,
+    0.62
+   ],
+   "center_studio": [
+    -0.0,
+    0.62,
+    0.0
+   ]
+  }
+ },
+ "hinges": {
+  "Spring": {
+   "blender": [
+    0.0,
+    0.0,
+    1.08
+   ],
+   "studio": [
+    -0.0,
+    1.08,
+    0.0
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider STANDS on the pegs (feet at peg top), hands on the grips, bounce animation",
+  "peg_top_z": 1.45,
+  "feet_x": 0.5,
+  "grips_blender": [
+   [
+    0.95,
+    0,
+    4.35
+   ],
+   [
+    -0.95,
+    0,
+    4.35
+   ]
+  ],
+  "spring": "SM_Equip_CandyPogo_Spring: squash/stretch on the vertical axis per bounce"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

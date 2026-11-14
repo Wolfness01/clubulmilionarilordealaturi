@@ -1,0 +1,101 @@
+{
+ "item": "BefanaBroom",
+ "total_tris": 788,
+ "size_blender": [
+  1.48,
+  7.632,
+  1.382
+ ],
+ "z_shift": -0.15,
+ "parts": {
+  "SM_Equip_BefanaBroom": {
+   "tris": 476,
+   "size_blender": [
+    1.48,
+    5.926,
+    1.29
+   ],
+   "center_blender": [
+    0.0,
+    -0.449,
+    0.645
+   ],
+   "center_studio": [
+    -0.0,
+    0.645,
+    -0.449
+   ]
+  },
+  "SM_Equip_BefanaBroom_Bristles": {
+   "tris": 244,
+   "size_blender": [
+    1.465,
+    1.84,
+    1.24
+   ],
+   "center_blender": [
+    -0.001,
+    3.08,
+    0.7
+   ],
+   "center_studio": [
+    0.001,
+    0.7,
+    3.08
+   ]
+  },
+  "SM_Equip_BefanaBroom_Glow": {
+   "tris": 68,
+   "size_blender": [
+    0.24,
+    1.002,
+    1.322
+   ],
+   "center_blender": [
+    0.0,
+    -3.131,
+    0.721
+   ],
+   "center_studio": [
+    -0.0,
+    0.721,
+    -3.131
+   ]
+  }
+ },
+ "hinges": {
+  "Bristles": {
+   "blender": [
+    0.0,
+    2.2,
+    0.85
+   ],
+   "studio": [
+    -0.0,
+    0.85,
+    2.2
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider sits astride the handle and hovers (raise GearHeight to float)",
+  "seat_top_z": 1.32,
+  "seat_y": 0.6,
+  "foot_loops_z": 0.21999999999999997,
+  "foot_loops_x": 0.58,
+  "hands_blender": [
+   [
+    0.12,
+    -0.55,
+    1.1
+   ],
+   [
+    -0.12,
+    -0.85,
+    1.12
+   ]
+  ],
+  "glow": "SM_Equip_BefanaBroom_Glow: Neon (lantern + star)"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

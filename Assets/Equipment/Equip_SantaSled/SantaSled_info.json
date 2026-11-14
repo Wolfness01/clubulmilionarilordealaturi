@@ -1,0 +1,190 @@
+{
+ "item": "SantaSled",
+ "total_tris": 3376,
+ "size_blender": [
+  2.282,
+  11.32,
+  4.186
+ ],
+ "z_shift": -0.0,
+ "parts": {
+  "SM_Equip_SantaSled": {
+   "tris": 2232,
+   "size_blender": [
+    2.282,
+    11.32,
+    4.186
+   ],
+   "center_blender": [
+    0.0,
+    -2.61,
+    2.093
+   ],
+   "center_studio": [
+    -0.0,
+    2.093,
+    -2.61
+   ]
+  },
+  "SM_Equip_SantaSled_Glow": {
+   "tris": 88,
+   "size_blender": [
+    2.16,
+    0.22,
+    0.3
+   ],
+   "center_blender": [
+    0.0,
+    -1.85,
+    2.3
+   ],
+   "center_studio": [
+    -0.0,
+    2.3,
+    -1.85
+   ]
+  },
+  "SM_Equip_SantaSled_Deer1LegsF": {
+   "tris": 264,
+   "size_blender": [
+    0.94,
+    0.4,
+    1.46
+   ],
+   "center_blender": [
+    0.0,
+    -4.1,
+    0.73
+   ],
+   "center_studio": [
+    -0.0,
+    0.73,
+    -4.1
+   ]
+  },
+  "SM_Equip_SantaSled_Deer1LegsB": {
+   "tris": 264,
+   "size_blender": [
+    0.94,
+    0.444,
+    1.46
+   ],
+   "center_blender": [
+    0.0,
+    -2.628,
+    0.73
+   ],
+   "center_studio": [
+    -0.0,
+    0.73,
+    -2.628
+   ]
+  },
+  "SM_Equip_SantaSled_Deer2LegsF": {
+   "tris": 264,
+   "size_blender": [
+    0.94,
+    0.4,
+    1.46
+   ],
+   "center_blender": [
+    0.0,
+    -6.8,
+    0.73
+   ],
+   "center_studio": [
+    -0.0,
+    0.73,
+    -6.8
+   ]
+  },
+  "SM_Equip_SantaSled_Deer2LegsB": {
+   "tris": 264,
+   "size_blender": [
+    0.94,
+    0.444,
+    1.46
+   ],
+   "center_blender": [
+    0.0,
+    -5.328,
+    0.73
+   ],
+   "center_studio": [
+    -0.0,
+    0.73,
+    -5.328
+   ]
+  }
+ },
+ "hinges": {
+  "Deer1LegsF": {
+   "blender": [
+    0.0,
+    -4.1,
+    1.45
+   ],
+   "studio": [
+    -0.0,
+    1.45,
+    -4.1
+   ]
+  },
+  "Deer1LegsB": {
+   "blender": [
+    0.0,
+    -2.65,
+    1.45
+   ],
+   "studio": [
+    -0.0,
+    1.45,
+    -2.65
+   ]
+  },
+  "Deer2LegsF": {
+   "blender": [
+    0.0,
+    -6.8,
+    1.45
+   ],
+   "studio": [
+    -0.0,
+    1.45,
+    -6.8
+   ]
+  },
+  "Deer2LegsB": {
+   "blender": [
+    0.0,
+    -5.35,
+    1.45
+   ],
+   "studio": [
+    -0.0,
+    1.45,
+    -5.35
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider SITS in the sleigh (Sit pose like the Sled)",
+  "seat_top_z": 1.45,
+  "rider_hips_y": 0.85,
+  "reins_hands_blender": [
+   [
+    0.35,
+    0.1,
+    2.35
+   ],
+   [
+    -0.35,
+    0.1,
+    2.35
+   ]
+  ],
+  "note": "long model (~9 studs): the reindeer run ahead of the rider; check trail / FX offsets",
+  "glow": "SM_Equip_SantaSled_Glow: Neon lanterns"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}

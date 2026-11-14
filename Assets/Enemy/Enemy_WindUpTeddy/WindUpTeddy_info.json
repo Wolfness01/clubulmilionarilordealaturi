@@ -1,0 +1,56 @@
+{
+ "enemy": "WindUpTeddy",
+ "total_tris": 2032,
+ "height": 7.575,
+ "size_blender": [
+  4.198,
+  3.08,
+  7.575
+ ],
+ "tris_per_part": {
+  "LowerTorso": 44,
+  "UpperTorso": 360,
+  "Head": 516,
+  "EyeGlow": 72,
+  "Jaw": 44,
+  "Key": 256,
+  "LeftUpperArm": 44,
+  "LeftLowerArm": 44,
+  "LeftHand": 88,
+  "LeftUpperLeg": 44,
+  "LeftLowerLeg": 44,
+  "LeftFoot": 88,
+  "RightUpperArm": 80,
+  "RightLowerArm": 44,
+  "RightHand": 88,
+  "RightUpperLeg": 44,
+  "RightLowerLeg": 44,
+  "RightFoot": 88
+ },
+ "bones": [
+  "Root",
+  "HumanoidRootNode",
+  "LowerTorso",
+  "UpperTorso",
+  "Head",
+  "Jaw",
+  "EyeGlow",
+  "LeftUpperArm",
+  "LeftLowerArm",
+  "LeftHand",
+  "RightUpperArm",
+  "RightLowerArm",
+  "RightHand",
+  "Key",
+  "LeftUpperLeg",
+  "LeftLowerLeg",
+  "LeftFoot",
+  "RightUpperLeg",
+  "RightLowerLeg",
+  "RightFoot"
+ ],
+ "notes": {
+  "EyeGlow": "Neon (button eyes)",
+  "Key": "spin around the axis out of the back"
+ }
+}

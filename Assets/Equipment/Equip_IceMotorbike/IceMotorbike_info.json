@@ -1,0 +1,132 @@
+{
+ "item": "IceMotorbike",
+ "total_tris": 1444,
+ "size_blender": [
+  2.06,
+  6.12,
+  3.349
+ ],
+ "z_shift": 0.16,
+ "parts": {
+  "SM_Equip_IceMotorbike_WheelF": {
+   "tris": 320,
+   "size_blender": [
+    0.5,
+    2.02,
+    2.02
+   ],
+   "center_blender": [
+    0.0,
+    -2.1,
+    1.01
+   ],
+   "center_studio": [
+    -0.0,
+    1.01,
+    -2.1
+   ]
+  },
+  "SM_Equip_IceMotorbike_WheelB": {
+   "tris": 320,
+   "size_blender": [
+    0.5,
+    2.02,
+    2.02
+   ],
+   "center_blender": [
+    0.0,
+    2.0,
+    1.01
+   ],
+   "center_studio": [
+    -0.0,
+    1.01,
+    2.0
+   ]
+  },
+  "SM_Equip_IceMotorbike": {
+   "tris": 676,
+   "size_blender": [
+    2.06,
+    6.0,
+    2.567
+   ],
+   "center_blender": [
+    0.0,
+    0.0,
+    2.066
+   ],
+   "center_studio": [
+    -0.0,
+    2.066,
+    0.0
+   ]
+  },
+  "SM_Equip_IceMotorbike_Glow": {
+   "tris": 128,
+   "size_blender": [
+    0.755,
+    4.08,
+    1.191
+   ],
+   "center_blender": [
+    0.041,
+    0.04,
+    2.416
+   ],
+   "center_studio": [
+    -0.041,
+    2.416,
+    0.04
+   ]
+  }
+ },
+ "hinges": {
+  "WheelF": {
+   "blender": [
+    0.0,
+    -2.1,
+    1.01
+   ],
+   "studio": [
+    -0.0,
+    1.01,
+    -2.1
+   ]
+  },
+  "WheelB": {
+   "blender": [
+    0.0,
+    2.0,
+    1.01
+   ],
+   "studio": [
+    -0.0,
+    1.01,
+    2.0
+   ]
+  }
+ },
+ "layout": {
+  "kind": "Mount, rider sits astride",
+  "seat_top_z": 2.2,
+  "rider_hips_y": 0.8,
+  "pegs_z": 1.0,
+  "pegs_x": 0.55,
+  "grips_blender": [
+   [
+    0.85,
+    -1.35,
+    2.85
+   ],
+   [
+    -0.85,
+    -1.35,
+    2.85
+   ]
+  ],
+  "wheels": "spin around Studio X at the hinge points",
+  "glow": "SM_Equip_IceMotorbike_Glow: Neon"
+ },
+ "layout_note": "layout z values are build coordinates: add z_shift for the exported model (hinges are already shifted)"
+}
