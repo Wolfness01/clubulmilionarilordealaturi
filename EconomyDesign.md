@@ -127,42 +127,45 @@ Speed Required replaces Power Required with the same thresholds. Toy counts per 
 
 Display Speed (what players see and what treadmills add) is a big number. Real `WalkSpeed` is derived from it on a log curve and capped.
 
-Live formula (tuned 2026-11-09, `ReplicatedStorage.Shared.SpeedData`):
+Live formula (v3, 2026-11-14, issues 11 + 16, `ReplicatedStorage.Shared.SpeedData`; not playtested):
 
 ```text
-RealWalkSpeed = min(16 + 11 * log10(max(DisplaySpeed, 1)), 120)      (only inside the NPC plots)
-EnemySpeed[plot] = RealWalkSpeed(RequiredSpeed[plot]) * 0.95  (x 1.05 on plots 2 and 4)
+RealWalkSpeed = min(36 + 14 * log10(max(DisplaySpeed, 1)), 160)      (only inside the NPC plots)
+EnemySpeed[plot] = RealWalkSpeed(RequiredSpeed[plot]) * 0.98
 ```
 
-- The cap of 120 WalkSpeed is reached at ~2.8B Speed; more Speed adds nothing to running (it still counts for rebirth).
-- **Two separate speeds:** trained Speed applies only inside the NPC plots. Everywhere else (main island: bases, spawn, shops) everyone walks at the fixed old speed 24 (`DefaultWalkSpeed`).
+- **Why v3:** with v2 (`16 + 11·log10`, cap 120, enemies at 95%, plots 2 and 4 built from their rarity's requirement) a player with ~51 Speed outran the enemies of plots 1-4: plot 4's requirement was 75 but its enemy was built from 50, and the flat curve made 50 vs 75 only 2 WalkSpeed apart. Plots also felt slow (16 at 1 Speed, slower than the island's 36).
+- **Faster:** 1 Speed = 36 (the island speed, so the plots are never slower), +14 per x10 Speed, cap **160** reached at ~720M Speed (was 120 at ~2.8B). Plot 12 runs at ~154 instead of ~108.
+- **Each enemy uses its own plot's requirement** at 98% (was 95% of the rarity's requirement, x1.05 on plots 2 and 4), so having the requirement means you're 2% faster and anything clearly below gets caught.
+- **Plots 2 and 4 got real requirements** so the first five plots are evenly apart: 1, **8**, 50, **300**, 2.2K (was 1, 2, 50, 75, 2.2K). Plots 5-12 are unchanged.
+- **Two separate speeds:** trained Speed applies only inside the NPC plots. Everywhere else (main island: bases, spawn, shops) everyone walks at the fixed speed 36 (`DefaultWalkSpeed`).
 - Enemies wander calmly on their plot (6 + 0.25 × height: 7.6 to 13.5). Their chase speed below is only used once you steal a present; the chase ends when you reach the main island (present secured) or when you are caught (present lost, respawn at your base).
-- All constants (16, 11, 120, 0.95, 1.05, 24) are tuning values in `SpeedData`; enemy speeds are computed from them. **Not final:** tweak them in playtests until the chase feels right.
+- All constants (36, 14, 160, 0.98, the overrides) are tuning values in `SpeedData`; enemy speeds are computed from them. Old values: `ServerStorage.Backups.SpeedData_2026-11-14`. **Not final:** tweak them in playtests until the chase feels right.
 - Equipment (skates, snowboard, ski, sled) stats are still open to tweaking.
 
 ### Speed needed to escape each enemy
 
 The table uses the live formula above. You escape an enemy when your WalkSpeed is higher than its chase speed. The enemy also roars for 0.45s before running, so a head start helps.
 - **Bare minimum:** the lowest Speed that is faster than the enemy at all. You only get away if you already have a lead, and the gap grows very slowly.
-- **Required:** the plot's design requirement (golf PowerZones). It makes you about 5% faster than the enemy (equal or barely faster on plots 2 and 4, see the note).
+- **Required:** the plot's design requirement (golf PowerZones; plots 2 and 4 from `SpeedData.RequiredSpeedOverride`). It makes you 2% faster than the enemy.
 - **Safe:** about 10% faster than the enemy. You pull away clearly even if it starts close.
 
 | Plot | Category (rarity) | Enemy | Enemy chase speed | Bare minimum Speed | Required Speed (your WalkSpeed) | Safe Speed (10% faster) |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | Uncommon | Gingerbread Man | 15.2 | 1 | 1 (16.0) | 2 |
-| 2 | Uncommon | Penguin Squad | 16.0 | 2 | 2 (19.3) | 2 |
-| 3 | Rare | Evil Elf | 33.0 | 36 | 50 (34.7) | 71 |
-| 4 | Rare | Nutcracker Soldier | 34.6 | 50 | 75 (36.6) | 102 |
-| 5 | Epic | Evil Skeleton | 50.1 | 1,259 | 2.2K (52.8) | 3.6K |
-| 6 | Legendary | Evil Snowman | 62.4 | 16.5K | 33K (65.7) | 61K |
-| 7 | Mythic | Ice Yeti | 71.1 | 102K | 225K (74.9) | 452K |
-| 8 | Godly | Evil Polar Bear | 78.1 | 442K | 1.05M (82.2) | 2.27M |
-| 9 | Secret | Krampus | 83.7 | 1.43M | 3.6M (88.1) | 8.23M |
-| 10 | Divine | Frost Bird | 88.6 | 3.98M | 10.5M (93.2) | 25.4M |
-| 11 | Celestial | Evil Walrus | 93.3 | 10.6M | 30M (98.2) | 75.1M |
-| 12 | Ancient | Evil Santa (boss) | 103.0 | 81.1M | 250M (108.4) | 701M |
+| 1 | Uncommon | Gingerbread Man | 35.3 | 1 | 1 (36.0) | 2 |
+| 2 | Uncommon | Penguin Squad | 47.7 | 7 | 8 (48.6) | 16 |
+| 3 | Rare | Evil Elf | 58.6 | 42 | 50 (59.8) | 108 |
+| 4 | Rare | Nutcracker Soldier | 69.3 | 240 | 300 (70.7) | 748 |
+| 5 | Epic | Evil Skeleton | 81.1 | 1.67K | 2.2K (82.8) | 6.32K |
+| 6 | Legendary | Evil Snowman | 97.3 | 23.9K | 33K (99.3) | 118K |
+| 7 | Mythic | Ice Yeti | 108.7 | 156K | 225K (110.9) | 932K |
+| 8 | Godly | Evil Polar Bear | 117.9 | 708K | 1.05M (120.3) | 4.92M |
+| 9 | Secret | Krampus | 125.2 | 2.35M | 3.6M (127.8) | 18.4M |
+| 10 | Divine | Frost Bird | 131.6 | 6.74M | 10.5M (134.3) | 58.7M |
+| 11 | Celestial | Evil Walrus | 137.9 | 19M | 30M (140.7) | 183M |
+| 12 | Ancient | Evil Santa (boss) | 150.5 | 151M | 250M (153.6) | cap (160) |
 
-**Plots 2 and 4 (raised 2026-11-09):** they share their rarity with plots 1 and 3, but their enemies run 5% faster, so they have their own higher requirement (`SpeedData.RequiredSpeedOverride`): **plot 2 = 2** (was 1, a tie with the Penguin Squad) and **plot 4 = 75** (was 50, only +0.1 over the Nutcracker). Enemy speeds still come from the rarity's requirement, so the enemies didn't get faster. Speed is a whole number, so plot 2 jumps from 16.0 to 19.3 WalkSpeed (about 20% faster than the Penguins); every other plot sits about 5% above its enemy.
+Example (issue 16): **52 Speed** = 60.0 WalkSpeed. That outruns plots 1-3 (enemies 35.3 / 47.7 / 58.6) and is caught by the Nutcracker on plot 4 (69.3, 9 studs/s faster). Whether a slower player is really caught also depends on how far the enemy starts and how long the run home is: the chase lasts until the main island.
 
 ## Presents on Plots
 
