@@ -137,7 +137,7 @@ EnemySpeed[plot] = RealWalkSpeed(RequiredSpeed[plot]) * 0.98
 - **Why v3:** with v2 (`16 + 11·log10`, cap 120, enemies at 95%, plots 2 and 4 built from their rarity's requirement) a player with ~51 Speed outran the enemies of plots 1-4: plot 4's requirement was 75 but its enemy was built from 50, and the flat curve made 50 vs 75 only 2 WalkSpeed apart. Plots also felt slow (16 at 1 Speed, slower than the island's 36).
 - **Faster:** 1 Speed = 36 (the island speed, so the plots are never slower), +14 per x10 Speed, cap **160** reached at ~720M Speed (was 120 at ~2.8B). Plot 12 runs at ~154 instead of ~108.
 - **Each enemy uses its own plot's requirement** at 98% (was 95% of the rarity's requirement, x1.05 on plots 2 and 4), so having the requirement means you're 2% faster and anything clearly below gets caught.
-- **Plots 2 and 4 got real requirements** so the first five plots are evenly apart: 1, **8**, 50, **300**, 2.2K (was 1, 2, 50, 75, 2.2K). Plots 5-12 are unchanged.
+- **Steeper early requirements** (user, same day: 50 for plot 3 was too easy): plots 1-5 need 1, **100**, **500**, **2K**, **8K** (first v3 try: 1, 8, 50, 300, 2.2K; v2: 1, 2, 50, 75, 2.2K). Plots 6-12 keep the golf values. Rough training time with the treadmill a player has by then (1.326s ticks, no 2x): plot 2 ~1 min on Normal, plot 3 ~5.5 min on Normal (~1 min on Candy), plot 4 ~4.4 min on Candy, plot 5 ~3.5 min on Gold, plot 6 ~5 min on Ocean. Rebirth 1 (1K) now falls between plots 3 and 4. These override only `SpeedData`; the golf `EconomyConfig.PowerZones` (and the "Speed Required" column of the master chart above) are unchanged.
 - **Two separate speeds:** trained Speed applies only inside the NPC plots. Everywhere else (main island: bases, spawn, shops) everyone walks at the fixed speed 36 (`DefaultWalkSpeed`).
 - Enemies wander calmly on their plot (6 + 0.25 × height: 7.6 to 13.5). Their chase speed below is only used once you steal a present; the chase ends when you reach the main island (present secured) or when you are caught (present lost, respawn at your base).
 - All constants (36, 14, 160, 0.98, the overrides) are tuning values in `SpeedData`; enemy speeds are computed from them. Old values: `ServerStorage.Backups.SpeedData_2026-11-14`. **Not final:** tweak them in playtests until the chase feels right.
@@ -153,10 +153,10 @@ The table uses the live formula above. You escape an enemy when your WalkSpeed i
 | Plot | Category (rarity) | Enemy | Enemy chase speed | Bare minimum Speed | Required Speed (your WalkSpeed) | Safe Speed (10% faster) |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
 | 1 | Uncommon | Gingerbread Man | 35.3 | 1 | 1 (36.0) | 2 |
-| 2 | Uncommon | Penguin Squad | 47.7 | 7 | 8 (48.6) | 16 |
-| 3 | Rare | Evil Elf | 58.6 | 42 | 50 (59.8) | 108 |
-| 4 | Rare | Nutcracker Soldier | 69.3 | 240 | 300 (70.7) | 748 |
-| 5 | Epic | Evil Skeleton | 81.1 | 1.67K | 2.2K (82.8) | 6.32K |
+| 2 | Uncommon | Penguin Squad | 62.7 | 81 | 100 (64.0) | 226 |
+| 3 | Rare | Evil Elf | 72.3 | 392 | 500 (73.8) | 1.29K |
+| 4 | Rare | Nutcracker Soldier | 80.6 | 1.53K | 2K (82.2) | 5.77K |
+| 5 | Epic | Evil Skeleton | 88.8 | 5.91K | 8K (90.6) | 25.5K |
 | 6 | Legendary | Evil Snowman | 97.3 | 23.9K | 33K (99.3) | 118K |
 | 7 | Mythic | Ice Yeti | 108.7 | 156K | 225K (110.9) | 932K |
 | 8 | Godly | Evil Polar Bear | 117.9 | 708K | 1.05M (120.3) | 4.92M |
@@ -165,7 +165,7 @@ The table uses the live formula above. You escape an enemy when your WalkSpeed i
 | 11 | Celestial | Evil Walrus | 137.9 | 19M | 30M (140.7) | 183M |
 | 12 | Ancient | Evil Santa (boss) | 150.5 | 151M | 250M (153.6) | cap (160) |
 
-Example (issue 16): **52 Speed** = 60.0 WalkSpeed. That outruns plots 1-3 (enemies 35.3 / 47.7 / 58.6) and is caught by the Nutcracker on plot 4 (69.3, 9 studs/s faster). Whether a slower player is really caught also depends on how far the enemy starts and how long the run home is: the chase lasts until the main island.
+Example (issue 16): **52 Speed** = 60.0 WalkSpeed. That outruns only plot 1 (35.3); the Penguin Squad on plot 2 runs 62.7. Whether a slower player is really caught also depends on how far the enemy starts and how long the run home is: the chase lasts until the main island.
 
 ## Presents on Plots
 
