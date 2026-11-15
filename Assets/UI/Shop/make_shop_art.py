@@ -64,6 +64,19 @@ def glow9(size=128, inset=40, radius=22, blur=14):
     return out
 
 
+def glow_ring(size=128, inset=40, radius=22, blur=13):
+    """Hollow 9-slice glow for the panel: only the outside halo, the middle stays clear."""
+    from PIL import ImageChops
+    outer = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(outer).rounded_rectangle([inset, inset, size - inset, size - inset], radius=radius, fill=255)
+    outer = outer.filter(ImageFilter.GaussianBlur(blur))
+    hole = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(hole).rounded_rectangle([inset + 3, inset + 3, size - inset - 3, size - inset - 3], radius=radius - 3, fill=255)
+    out = Image.new("RGBA", (size, size), (255, 255, 255, 0))
+    out.putalpha(ImageChops.subtract(outer, hole))
+    return out
+
+
 def sparkle(size=128):
     S = size * 4
     img = Image.new("L", (S, S), 0)
@@ -130,6 +143,7 @@ def compose(parts, size=512, shadow=True):
 def main():
     save(rays(), "T_Shop_Rays.png")
     save(glow9(), "T_Shop_Glow9.png")
+    save(glow_ring(), "T_Shop_GlowRing.png")
     save(sparkle(), "T_Shop_Sparkle.png")
 
     cash = icon(r"Currency\Cash\256px\Green Cash 1st Outline 256px.png")
