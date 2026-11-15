@@ -33,6 +33,13 @@ CashMultiplier = RebirthLevel + 1
 MaxRebirthLevel = 10
 ```
 
+**Unwrap speed (issue 40, 2026-11-15):** each rebirth also makes presents unwrap faster, front-loaded so the first rebirths are felt, max x3 (`EconomyConfig.Rebirth.UnwrapSpeed`). Stacks with Night, the ad and Instant Unwrap.
+
+| Rebirth | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Unwrap speed | x1 | x1.25 | x1.5 | x1.75 | x2 | x2.2 | x2.4 | x2.6 | x2.75 | x2.9 | x3 |
+| Ancient (1 h) | 60m | 48m | 40m | 34m | 30m | 27m | 25m | 23m | 22m | 21m | 20m |
+
 The requirement is checked against current Speed. Rebirthing resets current Speed only; **money is kept** (user, 2026-11-10), as are toys, permanent items and unlocks.
 
 | Transition | Required Speed | New Rebirth Level | Cash Multiplier |
