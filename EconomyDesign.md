@@ -359,16 +359,16 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Ice Skates | – | x1 | Default |
 | Skis | +50% Luck | x1.5 | Spin wheel, 1% (duplicate = $100M) |
 | Sled | +75% Luck | x1.75 | VIP only |
-| Snowboard | +100% Luck | x2 | Robux, R$619 |
+| Snowboard | +150% Luck | x2.5 | Robux, R$799 (best equipment, 2026-11-16) |
 | Reindeer | +25% Luck | x1.25 | Cash, $100M (2026-11-15) |
 | Polar Bear | +50% Luck | x1.5 | Cash, $25B (2026-11-15) |
 | Santa's Sled | +75% Luck | x1.75 | Cash, $1T (2026-11-15) |
-| Snowmobile | +150% Luck | x2.5 | Robux only, R$619 (same as the card; not final) |
+| Snowmobile | +100% Luck | x2 | Robux, R$499 (2026-11-16: below the Snowboard) |
 | VIP | +50% Luck | x1.5 | VIP gamepass (R$499) |
 | "+100% Luck" pass | +100% Luck | x2 | Robux gamepass (`PermanentMutationLuckMultiplier`) |
 | Server Luck | +100% Luck | x2 | Robux, whole server, 15 min (`ServerMutationLuckMultiplier`) |
 
-**All sources multiply** (Snowboard x2 × VIP x1.5 = x3 = "+200% Luck"). **Caps:** total x6 at most, and Default never drops under 25% (Gold/Emerald/Diamond are scaled down together if needed). Tuning knobs: `LuckData.VipMultiplier`, `MaxMultiplier`, `MinDefault`, `RevealSeconds`.
+**All sources multiply** (Snowmobile x2 × VIP x1.5 = x3 = "+200% Luck"; Snowboard x2.5 × VIP = x3.75). **2026-11-16 (user):** the Snowboard is the best equipment (highest Luck and price); the luck charts below named "Snowboard" are the x2 charts, which is now the Snowmobile. **Caps:** total x6 at most, and Default never drops under 25% (Gold/Emerald/Diamond are scaled down together if needed). Tuning knobs: `LuckData.VipMultiplier`, `MaxMultiplier`, `MinDefault`, `RevealSeconds`.
 
 Snowboard is the best equipment so it is worth buying on its own, even for VIPs (it costs more than VIP, which already includes the Sled). The Snowboard Developer Product must match the card price. Skis are not sold.
 
@@ -463,7 +463,7 @@ Everything stacked (Snowboard + VIP + pass + Server Luck = x12) is capped at **x
 | Sled (VIP-only equipment) | `ShopPurchaseService` grants the Sled to VIPs; Equipment shop card says "VIP" |
 | **No money / rebirth effect** | Golf's +0.5 on the rebirth multiplier removed 2026-11-10 (`PlayerData.GetMoneyMultiplier`, `RebirthService`, `RebirthClient`) |
 
-The old golf luck formula (`DisplayLuck / 10` added to the chances, 60/30/10 split) is replaced by the multiplier system above; the golf `ClubLuck` / `DisplayLuck` attributes and `BrainrotDropConfig` luck are no longer used for presents. The golf club Luck tiers (Ruby … Galaxy, RA, Zeus, Kraken, Unicorn) are dropped (user, 2026-11-10). **Cash Luck items (user, 2026-11-15):** Reindeer, Polar Bear and Santa's Sled. What Luck is worth (Uncommon, expected mutation multiplier of a new toy): x1 1.375, x1.25 1.47 (+7%), x1.5 1.56 (+14%), x1.75 1.66 (+21%), x2 1.75 (+27%). Cash items stay at or below x1.75 so the Robux Snowboard (x2) and Snowmobile (x2.5) stay the best; each price sits just under a treadmill milestone (Ice $350M, Toxic $85B, Hacker $1.2T) and the top one matches the "Equipment up to 1T" target.
+The old golf luck formula (`DisplayLuck / 10` added to the chances, 60/30/10 split) is replaced by the multiplier system above; the golf `ClubLuck` / `DisplayLuck` attributes and `BrainrotDropConfig` luck are no longer used for presents. The golf club Luck tiers (Ruby … Galaxy, RA, Zeus, Kraken, Unicorn) are dropped (user, 2026-11-10). **Cash Luck items (user, 2026-11-15):** Reindeer, Polar Bear and Santa's Sled. What Luck is worth (Uncommon, expected mutation multiplier of a new toy): x1 1.375, x1.25 1.47 (+7%), x1.5 1.56 (+14%), x1.75 1.66 (+21%), x2 1.75 (+27%). Cash items stay at or below x1.75 so the Robux Snowboard (x2.5, the best) and Snowmobile (x2) stay above them; each price sits just under a treadmill milestone (Ice $350M, Toxic $85B, Hacker $1.2T) and the top one matches the "Equipment up to 1T" target.
 
 ## Starting Level Items (TBA, formerly Golf Balls)
 
