@@ -255,6 +255,26 @@ Looks live in `ReplicatedStorage.Shared.MutationData` and are applied by `Mutati
 | Celestial | 93% | 5% | 1.65% | 0.35% |
 | Ancient | 94% | 4.5% | 1.2% | 0.3% |
 
+## Toy Index rewards
+
+Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy of a rarity (in one mutation tab) unlocks a one-time reward of cash + Speed. It's a small boost on purpose: the cash is about 1-3 minutes of that rarity's full set income (Lv.1 Default), and the Speed is about 10-15% of the plot's requirement. Mutation tabs pay more because they're much harder to complete: Gold ×2, Emerald ×4, Diamond ×8. Santa's Gifts only has the Normal tab.
+
+| Rarity | Cash | Speed |
+|---|---:|---:|
+| Uncommon | $15K | 50 |
+| Rare | $150K | 300 |
+| Epic | $1.5M | 1.5K |
+| Legendary | $15M | 6K |
+| Mythic | $50M | 30K |
+| Godly | $150M | 150K |
+| Secret | $300M | 500K |
+| Divine | $500M | 1.5M |
+| Celestial | $750M | 4M |
+| Ancient | $1B | 30M |
+| Santa's Gifts (5 Special toys) | $300M | 1M |
+
+All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is more than half of it). Speed resets on rebirth like any Speed; a claimed reward can't be claimed again.
+
 ## Spin Wheel
 
 Set 2026-11-10 (`ReplicatedStorage.SpinAsset.SpinnerReward`; the wheel labels are rewritten in-game from this config).
