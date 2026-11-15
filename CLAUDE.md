@@ -572,6 +572,14 @@ IP rule: **no Grinch, Frosty, or Rudolph** by name or likeness (trademarked). Us
 | Toys | 96-toy roster final in `EconomyDesign.md`. All 96 in Studio (91 Blender builds + 5 textured golf brainrots, see the roster IP notes). Base incomes and display names live in `ReplicatedStorage.Shared.ToyData` (keyed by ToyId = model prefix); showcase models carry golf-style nameplates. Build scripts + FBX in `Assets/<Rarity>/` (Uncommon still has `Toy_<Name>/` subfolders); shared helpers `Assets/_Shared/toy_lib.py`. In Studio: `Workspace.Toys.<Rarity>.<Toy name>` holds `<Id>_Default/Gold/Emerald/Diamond`, laid out on the `TEMP - TOYS <RARITY>` platforms |
 | Presents | 10 rarity models built; steal / carry / place / unwrap / open loop built (see above) |
 
+## Visual style for UI / in-world text (user, 2026-11-15)
+
+Anything players look at (world signs, countdowns, banners, popups) should look **premium and alive**, like the curved event countdown over the gate garland ("Timed events" → "Next-event countdown v3"):
+- **Simple content:** show one thing clearly (e.g. only the next event + its countdown), not panels full of info. A first try that was too loaded was rejected.
+- **Premium look:** big Fredoka letters, colour gradients per theme/event with gold accents, dark stroke + soft shadow, soft glow behind, sparkles; shaped to the scene (text that follows the garland curve) instead of a flat box.
+- **Well animated:** gentle idle motion (wave / bob), a light sweep, pops when a value changes, urgency in the last seconds, a small celebration when something happens; smooth, never jumpy.
+- Readable from both sides / any angle, day and Night (`LightInfluence` 0), cheap (client only, only near the camera).
+
 ## Language
 
 Luau (Roblox's typed Lua dialect).
