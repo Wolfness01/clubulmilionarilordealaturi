@@ -262,6 +262,19 @@ Looks live in `ReplicatedStorage.Shared.MutationData` and are applied by `Mutati
 | Celestial | 93% | 5% | 1.65% | 0.35% |
 | Ancient | 94% | 4.5% | 1.2% | 0.3% |
 
+## Speed packs (Robux)
+
+Added 2026-11-15 (`RobuxShopConfig.SpeedPacks`, Robux shop "SPEED" section). Speed added at once (`PlayerData.AddStrength`), so it is lost on rebirth like any Speed. Bigger packs give more Speed per Robux; +1M carries the "BEST VALUE" ribbon.
+
+| Pack | Price | Speed per Robux |
+|---|---:|---:|
+| +5K | R$49 | 102 |
+| +25K | R$149 | 168 |
+| +100K | R$399 | 251 |
+| +250K | R$799 | 313 |
+| +500K | R$1299 | 385 |
+| +1M | R$1999 | 500 |
+
 ## Toy Index rewards
 
 Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy of a rarity (in one mutation tab) unlocks a one-time reward of cash + Speed. It's a small boost on purpose: the cash is about 1-3 minutes of that rarity's full set income (Lv.1 Default), and the Speed is about 10-15% of the plot's requirement. Mutation tabs pay more because they're much harder to complete: Gold ×2, Emerald ×4, Diamond ×8. Santa's Gifts only has the Normal tab.
