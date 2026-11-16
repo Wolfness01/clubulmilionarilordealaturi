@@ -1,0 +1,492 @@
+{
+ "Uncommon": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Uncommon.png",
+  "rects": {
+   "SpinningTop": [
+    0,
+    0
+   ],
+   "CandyCaneWhistle": [
+    256,
+    0
+   ],
+   "ABCBlocks": [
+    512,
+    0
+   ],
+   "MarbleBag": [
+    768,
+    0
+   ],
+   "ToyTrumpet": [
+    0,
+    256
+   ],
+   "BabyRattle": [
+    256,
+    256
+   ],
+   "SqueakyHammer": [
+    512,
+    256
+   ],
+   "StickyHand": [
+    768,
+    256
+   ],
+   "WindUpMouse": [
+    0,
+    512
+   ],
+   "JumpRope": [
+    256,
+    512
+   ],
+   "PullAlongPhone": [
+    512,
+    512
+   ],
+   "CrayonBox": [
+    768,
+    512
+   ],
+   "SnowmanKit": [
+    0,
+    768
+   ]
+  },
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "Rare": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Rare.png",
+  "rects": {
+   "MagicDrawingBoard": [
+    0,
+    0
+   ],
+   "ToyTeaSet": [
+    256,
+    0
+   ],
+   "PaddleBall": [
+    512,
+    0
+   ],
+   "ToyXylophone": [
+    768,
+    0
+   ],
+   "Kaleidoscope": [
+    0,
+    256
+   ],
+   "SlimeJar": [
+    256,
+    256
+   ],
+   "ToyPoliceCar": [
+    512,
+    256
+   ],
+   "DoctorKit": [
+    768,
+    256
+   ],
+   "StackingRings": [
+    0,
+    512
+   ],
+   "SuctionBow": [
+    256,
+    512
+   ],
+   "FoxPlush": [
+    512,
+    512
+   ],
+   "MarbleRun": [
+    768,
+    512
+   ],
+   "ToyTractor": [
+    0,
+    768
+   ]
+  },
+  "size": [
+   1024,
+   1024
+  ]
+ },
+ "Epic": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Epic.png",
+  "rects": {
+   "ToyCastle": [
+    0,
+    0
+   ],
+   "ChemistrySet": [
+    256,
+    0
+   ],
+   "BowlingSet": [
+    512,
+    0
+   ],
+   "IceCreamCart": [
+    768,
+    0
+   ],
+   "ToyDrone": [
+    0,
+    256
+   ],
+   "LaserTagSet": [
+    256,
+    256
+   ],
+   "ToyKitchen": [
+    512,
+    256
+   ],
+   "PandaPlush": [
+    768,
+    256
+   ],
+   "ToyMicroscope": [
+    0,
+    512
+   ],
+   "DartBoard": [
+    256,
+    512
+   ],
+   "RCSpeedboat": [
+    512,
+    512
+   ],
+   "FishingGame": [
+    768,
+    512
+   ]
+  },
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "Legendary": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Legendary.png",
+  "rects": {
+   "DragonPlush": [
+    0,
+    0
+   ],
+   "ToyCarousel": [
+    256,
+    0
+   ],
+   "LoopRaceTrack": [
+    512,
+    0
+   ],
+   "VendingMachine": [
+    768,
+    0
+   ],
+   "TalkingOwl": [
+    0,
+    256
+   ],
+   "AirHockeyTable": [
+    256,
+    256
+   ],
+   "BattleMech": [
+    512,
+    256
+   ],
+   "WizardWand": [
+    768,
+    256
+   ],
+   "ToyJetSki": [
+    0,
+    512
+   ],
+   "IglooPlayhouse": [
+    256,
+    512
+   ],
+   "SharkPlush": [
+    512,
+    512
+   ]
+  },
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "Mythic": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Mythic.png",
+  "rects": {
+   "MiniRollerCoaster": [
+    0,
+    0
+   ],
+   "PopcornMachine": [
+    256,
+    0
+   ],
+   "DJTurntable": [
+    512,
+    0
+   ],
+   "RobotSpider": [
+    768,
+    0
+   ],
+   "KnightArmor": [
+    0,
+    256
+   ],
+   "ToyHovercraft": [
+    256,
+    256
+   ],
+   "ToyLighthouse": [
+    512,
+    256
+   ],
+   "VolcanoKit": [
+    768,
+    256
+   ],
+   "BumperCar": [
+    0,
+    512
+   ],
+   "ToyTreehouse": [
+    256,
+    512
+   ],
+   "PenguinSlide": [
+    512,
+    512
+   ]
+  },
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "Godly": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Godly.png",
+  "rects": {
+   "RobotDragon": [
+    0,
+    0
+   ],
+   "ToyBattleship": [
+    256,
+    0
+   ],
+   "ToyAirship": [
+    512,
+    0
+   ],
+   "MinigunBlaster": [
+    768,
+    0
+   ],
+   "RobotArena": [
+    0,
+    256
+   ],
+   "HauntedDollhouse": [
+    256,
+    256
+   ],
+   "LaserBlaster": [
+    512,
+    256
+   ],
+   "MiniGolfCourse": [
+    768,
+    256
+   ],
+   "SpaceRover": [
+    0,
+    512
+   ],
+   "CraneTruck": [
+    256,
+    512
+   ]
+  },
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "Secret": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Secret.png",
+  "rects": {
+   "MysteryBox": [
+    0,
+    0
+   ],
+   "ClockTower": [
+    256,
+    0
+   ],
+   "RobotButler": [
+    512,
+    0
+   ],
+   "IcePalace": [
+    0,
+    256
+   ],
+   "DragonEggIncubator": [
+    256,
+    256
+   ],
+   "FighterJet": [
+    512,
+    256
+   ],
+   "CarnivalBooth": [
+    0,
+    512
+   ],
+   "PirateCannon": [
+    256,
+    512
+   ],
+   "GoldMineCart": [
+    512,
+    512
+   ]
+  },
+  "size": [
+   768,
+   768
+  ]
+ },
+ "Divine": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Divine.png",
+  "rects": {
+   "PlanetariumGlobe": [
+    0,
+    0
+   ],
+   "PhoenixPlush": [
+    256,
+    0
+   ],
+   "SpaceStation": [
+    512,
+    0
+   ],
+   "RobotTitan": [
+    0,
+    256
+   ],
+   "CloudCastle": [
+    256,
+    256
+   ],
+   "UnicornCarriage": [
+    512,
+    256
+   ],
+   "AuroraLamp": [
+    0,
+    512
+   ],
+   "MermaidAquarium": [
+    256,
+    512
+   ]
+  },
+  "size": [
+   768,
+   768
+  ]
+ },
+ "Celestial": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Celestial.png",
+  "rects": {
+   "SolarSystemMobile": [
+    0,
+    0
+   ],
+   "CrystalDragon": [
+    256,
+    0
+   ],
+   "GalaxyJar": [
+    512,
+    0
+   ],
+   "CometRacer": [
+    0,
+    256
+   ],
+   "MoonBunnyLamp": [
+    256,
+    256
+   ],
+   "StarWand": [
+    512,
+    256
+   ],
+   "BlackHoleSpinner": [
+    0,
+    512
+   ],
+   "ToySatellite": [
+    256,
+    512
+   ]
+  },
+  "size": [
+   768,
+   768
+  ]
+ },
+ "Ancient": {
+  "file": "Renders/Toys/IndexAtlas/IndexAtlas_New_Ancient.png",
+  "rects": {
+   "GoldenMechTitan": [
+    0,
+    0
+   ],
+   "LuckyBlock": [
+    256,
+    0
+   ],
+   "IceCrown": [
+    512,
+    0
+   ],
+   "CrystalPhoenix": [
+    0,
+    256
+   ],
+   "InfinityToyBox": [
+    256,
+    256
+   ]
+  },
+  "size": [
+   768,
+   512
+  ]
+ }
+}

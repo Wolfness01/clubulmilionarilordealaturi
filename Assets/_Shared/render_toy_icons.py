@@ -4,7 +4,7 @@ Run headless:
   blender -b -P Assets/_Shared/render_toy_icons.py -- [filter]
 
 Output: Renders/Toys/<Rarity>/<ToyName>.png (512x512, transparent, 3/4 front view).
-Optional filter = substring of the .blend name (e.g. "Kite") to render only matches.
+Optional filter = substring of the .blend path (e.g. "Kite") to render only matches.
 """
 import bpy, os, sys, glob, math
 from mathutils import Vector, Matrix
@@ -20,7 +20,7 @@ args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 flt = args[0].lower() if args else ""
 
 files = sorted(glob.glob(os.path.join(ASSETS, "**", "SM_Toy_*.blend"), recursive=True))
-files = [f for f in files if "_Tests" not in f and flt in os.path.basename(f).lower()]
+files = [f for f in files if "_Tests" not in f and flt in f.lower()]  # filter matches the path (e.g. "newtoys")
 
 
 def setup_scene():

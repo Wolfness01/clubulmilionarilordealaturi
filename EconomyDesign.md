@@ -117,18 +117,18 @@ A slot holds either a **hatching present** or a **toy**. When a present is opene
 
 Speed Required replaces Power Required with the same thresholds. Toy counts per rarity are kept from the brainrot roster as targets until the toy roster is decided.
 
-| Rarity | Toy Count (target) | Speed Required | Plot | Base Income Lv.1 Default | Roulette Drop Chances |
+| Rarity | Toy Count | Speed Required | Plot | Base Income Lv.1 Default | Roulette Drop Chances |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Uncommon | 13 | 1 - 49 | Plot 1-2 | $2/s - $25/s | 90% Uncommon, 10% Rare |
-| Rare | 13 | 50 - 2.2K | Plot 3-4 | $75/s - $300/s | 30% Uncommon, 60% Rare, 10% Epic |
-| Epic | 11 | 2.2K - 33K | Plot 5 | $800/s - $3K/s | 25% Rare, 60% Epic, 13% Legendary, 2% Mythic |
-| Legendary | 10 | 33K - 225K | Plot 6 | $8K/s - $30K/s | 25% Epic, 58% Legendary, 14% Mythic, 3% Godly |
-| Mythic | 10 | 225K - 1.05M | Plot 7 | $45K/s - $80K/s | 25% Legendary, 56% Mythic, 15% Godly, 4% Secret |
-| Godly | 9 | 1.05M - 3.6M | Plot 8 | $120K/s - $220K/s | 25% Mythic, 56% Godly, 15% Secret, 4% Divine |
-| Secret | 8 | 3.6M - 10.5M | Plot 9 | $325K/s - $425K/s | 80% Godly, 20% Secret |
-| Divine | 8 | 10.5M - 30M | Plot 10 | $525K/s - $625K/s | 85% Secret, 15% Divine |
-| Celestial | 8 | 30M - 249,999,999 | Plot 11 | $650K/s - $700K/s | 85% Divine, 15% Celestial |
-| Ancient | 6 | 250M - 500M | Plot 12 | $900K/s - $1M/s | 75% Divine, 21% Celestial, 4% Ancient |
+| Uncommon | 26 | 1 - 49 | Plot 1-2 | $2/s - $25/s | 90% Uncommon, 10% Rare |
+| Rare | 26 | 50 - 2.2K | Plot 3-4 | $75/s - $300/s | 30% Uncommon, 60% Rare, 10% Epic |
+| Epic | 23 | 2.2K - 33K | Plot 5 | $800/s - $3K/s | 25% Rare, 60% Epic, 13% Legendary, 2% Mythic |
+| Legendary | 21 | 33K - 225K | Plot 6 | $8K/s - $30K/s | 25% Epic, 58% Legendary, 14% Mythic, 3% Godly |
+| Mythic | 21 | 225K - 1.05M | Plot 7 | $45K/s - $80K/s | 25% Legendary, 56% Mythic, 15% Godly, 4% Secret |
+| Godly | 19 | 1.05M - 3.6M | Plot 8 | $120K/s - $220K/s | 25% Mythic, 56% Godly, 15% Secret, 4% Divine |
+| Secret | 17 | 3.6M - 10.5M | Plot 9 | $325K/s - $425K/s | 80% Godly, 20% Secret |
+| Divine | 16 | 10.5M - 30M | Plot 10 | $525K/s - $625K/s | 85% Secret, 15% Divine |
+| Celestial | 16 | 30M - 249,999,999 | Plot 11 | $650K/s - $700K/s | 85% Divine, 15% Celestial |
+| Ancient | 11 | 250M - 500M | Plot 12 | $900K/s - $1M/s | 75% Divine, 21% Celestial, 4% Ancient |
 
 ## Speed System
 
@@ -277,7 +277,7 @@ Added 2026-11-15 (`RobuxShopConfig.SpeedPacks`, Robux shop "SPEED" section). Spe
 
 ## Toy Index rewards
 
-Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy of a rarity (in one mutation tab) unlocks a one-time reward of cash + Speed. It's a small boost on purpose: the cash is about 1-3 minutes of that rarity's full set income (Lv.1 Default), and the Speed is about 10-15% of the plot's requirement. Mutation tabs pay more because they're much harder to complete: Gold ×2, Emerald ×4, Diamond ×8. Santa's Gifts only has the Normal tab.
+Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy of a rarity (in one mutation tab) unlocks a one-time reward of cash + Speed. It's a small boost on purpose: the cash is about 1-3 minutes of that rarity's full set income (Lv.1 Default), and the Speed is about 10-15% of the plot's requirement. Mutation tabs pay more because they're much harder to complete: Gold ×2, Emerald ×4, Diamond ×8. Santa's Gifts only has the Normal tab. Since 2026-11-16 each rarity has about twice as many toys (26 Uncommon ... 11 Ancient), so completing a tab takes longer; the rewards were not changed.
 
 | Rarity | Cash | Speed |
 |---|---:|---:|
@@ -809,7 +809,22 @@ Final list (2026-11-09). Counts follow the Economy Master Chart (13 / 13 / 11 / 
 
 ### New toys (97-196)
 
-Built 2026-11-16 (CLAUDE.md "100 new toys"). They are showcase models only: incomes and drops are not configured yet. Base incomes still need to be assigned (for example in roster order, rarity minimum to maximum, like the first 96).
+Built and added to the game on 2026-11-16 (CLAUDE.md "100 new toys"). They drop from presents like the first 96 (equal chance among all toys of the rarity), earn money, can be upgraded, sold and stolen, and are in the Index.
+
+**Base incomes (Lv.1 Default, $/s):** each rarity keeps its min-max range; the new toys are spread evenly over the same range, between the first ones (new toy i of n = min + (max - min) * (i + 0.5) / n, rounded). So the money curve per rarity is unchanged, and the average toy of a rarity earns the same as before.
+
+| Rarity | New toy incomes in roster order |
+|---|---|
+| Uncommon | 3, 5, 6, 8, 10, 12, 14, 15, 17, 19, 21, 22, 24 |
+| Rare | 84, 101, 118, 136, 153, 170, 188, 205, 222, 239, 257, 274, 291 |
+| Epic | 892, 1,080, 1,260, 1,440, 1,620, 1,810, 1,990, 2,180, 2,360, 2,540, 2,720, 2,910 |
+| Legendary | 9,000, 11,000, 13,000, 15,000, 17,000, 19,000, 21,000, 23,000, 25,000, 27,000, 29,000 |
+| Mythic | 46,590, 49,770, 52,950, 56,140, 59,320, 62,500, 65,680, 68,860, 72,050, 75,230, 78,410 |
+| Godly | 125,000, 135,000, 145,000, 155,000, 165,000, 175,000, 185,000, 195,000, 205,000, 215,000 |
+| Secret | 330,560, 341,670, 352,780, 363,890, 375,000, 386,110, 397,220, 408,330, 419,440 |
+| Divine | 531,250, 543,750, 556,250, 568,750, 581,250, 593,750, 606,250, 618,750 |
+| Celestial | 653,120, 659,380, 665,620, 671,880, 678,120, 684,380, 690,620, 696,880 |
+| Ancient | 910,000, 930,000, 950,000, 970,000, 990,000 |
 
 | # | Toy | Rarity |
 |---:|---|---|

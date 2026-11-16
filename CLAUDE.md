@@ -110,7 +110,7 @@ The Ancient toy `HoloCard` (4 templates in `ServerStorage.Brainrots.Toys.HoloCar
 
 `IconModels` are unchanged (particles don't show in a ViewportFrame).
 
-### 100 new toys (2026-11-16, showcase only, **not configured**)
+### 100 new toys (2026-11-16, in the game, **not playtested**)
 
 Toys 97-196 (13 Uncommon, 13 Rare, 12 Epic, 11 Legendary, 11 Mythic, 10 Godly, 9 Secret, 8 Divine, 8 Celestial, 5 Ancient). The full list is in EconomyDesign.md "New toys (97-196)".
 
@@ -125,7 +125,14 @@ Toys 97-196 (13 Uncommon, 13 Rare, 12 Epic, 11 Legendary, 11 Mythic, 10 Godly, 9
   - The showcase models are `Workspace.Toys.<Rarity>.<Display name>.<Id>_<Default|Gold|Emerald|Diamond>`. They sit on the right side of each `TEMP - TOYS <RARITY>` platform (x0 + 140 onward, 3 toys per row from z −6).
   - Variants work like the existing toys: `MutationVisuals.Apply`, a `MutationVFX` part cloned from a same-rarity toy (emitters scaled to the toy), and the same-rarity nameplate. Glass parts are Glass 0.45 transparent, Neon parts are Neon, Ice parts (`ice` list in the defs) are Ice 0.15 transparent.
   - Attributes: `ToyId`, `Rarity`, `Mutation`, `NewToy = true`, `BaseIncome = 0`. The nameplate says "$?/s".
-- **Not done (the config step):** `ToyData` entries, incomes, the `ServerStorage.Brainrots.Toys` templates (`ToyRoot` + welds), `IconModels`, Index icons, idle animations (`ToyAnimData`). Until then the new toys never drop.
+- **Configured (same day):**
+  - **ToyData:** 100 entries (Order after the first toys of each rarity). Incomes are spread evenly over each rarity's existing range (EconomyDesign.md "New toys"). The BrainrotData TOY BRIDGE turns them into drop pool entries, so presents of that rarity now pick from the 26 / 26 / 23 / 21 / 21 / 19 / 17 / 16 / 16 / 11 toys equally. Selling, steal prices and upgrades all come from rarity + income, so they work too. Old ToyData: `ServerStorage.Backups."ToyData_2026-11-16"`.
+  - **Templates and icon models:** `ServerStorage.Brainrots.Toys.<Id>` (Normal / Golden / Diamond / Rainbow) and `ReplicatedStorage.IconModels.Toys.<Id>`, built from the showcase models by `ServerStorage.NewToysTemplater`. It adds an invisible `ToyRoot` (PrimaryPart) at the box centre with `ToyWeld`s, and the golf nameplate from a same-rarity template. It also writes the incomes onto the showcase nameplates. Re-run it after rebuilding the showcase.
+  - **Index:** icons rendered with `Assets/_Shared/render_toy_icons.py -- newtoys` (the filter now matches the path) into `Renders/Toys/<Rarity>/<Id>.png`. They are packed into one atlas per rarity (`Renders/Toys/IndexAtlas/`, 256 px tiles, ids in `atlas_ids.json`), so it took 10 uploads instead of 100.
+    - In `ToyIcons` the entries are `atlas(id, x, y)` = `{ Image, Locked, Rect = { x, y, 256 } }`, and `IndexController` sets `ImageRectOffset` / `ImageRectSize` from `Rect`.
+    - The Index grid now allows up to 7 columns and 4 rows (`CONFIG.MaxCols` / `MaxRows`): 26 toys = 7x4 ... Ancient 11 = 6x2. Old ToyIcons: `ServerStorage.Backups."ToyIcons_2026-11-16"`.
+  - **Idle animation:** none of their own yet; they use `ToyAnimData.Default` (bob + sway).
+  - **Not seen in a playtest:** a drop, the roulette, a toy placed on a stand, the Index.
 
 ### Presents on NPC plots (`StealService` + `PresentData`)
 
