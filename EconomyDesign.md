@@ -299,7 +299,7 @@ All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is mo
 
 Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. **Rewards are not decided yet:** every door is "?" and can't be opened until its rewards are set in `DailyRewardData.Days`. Opening door 24 gives the Advent Star trail. The table below is the old 7-day calendar, kept as a starting point for the 24 days (`DailyRewardData.OldWeek`).
 
-**Toy drops (issue 75, 2026-11-16):** the toy from a present is picked among the toys of its rarity; toys the player has never found weigh 3x (`PresentData.NewToyWeight`), so collections fill faster. The rarity (and so the income range) is unchanged.
+**Toy drops (issue 75, 2026-11-16):** the toy from a present is an equal pick among the toys of its rarity (a 3x weight for never-found toys was tried and reverted the same day, user: every toy must have the same chance). Special toys keep their own weights.
 
 ## Daily rewards (old 7-day calendar, replaced)
 
