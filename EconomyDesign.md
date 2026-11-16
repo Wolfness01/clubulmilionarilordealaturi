@@ -297,7 +297,7 @@ All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is mo
 
 ## Free Gift (like + join the group)
 
-Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting the game and joining the group: **x2 Money for 15 min + x2 Speed for 15 min + 2 spins** (the same timed boosts as the daily calendar: they count down only while online and stack with everything). A first version gave a present one rarity above the best toy + 5 spins; the user found it too strong for a new player (a Celestial present early on), so it became a small, short boost.
+Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting the game and joining the group: **x2 Money for 10 min + 2 spins** (issue 83, 2026-11-16; was x2 Money + x2 Speed for 15 min each) (the same timed boosts as the daily calendar: they count down only while online and stack with everything). A first version gave a present one rarity above the best toy + 5 spins; the user found it too strong for a new player (a Celestial present early on), so it became a small, short boost.
 
 ## Advent Calendar
 
