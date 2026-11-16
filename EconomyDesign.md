@@ -295,7 +295,13 @@ Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy 
 
 All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is more than half of it). Speed resets on rebirth like any Speed; a claimed reward can't be claimed again.
 
-## Daily rewards
+## Advent Calendar
+
+Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. **Rewards are not decided yet:** every door is "?" and can't be opened until its rewards are set in `DailyRewardData.Days`. Opening door 24 gives the Advent Star trail. The table below is the old 7-day calendar, kept as a starting point for the 24 days (`DailyRewardData.OldWeek`).
+
+**Toy drops (issue 75, 2026-11-16):** the toy from a present is picked among the toys of its rarity; toys the player has never found weigh 3x (`PresentData.NewToyWeight`), so collections fill faster. The rarity (and so the income range) is unchanged.
+
+## Daily rewards (old 7-day calendar, replaced)
 
 Built 2026-11-16 (`ReplicatedStorage.Shared.DailyRewardData`). One claim every 20h; missing 48h resets to day 1. Presents are the rarity of the player's best toy (so they stay useful at every stage without breaking the economy). Boosts only count down while the player is online.
 
