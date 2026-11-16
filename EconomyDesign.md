@@ -383,18 +383,20 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Source | Card | Multiplier | How you get it |
 |---|---|---:|---|
 | Ice Skates | – | x1 | Default |
-| Skis | +50% Luck | x1.5 | Spin wheel, 1% (duplicate = $100M) |
-| Sled | +75% Luck | x1.75 | VIP only |
-| Snowboard | +150% Luck | x2.5 | Robux, R$799 (best equipment, 2026-11-16) |
+| Skis | +60% Luck | x1.6 | Spin wheel, 1% (duplicate = $100M) |
+| Sled | +90% Luck | x1.9 | VIP only |
+| Snowboard | +167% Luck | x2.67 | Robux, R$799 (best equipment, 2026-11-16) |
 | Reindeer | +25% Luck | x1.25 | Cash, $100M (2026-11-15) |
 | Polar Bear | +50% Luck | x1.5 | Cash, $25B (2026-11-15) |
 | Santa's Sled | +75% Luck | x1.75 | Cash, $1T (2026-11-15) |
-| Snowmobile | +100% Luck | x2 | Robux, R$499 (2026-11-16: below the Snowboard) |
+| Snowmobile | +110% Luck | x2.1 | Robux, R$499 (2026-11-16: below the Snowboard) |
 | VIP | +50% Luck | x1.5 | VIP gamepass (R$499) |
 | "+100% Luck" pass | +100% Luck | x2 | Robux gamepass (`PermanentMutationLuckMultiplier`) |
 | Server Luck | +100% Luck | x2 | Robux, whole server, 15 min (`ServerMutationLuckMultiplier`) |
 
-**All sources multiply** (Snowmobile x2 × VIP x1.5 = x3 = "+200% Luck"; Snowboard x2.5 × VIP = x3.75). **2026-11-16 (user):** the Snowboard is the best equipment (highest Luck and price); the luck charts below named "Snowboard" are the x2 charts, which is now the Snowmobile. **Caps:** total x6 at most, and Default never drops under 25% (Gold/Emerald/Diamond are scaled down together if needed). Tuning knobs: `LuckData.VipMultiplier`, `MaxMultiplier`, `MinDefault`, `RevealSeconds`.
+**Issue 80 (2026-11-16, user):** equipment Luck raised: Skis x1.5 → x1.6, Sled x1.75 → x1.9, Snowmobile x2 → x2.1, Snowboard x2.5 → x2.67 (cards rewritten; the cash mounts are unchanged). The charts below are kept at their round reference multipliers (x1.5, x2, x2.625, x3), so they no longer match an exact item.
+
+**All sources multiply** (Snowmobile x2.1 × VIP x1.5 = x3.15 = "+215% Luck"; Snowboard x2.67 × VIP = x4.0; Sled + VIP = x2.85). **2026-11-16 (user):** the Snowboard is the best equipment (highest Luck and price). **Caps:** total x6 at most, and Default never drops under 25% (Gold/Emerald/Diamond are scaled down together if needed). Tuning knobs: `LuckData.VipMultiplier`, `MaxMultiplier`, `MinDefault`, `RevealSeconds`.
 
 Snowboard is the best equipment so it is worth buying on its own, even for VIPs (it costs more than VIP, which already includes the Sled). The Snowboard Developer Product must match the card price. Skis are not sold.
 
