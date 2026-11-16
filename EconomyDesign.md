@@ -301,24 +301,24 @@ Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting
 
 ## Advent Calendar
 
-Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Presents are the rarity of the player's best toy (+1 where noted); boosts count down only online.
+Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Boosts count down only online.
 
 | Day | Rewards | Day | Rewards |
 |---:|---|---:|---|
-| 1 | 3 spins | 13 | 7 spins |
-| 2 | 1 present | 14 | 2 presents, Gold or better |
+| 1 | 2 spins | 13 | 4 spins |
+| 2 | 1 Rare present | 14 | 2 Legendary presents, Gold or better |
 | 3 | x2 Money 30 min | 15 | x2 Speed 1h |
-| 4 | 5 spins | 16 | 3 presents |
-| 5 | 1 present, Gold or better | 17 | 10 spins |
-| 6 | 2 presents | 18 | 1 present +1 rarity, Gold or better |
-| 7 | 7 spins | 19 | 3 presents |
-| 8 | x2 Luck 30 min | 20 | x2 Money 1h + 5 spins |
-| 9 | 2 presents | 21 | 2 presents +1 rarity |
-| 10 | 5 spins | 22 | 10 spins |
-| 11 | 1 present +1 rarity | 23 | 3 presents, Gold or better |
-| 12 | **Advent Star trail** (owned: 10 spins) + 1 present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 15 spins) |
+| 4 | 3 spins | 16 | 2 Mythic presents |
+| 5 | 1 Rare present, Gold or better | 17 | 5 spins |
+| 6 | 2 Epic presents | 18 | 1 Godly present, Gold or better |
+| 7 | 3 spins | 19 | 2 Mythic presents |
+| 8 | x2 Luck 30 min | 20 | x2 Money 1h + 3 spins |
+| 9 | 2 Epic presents | 21 | 2 Godly presents |
+| 10 | 3 spins | 22 | 5 spins |
+| 11 | 1 Legendary present | 23 | 1 Secret present, Gold or better |
+| 12 | **Advent Star trail** (owned: 5 spins) + 1 Legendary present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 10 spins) |
 
-No VIP hours on the doors and only 4 timed x2 boosts (user, 2026-11-16: the first table had too many x2s); the rest is spins and presents.
+No VIP hours on the doors, only 4 timed x2 boosts and 28 spins in all (user, 2026-11-16: too many x2s and spins). Presents have a **fixed rarity per door** (`Rarity` on the reward) that climbs from Rare to Secret, the same for every player (the first table used the rarity of the player's best toy).
 
 **Opening all 24 doors: VIP for 30 days** (real days, also offline): x2 Money, +50% Luck, VIP tag; never the real VIP pass. Real VIP owners get x2 Money + x2 Luck for 3 hours instead. Shown openly at the bottom of the calendar.
 
