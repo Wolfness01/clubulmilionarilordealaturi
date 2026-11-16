@@ -406,13 +406,16 @@ TRAILS = {
                    P("ConfettiRed", "Confetti", 6, 0.34, speed=(5, 9), color=(255, 70, 85), accel=(0, -14, 0), spread=50, rotspeed=(-400, 400), le=0.2),
                    P("ConfettiGold", "Confetti", 6, 0.34, speed=(5, 9), color=(255, 215, 70), accel=(0, -14, 0), spread=50, rotspeed=(-400, 400), le=0.2),
                    P("ConfettiGreen", "Confetti", 6, 0.34, speed=(5, 9), color=(70, 225, 110), accel=(0, -14, 0), spread=50, rotspeed=(-400, 400), le=0.2)]),
+    # Blizzard v2 (issue 69, 2026-11-16): looked like Snow Dust (same pale blue, same flakes, fewer of them). Now a
+    # storm: deep blue -> violet wind ribbon with a white core, dark blue haze, a wall of big flakes + ice shards.
     "Blizzard": dict(
-        Layers=[L("Main", "Wind", 3.6, 20, [(0, (200, 228, 255)), (1, (120, 170, 255))], [(0, 0), (0.6, 0.35), (1, 1)], [(0, 0.8), (0.5, 1.2), (1, 1.5)], mode="Wrap", texlength=9, le=0.7, bright=1.6),
-                L("Mist", "Soft", 3.0, 14, (150, 200, 255), [(0, 0.5), (1, 1)], [(0, 1), (1, 1.3)], mode="Stretch", lift=-0.05, le=0.4),
-                L("Gale", "Wind", 0, 16, [(0, (200, 228, 255)), (1, (120, 170, 255))], [(0, 0.25), (0.6, 0.5), (1, 1)], [(0, 0.8), (1, 1.3)], mode="Wrap", texlength=9, plane="Up", y1=3.0, le=0.7, bright=1.4)],
-        Particles=[P("Flakes", "Snowflake", 26, 0.7, speed=(3, 8), spread=75, rotspeed=(-200, 200), le=0.6, bright=1.4),
-                   P("Snow", "SoftDot", 26, 0.28, speed=(3, 8), spread=75, shape=[(0, 1), (1, 1)], le=0.6, bright=1.5),
-                   P("Gusts", "SoftDot", 8, 2.6, life=(0.7, 1.0), speed=(1, 3), color=(215, 240, 255), shape=[(0, 0.4), (1, 1)], transp=[(0, 0.65), (1, 1)], le=0.3)]),
+        Layers=[L("Main", "Wind", 3.8, 20, [(0, (235, 248, 255)), (0.35, (90, 170, 255)), (1, (80, 70, 230))], [(0, 0), (0.6, 0.3), (1, 1)], [(0, 0.8), (0.5, 1.2), (1, 1.5)], mode="Wrap", texlength=9, le=0.7, bright=1.6),
+                L("Mist", "Soft", 3.4, 15, (60, 100, 230), [(0, 0.35), (1, 1)], [(0, 1), (1, 1.3)], mode="Stretch", lift=-0.05, le=0.4),
+                L("Gale", "Wind", 0, 16, [(0, (170, 225, 255)), (1, (90, 80, 235))], [(0, 0.15), (0.6, 0.4), (1, 1)], [(0, 0.8), (1, 1.3)], mode="Wrap", texlength=9, plane="Up", y1=3.2, le=0.7, bright=1.4)],
+        Particles=[P("Flakes", "Snowflake", 45, 1.0, speed=(4, 10), color=[(0, (170, 215, 255)), (1, (110, 140, 255))], spread=80, rotspeed=(-260, 260), le=0.6, bright=1.4),
+                   P("Shards", "Shard", 14, 0.8, speed=(4, 9), color=[(0, (200, 240, 255)), (1, (90, 150, 255))], accel=(0, -8, 0), spread=60, rotspeed=(-220, 220), le=0.8, bright=1.5),
+                   P("Frost", "Twinkle", 9, 0.65, life=(0.5, 0.8), color=(150, 220, 255), le=1, bright=2),
+                   P("Gusts", "SoftDot", 10, 2.8, life=(0.7, 1.0), speed=(1, 3), color=(110, 150, 255), shape=[(0, 0.4), (1, 1)], transp=[(0, 0.55), (1, 1)], le=0.3)]),
     "Frostfire": dict(
         Layers=[L("Main", "Flame", 3.0, 15, [(0, (90, 190, 255)), (0.45, (40, 120, 255)), (1, (30, 70, 220))], [(0, 0), (0.7, 0.2), (1, 1)], [(0, 1), (1, 0.5)], mode="Wrap", texlength=6, le=1, bright=2),
                 L("Inner", "Flame", 1.5, 9, [(0, (255, 240, 170)), (0.5, (255, 150, 40)), (1, (255, 60, 20))], [(0, 0), (0.6, 0.2), (1, 1)], [(0, 1), (1, 0.3)], mode="Wrap", texlength=5, lift=0.06, le=1, bright=2),
