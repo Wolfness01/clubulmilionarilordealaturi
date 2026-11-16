@@ -909,8 +909,8 @@ Built 2026-11-16 (CLAUDE.md "100 new toys"). They are showcase models only: inco
 | 190 | Black Hole Spinner | Celestial |
 | 191 | Toy Satellite | Celestial |
 | 192 | Golden Mech Titan | Ancient |
-| 193 | Pharaoh Sarcophagus Toy | Ancient |
-| 194 | Frost King Crown | Ancient |
+| 193 | Lucky Block | Ancient |
+| 194 | Ice Crown | Ancient |
 | 195 | Crystal Phoenix | Ancient |
 | 196 | Infinity Toy Box | Ancient |
 

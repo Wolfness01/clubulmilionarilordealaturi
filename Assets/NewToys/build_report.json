@@ -1055,28 +1055,6 @@
   "parts": 8,
   "ok": true
  },
- "PharaohSarcophagus": {
-  "name": "SM_Toy_Ancient_PharaohSarcophagus",
-  "tris": 464,
-  "size": [
-   3.5,
-   2.5,
-   3.58
-  ],
-  "parts": 8,
-  "ok": true
- },
- "FrostKingCrown": {
-  "name": "SM_Toy_Ancient_FrostKingCrown",
-  "tris": 786,
-  "size": [
-   2.1,
-   2.2,
-   3.8
-  ],
-  "parts": 8,
-  "ok": true
- },
  "CrystalPhoenix": {
   "name": "SM_Toy_Ancient_CrystalPhoenix",
   "tris": 672,
@@ -1097,6 +1075,28 @@
    3.8
   ],
   "parts": 10,
+  "ok": true
+ },
+ "LuckyBlock": {
+  "name": "SM_Toy_Ancient_LuckyBlock",
+  "tris": 1736,
+  "size": [
+   3.12,
+   3.11,
+   3.8
+  ],
+  "parts": 8,
+  "ok": true
+ },
+ "IceCrown": {
+  "name": "SM_Toy_Ancient_IceCrown",
+  "tris": 1218,
+  "size": [
+   3.33,
+   3.5,
+   3.69
+  ],
+  "parts": 8,
   "ok": true
  }
 }

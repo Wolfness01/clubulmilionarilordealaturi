@@ -118,12 +118,12 @@ Toys 97-196 (13 Uncommon, 13 Rare, 12 Epic, 11 Legendary, 11 Mythic, 10 Godly, 9
   - Build all or some: `blender --background --factory-startup --python build_new_toys.py [-- ToyId ...]`. Each toy is auto-scaled to its rarity's size (2.5 studs Uncommon to 3.8 Ancient, footprint at most 3.5, height at most 4.2). Max 2.7K tris.
   - Per toy it writes `SM_Toy_<Rarity>_<Id>.fbx/.blend` and `<name>_colors.json` (part colours, Neon parts, Glass parts). The preview render goes to `Renders/Toys_NewPreviews/<Rarity>/<Id>.png`.
   - The files stay in one folder until the user says to sort them into the rarity folders.
-- **Upload:** FBX upload as a group `Model` through Open Cloud works now (auto-approved). `combine_rarities.py` packs each rarity into `_Combined/SM_NewToys_<Rarity>.fbx`, with meshes named `<ToyId>__<Part>`, so a whole rarity is one upload. The pack asset ids are in `ServerStorage.NewToysBuilder` (`PACKS`).
+- **Upload:** FBX upload as a group `Model` through Open Cloud works now (auto-approved). `combine_rarities.py` packs each rarity into `_Combined/SM_NewToys_<Rarity>.fbx`, with meshes named `<ToyId>__<Part>`, so a whole rarity is one upload. The pack asset ids are in `ServerStorage.NewToysBuilder` (`PACKS`). Ancient was re-uploaded on 2026-11-16 (`126842587811172`) when the user replaced Pharaoh Sarcophagus with **Lucky Block** and Frost King Crown with **Ice Crown**.
 - **Studio:**
   - `ServerStorage.NewToysData` holds the part colours, Neon and Glass parts, and the roster order.
   - `ServerStorage.NewToysBuilder` splits a pack and builds the showcase: run `loadstring(ServerStorage.NewToysBuilder.Source)()("Rare")` in edit mode. Re-running replaces that rarity's new toys.
   - The showcase models are `Workspace.Toys.<Rarity>.<Display name>.<Id>_<Default|Gold|Emerald|Diamond>`. They sit on the right side of each `TEMP - TOYS <RARITY>` platform (x0 + 140 onward, 3 toys per row from z −6).
-  - Variants work like the existing toys: `MutationVisuals.Apply`, a `MutationVFX` part cloned from a same-rarity toy (emitters scaled to the toy), and the same-rarity nameplate. Glass parts are Glass 0.45 transparent, Neon parts are Neon.
+  - Variants work like the existing toys: `MutationVisuals.Apply`, a `MutationVFX` part cloned from a same-rarity toy (emitters scaled to the toy), and the same-rarity nameplate. Glass parts are Glass 0.45 transparent, Neon parts are Neon, Ice parts (`ice` list in the defs) are Ice 0.15 transparent.
   - Attributes: `ToyId`, `Rarity`, `Mutation`, `NewToy = true`, `BaseIncome = 0`. The nameplate says "$?/s".
 - **Not done (the config step):** `ToyData` entries, incomes, the `ServerStorage.Brainrots.Toys` templates (`ToyRoot` + welds), `IconModels`, Index icons, idle animations (`ToyAnimData`). Until then the new toys never drop.
 

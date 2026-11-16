@@ -1,0 +1,58 @@
+{
+ "id": "IceCrown",
+ "name": "Ice Crown",
+ "rarity": "Ancient",
+ "colors": {
+  "Ice": [
+   185,
+   225,
+   255
+  ],
+  "IceDeep": [
+   120,
+   185,
+   250
+  ],
+  "Frost": [
+   240,
+   250,
+   255
+  ],
+  "Gems": [
+   90,
+   230,
+   255
+  ],
+  "Gem2": [
+   180,
+   130,
+   255
+  ],
+  "Flake": [
+   225,
+   245,
+   255
+  ],
+  "Snow": [
+   250,
+   252,
+   255
+  ],
+  "Stand": [
+   150,
+   200,
+   245
+  ]
+ },
+ "neon": [
+  "Gems",
+  "Gem2",
+  "Flake"
+ ],
+ "glass": [],
+ "ice": [
+  "Ice",
+  "IceDeep",
+  "Stand"
+ ]
+}

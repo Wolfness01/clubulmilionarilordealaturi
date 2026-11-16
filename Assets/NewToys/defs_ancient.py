@@ -36,58 +36,93 @@ def b_goldenmechtitan():
         rod("GoldDark", (0, 0, 3.55), (math.sin(a) * 0.35, 0.05, 3.55 + math.cos(a) * 0.4), 0.04, segs=4, r2=0.01)
 
 
-@toy("PharaohSarcophagus", "Pharaoh Sarcophagus Toy", R_, {"Gold": (255, 200, 50), "Blue": (40, 70, 170), "Face": (210, 160, 90),
-     "Eyes": (30, 30, 40), "Gems": (60, 210, 230), "Red": (200, 50, 50), "Sand": (230, 200, 140), "Stone": (200, 175, 120)},
-     neon=("Gems",))
-def b_pharaohsarcophagus():
-    box("Sand", (0, 0.1, 0.08), (3.0, 2.2, 0.16), bev=0.05)
-    for p, s in (((-1.05, 0.5, 0.16), 0.75), ((1.1, 0.6, 0.16), 0.55)):
-        cyl("Stone", (p[0], p[1], p[2] + s * 0.5), s, s, segs=4, r2=0.0, rot=(0, 0, 45))
-    # upright coffin shape (front face toward -Y)
-    prof = [(-0.45, 0.2), (0.45, 0.2), (0.6, 1.9), (0.55, 2.4), (0.4, 2.9), (0, 3.15), (-0.4, 2.9), (-0.55, 2.4), (-0.6, 1.9)]
-    prism("Gold", [(x, z) for x, z in prof], -0.25, 0.3, rot=(0, 0, 90))
-    # headdress stripes
-    for i in range(6):
-        z = 2.3 + i * 0.12
-        w = 0.55 - abs(i - 2.5) * 0.04
-        box("Blue" if i % 2 == 0 else "Gold", (0, -0.27, z), (w * 2, 0.04, 0.08), bev=0)
-    blob("Face", (0, -0.3, 2.6), (0.22, 0.08, 0.26), subdiv=2)
-    for s in (1, -1):
-        box("Eyes", (s * 0.09, -0.38, 2.66), (0.1, 0.02, 0.04), bev=0)
-        box("Blue", (s * 0.45, -0.27, 2.2), (0.18, 0.04, 0.6), bev=0)
-    box("Blue", (0, -0.36, 2.25), (0.08, 0.03, 0.25), bev=0)
-    # crossed arms with crook and flail
-    for s in (1, -1):
-        bar("Gold", (s * 0.4, -0.32, 1.85), (-s * 0.15, -0.35, 1.6), 0.13, 0.08)
-    rod("Blue", (-0.2, -0.42, 2.15), (0.25, -0.42, 1.3), 0.04, segs=6)
-    rod("Gold", (0.2, -0.42, 2.15), (-0.25, -0.42, 1.3), 0.04, segs=6)
-    for i in range(5):
-        z = 0.55 + i * 0.22
-        box("Blue" if i % 2 == 0 else "Red", (0, -0.27, z), (0.9 - i * 0.02 + 0.2, 0.03, 0.1), bev=0)
-    sph("Gems", (0, -0.3, 1.25), 0.1, subdiv=1)
-    blob("Gold", (0, -0.28, 3.0), (0.08, 0.05, 0.12), subdiv=1)
-
-
-@toy("FrostKingCrown", "Frost King Crown", R_, {"Crown": (200, 225, 255), "Ice": (140, 200, 255), "Gems": (90, 230, 255),
-     "Gem2": (200, 120, 255), "Pillow": (60, 40, 140), "Tassels": (255, 205, 60), "Pedestal": (230, 235, 245), "Fur": (250, 252, 255)},
-     neon=("Gems", "Gem2"), smooth=("Pillow", "Fur"))
-def b_frostkingcrown():
-    cyl("Pedestal", (0, 0, 0.5), 0.75, 1.0, segs=8, r2=0.55)
-    cyl("Pedestal", (0, 0, 1.05), 0.85, 0.12, segs=8)
-    blob("Pillow", (0, 0, 1.3), (1.0, 1.0, 0.25), subdiv=2)
-    for sx in (1, -1):
-        for sy in (1, -1):
-            sph("Tassels", (sx * 0.85, sy * 0.85, 1.15), 0.1, subdiv=1)
-    torus("Fur", (0, 0, 1.6), 0.62, 0.14, seg=20, ring=6)
-    cyl("Crown", (0, 0, 1.95), 0.62, 0.55, segs=20)
+@toy("LuckyBlock", "Lucky Block", R_, {"Block": (255, 195, 30), "Edge": (235, 120, 20), "Marks": (255, 250, 225),
+     "Studs": (255, 225, 90), "Pedestal": (45, 35, 70), "Gold": (255, 205, 60), "Ring": (255, 220, 90), "Sparkles": (255, 245, 170)},
+     neon=("Marks", "Ring", "Sparkles"))
+def b_luckyblock():
+    # pedestal
+    cyl("Pedestal", (0, 0, 0.18), 1.45, 0.36, segs=8)
+    cyl("Gold", (0, 0, 0.4), 1.3, 0.08, segs=8)
+    cyl("Pedestal", (0, 0, 0.55), 1.0, 0.22, segs=8, r2=0.85)
+    torus("Ring", (0, 0, 0.72), 0.9, 0.06, seg=24, ring=4)
+    # floating block, a little tilted
+    S, cz = 2.1, 2.05
+    rot = (0, 0, 12)
+    box("Block", (0, 0, cz), (S, S, S), rot, bev=0.12)
+    h = S / 2
+    ca, sa = math.cos(math.radians(12)), math.sin(math.radians(12))
+    def R(x, y, z):
+        return (x * ca - y * sa, x * sa + y * ca, z)
+    # orange edge frame
+    for a in (-1, 1):
+        for b in (-1, 1):
+            box("Edge", R(a * h, b * h, cz), (0.22, 0.22, S + 0.06), rot, bev=0.04)
+            box("Edge", R(a * h, 0, cz + b * h), (0.22, S + 0.06, 0.22), rot, bev=0.04)
+            box("Edge", R(0, a * h, cz + b * h), (S + 0.06, 0.22, 0.22), rot, bev=0.04)
+            sph("Studs", R(a * h, b * h, cz + h), 0.16, subdiv=1)
+            sph("Studs", R(a * h, b * h, cz - h), 0.16, subdiv=1)
+    # a "?" on the 4 sides and the top
+    Q = [(-0.32, 0.38), (-0.2, 0.55), (0.2, 0.55), (0.34, 0.38), (0.32, 0.12), (0.0, -0.08), (0.0, -0.3)]
+    faces = [((1, 0, 0), (0, 0, 1), (0, -1, 0)), ((0, 1, 0), (0, 0, 1), (1, 0, 0)), ((-1, 0, 0), (0, 0, 1), (0, 1, 0)),
+             ((0, -1, 0), (0, 0, 1), (-1, 0, 0)), ((1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    for u, v, n in faces:
+        def P(a, b):
+            x = u[0] * a + v[0] * b + n[0] * (h + 0.03)
+            y = u[1] * a + v[1] * b + n[1] * (h + 0.03)
+            z = u[2] * a + v[2] * b + n[2] * (h + 0.03)
+            return R(x, y, cz + z)
+        for i in range(len(Q) - 1):
+            bar("Marks", P(*Q[i]), P(*Q[i + 1]), 0.17, 0.17)
+        sph("Marks", P(0, -0.58), 0.12, subdiv=1)
+    # sparkles around
     for k in range(8):
-        a = math.radians(k * 45)
-        x, y = 0.6 * math.cos(a), 0.6 * math.sin(a)
-        h = 0.9 if k % 2 == 0 else 0.6
-        cyl("Ice", (x, y, 2.2 + h / 2), 0.13, h, segs=5, r2=0.0)
-        sph("Gems" if k % 2 == 0 else "Gem2", (x * 1.04, y * 1.04, 1.95), 0.09, subdiv=1)
-    cyl("Ice", (0, 0, 2.65), 0.15, 1.2, segs=6, r2=0.0)
-    sph("Gem2", (0, 0, 3.3), 0.15, subdiv=1)
+        a = math.radians(k * 45 + 20)
+        sph("Sparkles", (1.6 * math.cos(a), 1.6 * math.sin(a), 1.2 + (k % 4) * 0.55), 0.07, subdiv=1)
+    for p in ((1.25, -0.9, 3.4), (-1.3, 0.6, 3.2), (0.2, -1.2, 3.6)):
+        star("Gold", p, 0.22, 0.09, 0.07)
+
+
+@toy("IceCrown", "Ice Crown", R_, {"Ice": (185, 225, 255), "IceDeep": (120, 185, 250), "Frost": (240, 250, 255),
+     "Gems": (90, 230, 255), "Gem2": (180, 130, 255), "Flake": (225, 245, 255), "Snow": (250, 252, 255), "Stand": (150, 200, 245)},
+     neon=("Gems", "Gem2", "Flake"), ice=("Ice", "IceDeep", "Stand"), smooth=("Snow",))
+def b_icecrown():
+    # snowy mound with a frosted ice stand
+    blob("Snow", (0, 0, 0.15), (1.6, 1.6, 0.25), subdiv=2)
+    cyl("Stand", (0, 0, 0.55), 0.95, 0.6, segs=6, r2=0.75)
+    cyl("Frost", (0, 0, 0.88), 1.05, 0.08, segs=6)
+    for k in range(6):
+        a = math.radians(k * 60 + 30)
+        cyl("IceDeep", (1.25 * math.cos(a), 1.25 * math.sin(a), 0.45), 0.13, 0.5 + 0.15 * (k % 2), segs=5, r2=0.0)
+    # crown band of ice (slightly flared)
+    z0 = 0.92
+    cyl("Ice", (0, 0, z0 + 0.35), 0.85, 0.7, segs=16, r2=0.95)
+    torus("Frost", (0, 0, z0 + 0.03), 0.85, 0.07, seg=20, ring=4)
+    torus("Frost", (0, 0, z0 + 0.7), 0.95, 0.07, seg=20, ring=4)
+    # jagged ice spikes around the rim, leaning out
+    N = 10
+    for k in range(N):
+        a = math.radians(k * 360 / N)
+        hgt = (1.5 if k % 2 == 0 else 0.95) + (0.25 if k == 7 else 0)
+        base = (0.88 * math.cos(a), 0.88 * math.sin(a), z0 + 0.7)
+        tip = (1.15 * math.cos(a), 1.15 * math.sin(a), z0 + 0.7 + hgt)
+        rod("Ice" if k % 2 == 0 else "IceDeep", base, tip, 0.22 if k % 2 == 0 else 0.17, segs=5, r2=0.01)
+        sph("Gems" if k % 2 == 0 else "Gem2", (0.97 * math.cos(a), 0.97 * math.sin(a), z0 + 0.38), 0.09, subdiv=1)
+        # little icicles hanging under the band
+        cyl("Ice", (0.9 * math.cos(a + 0.3), 0.9 * math.sin(a + 0.3), z0 - 0.05), 0.06, 0.25, segs=4, r2=0.0, rot=(180, 0, 0))
+    # tall centre crystal + big snowflake emblem on the front
+    cyl("IceDeep", (0, 0, z0 + 1.2), 0.3, 1.0, segs=6, r2=0.25)
+    cyl("Ice", (0, 0, z0 + 2.0), 0.25, 0.7, segs=6, r2=0.0)
+    sph("Gem2", (0, 0, z0 + 1.75), 0.14, subdiv=1)
+    c = (0, -0.98, z0 + 0.4)
+    for k in range(3):
+        box("Flake", c, (0.55, 0.05, 0.07), (0, k * 60, 0), bev=0)
+    for k in range(6):
+        a = math.radians(k * 60)
+        for s in (1, -1):
+            p0 = (c[0] + 0.16 * math.cos(a), c[1], c[2] + 0.16 * math.sin(a))
+            p1 = (p0[0] + 0.1 * math.cos(a + s * 0.8), c[1], p0[2] + 0.1 * math.sin(a + s * 0.8))
+            bar("Flake", p0, p1, 0.04, 0.04)
+    sph("Gems", (c[0], c[1] - 0.03, c[2]), 0.07, subdiv=1)
 
 
 @toy("CrystalPhoenix", "Crystal Phoenix", R_, {"Crystal": (255, 170, 230), "CrystalDeep": (220, 90, 200), "Gold": (255, 205, 60),

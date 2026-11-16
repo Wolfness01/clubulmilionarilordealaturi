@@ -1,0 +1,54 @@
+{
+ "id": "LuckyBlock",
+ "name": "Lucky Block",
+ "rarity": "Ancient",
+ "colors": {
+  "Block": [
+   255,
+   195,
+   30
+  ],
+  "Edge": [
+   235,
+   120,
+   20
+  ],
+  "Marks": [
+   255,
+   250,
+   225
+  ],
+  "Studs": [
+   255,
+   225,
+   90
+  ],
+  "Pedestal": [
+   45,
+   35,
+   70
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ],
+  "Ring": [
+   255,
+   220,
+   90
+  ],
+  "Sparkles": [
+   255,
+   245,
+   170
+  ]
+ },
+ "neon": [
+  "Marks",
+  "Ring",
+  "Sparkles"
+ ],
+ "glass": [],
+ "ice": []
+}

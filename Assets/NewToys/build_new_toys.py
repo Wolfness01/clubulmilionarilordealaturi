@@ -1,7 +1,7 @@
 # Builds the 100 new toys (roster 97-196) headless, flat into Assets/NewToys/ so they can be bulk-imported.
 #   blender --background --factory-startup --python build_new_toys.py [-- ToyId ToyId ...]
 # Toy definitions live in defs_<rarity>.py (one @toy function per toy, using the toy_lib.py helpers + the extras below).
-# Per toy: SM_Toy_<Rarity>_<Id>.fbx / .blend, <name>_colors.json (part colours, Neon parts, Glass parts);
+# Per toy: SM_Toy_<Rarity>_<Id>.fbx / .blend, <name>_colors.json (part colours, Neon, Glass and Ice parts);
 # preview render -> Renders/Toys_NewPreviews/<Rarity>/<Id>.png.
 # Every toy is auto-scaled to its rarity's size (largest side), never wider than 3.5 studs or taller than 4.2.
 import bpy, os, sys, json, math, traceback, time
@@ -102,9 +102,9 @@ def eyes(white, pupil, c, gap, r=0.14, fwd=-1):
 REG = []
 
 
-def toy(tid, name, rarity, colors, neon=(), glass=(), smooth=()):
+def toy(tid, name, rarity, colors, neon=(), glass=(), smooth=(), ice=()):
     def deco(fn):
-        REG.append(dict(id=tid, name=name, rarity=rarity, colors=colors, neon=list(neon), glass=list(glass),
+        REG.append(dict(id=tid, name=name, rarity=rarity, colors=colors, neon=list(neon), glass=list(glass), ice=list(ice),
                         smooth=tuple(smooth), fn=fn.__name__))
         return fn
     return deco
@@ -192,7 +192,7 @@ for t in todo:
         with open(os.path.join(DIR, name + "_colors.json"), "w") as f:
             json.dump({"id": t["id"], "name": t["name"], "rarity": t["rarity"],
                        "colors": {k: v for k, v in t["colors"].items() if k in used},
-                       "neon": [n for n in t["neon"] if n in used], "glass": [n for n in t["glass"] if n in used]}, f, indent=1)
+                       "neon": [n for n in t["neon"] if n in used], "glass": [n for n in t["glass"] if n in used], "ice": [n for n in t["ice"] if n in used]}, f, indent=1)
         bpy.ops.wm.save_as_mainfile(filepath=os.path.join(DIR, name + ".blend"))
         with bpy.context.temp_override(selected_objects=objs, active_object=objs[0]):
             bpy.ops.export_scene.fbx(filepath=os.path.join(DIR, name + ".fbx"), use_selection=True,
