@@ -177,7 +177,7 @@ Example (issue 16): **52 Speed** = 66.9 WalkSpeed. That outruns only plot 1 (35.
 ## Presents on Plots
 
 Set 2026-11-09 (`ReplicatedStorage.Shared.PresentData`):
-- Every NPC plot always holds **8 presents** at random free spots (was 5; raised 2026-11-11 when the plots grew to 162 × 200-340 studs). **16 during the Blizzard event.**
+- Every NPC plot always holds **12 presents** at random free spots (issue 82, 2026-11-17: plots 2x longer, 162 × 400-680 studs; was 8, and 5 before 2026-11-11). **24 during the Blizzard event.** Longer plots mean longer runs home: escaping plot 12 now crosses ~6,400 studs (~35s at 187 WalkSpeed), so each steal takes more time. Speed requirements and enemy speeds are unchanged.
 - A present's rarity rolls on the plot's drop table (below) and its mutation on the mutation table (below) **when it appears**.
 - Despawn timer: **12-18s**, ×0.7 for each rarity step above the plot's rarity, ×0.8 Gold / ×0.65 Emerald / ×0.5 Diamond, never under 5s. A despawned or stolen present is replaced at a random spot.
 - Steal = hold E 0.5s. **One steal per run.** The plot's enemy chases the thief. The present becomes yours (saved) only when you reach the main island; caught = present lost, respawn at your base.
