@@ -388,19 +388,9 @@ After a rebirth or a rebirth skip, `RebirthService` fires `Remotes.Rebirth_FX:Fi
 
 `StarterGui.Money.MoneyDisplay` no longer jumps: the cash counts to its new value (0.6s for normal gains such as selling, spin wheel, Robux, offline cash; 0.3s down when spending). Cash collected on a money pad is held back while the 7 bills of `CashCollectBurstClient` fly to the player: the collect sits in the local player attribute `MoneyHudPending`, each bill that reaches the player (or is removed) releases 1/7 and the last one the rest, so the number counts up bill by bill and finishes with the last bill (~1.4s after touching the pad). Rises wait `GRACE_SECONDS` 0.15 for their bills (the server adds the cash just before it fires `cashCollected`); unreleased collects expire after 3s. Old scripts: `ServerStorage.Backups."MoneyHudSync_2026-11-14"`. Auto Collect adds cash without bills, so it uses the normal count-up. (`StarterGui."friend boost".MoneyDisplay` is a leftover copy that waits forever for a "Money scris" label; harmless.)
 
-### Toy upgrade panels v2 (2026-11-16, seen in an edit-mode preview, not playtested)
+### Toy upgrade panels v2 (2026-11-16, UNDONE by the user the same day)
 
-The `Panou upgrade` panels under the stands (40 on the bases + 16 in `ServerStorage."Platforme baze"`) have a new `SurfaceGui buton upgrade` (PixelsPerStud 100, LightInfluence 0). Old look: `ServerStorage.Backups."UpgradePanels_2026-11-16"`.
-- **Gui:** a 3D button (`Lip` + `Top` with a `Face` gradient), plus studs, gloss and a `Shine` in a `CornerClip`. On the left is an icon `Bubble` (a built up-`Arrow`, or a pack `Icon`). The panel part itself is now dark navy SmoothPlastic.
-- **Labels:** the server still writes only the raw labels `cost` (big, top) and `level` (in the `LevelPill`); the names and the writers are unchanged (`BrainrotPlotUtil`, StealService Instant Unwrap / Ready).
-- **`StarterPlayerScripts.UpgradePanelClient`** hides those raw labels and draws `CostShow` / `LevelShow`, with a colour and icon per state:
-  - upgrade: green, up arrow, "$1.2K" + "Lvl 3 > 4". On your own base it turns grey (`Poor`) when you can't afford it, read from `player.Money`.
-  - MAX: gold, star, "MAX!" + "Lvl 100".
-  - empty stand: blue, gift, "Place a present".
-  - Instant Unwrap: purple, lightning, Robux glyph (Builder Sans, RichText) + price, "Instant unwrap".
-  - ready: pink, gift, "Ready!" + "Open it!".
-  - Within 70 studs: a shine sweep, and the arrow bobs when the upgrade is affordable.
-- **Without the client** the raw labels still read fine (except the Robux glyph). New panels added by base upgrades are picked up through `Baze.DescendantAdded`. Hover zoom (`PanouUpgradeHover`) and the Night glow (`EventData`) still apply.
+A premium restyle of the `Panou upgrade` panels was built and then undone, so all 56 panels have the original orange gui again. The v2 pieces are kept in `ServerStorage.Backups."UpgradePanels_2026-11-16"`, which holds the original panels and the disabled `UpgradePanelClient`, the per-state colours/icons client. Ask the user before trying again.
 
 ### Money button press (built 2026-11-11, **not playtested**)
 
