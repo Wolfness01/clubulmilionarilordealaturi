@@ -1,0 +1,44 @@
+{
+ "id": "DragonPlush",
+ "name": "Dragon Plush",
+ "rarity": "Legendary",
+ "colors": {
+  "Body": [
+   70,
+   180,
+   90
+  ],
+  "Belly": [
+   255,
+   225,
+   120
+  ],
+  "Wings": [
+   40,
+   130,
+   200
+  ],
+  "Horns": [
+   250,
+   245,
+   225
+  ],
+  "Spikes": [
+   255,
+   140,
+   30
+  ],
+  "Eyes": [
+   30,
+   30,
+   35
+  ],
+  "White": [
+   250,
+   250,
+   250
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

@@ -1,0 +1,57 @@
+{
+ "id": "DJTurntable",
+ "name": "DJ Turntable",
+ "rarity": "Mythic",
+ "colors": {
+  "Deck": [
+   40,
+   40,
+   50
+  ],
+  "Platter": [
+   190,
+   195,
+   205
+  ],
+  "Vinyl": [
+   25,
+   25,
+   30
+  ],
+  "Label": [
+   255,
+   60,
+   150
+  ],
+  "Arm": [
+   220,
+   220,
+   225
+  ],
+  "Sliders": [
+   60,
+   255,
+   200
+  ],
+  "Knobs": [
+   255,
+   205,
+   40
+  ],
+  "Phones": [
+   225,
+   40,
+   45
+  ],
+  "Band": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [
+  "Sliders",
+  "Label"
+ ],
+ "glass": []
+}

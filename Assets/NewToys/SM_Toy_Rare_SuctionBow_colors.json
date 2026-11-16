@@ -1,0 +1,44 @@
+{
+ "id": "SuctionBow",
+ "name": "Suction-Cup Bow",
+ "rarity": "Rare",
+ "colors": {
+  "Bow": [
+   40,
+   160,
+   80
+  ],
+  "Grip": [
+   255,
+   205,
+   40
+  ],
+  "String": [
+   250,
+   250,
+   250
+  ],
+  "Arrow": [
+   40,
+   110,
+   230
+  ],
+  "Cup": [
+   230,
+   40,
+   45
+  ],
+  "Feathers": [
+   255,
+   140,
+   30
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

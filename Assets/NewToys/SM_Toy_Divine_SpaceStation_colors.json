@@ -1,0 +1,51 @@
+{
+ "id": "SpaceStation",
+ "name": "Toy Space Station",
+ "rarity": "Divine",
+ "colors": {
+  "Hub": [
+   235,
+   235,
+   240
+  ],
+  "Ring": [
+   190,
+   195,
+   205
+  ],
+  "Panels": [
+   40,
+   70,
+   170
+  ],
+  "Gold": [
+   230,
+   175,
+   60
+  ],
+  "Lights": [
+   90,
+   220,
+   255
+  ],
+  "Stand": [
+   40,
+   40,
+   55
+  ],
+  "Ship": [
+   250,
+   250,
+   250
+  ],
+  "ShipRed": [
+   225,
+   40,
+   45
+  ]
+ },
+ "neon": [
+  "Lights"
+ ],
+ "glass": []
+}

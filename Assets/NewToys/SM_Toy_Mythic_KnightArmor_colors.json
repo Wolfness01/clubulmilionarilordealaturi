@@ -1,0 +1,44 @@
+{
+ "id": "KnightArmor",
+ "name": "Knight Armor Set",
+ "rarity": "Mythic",
+ "colors": {
+  "Steel": [
+   200,
+   205,
+   215
+  ],
+  "Dark": [
+   60,
+   60,
+   70
+  ],
+  "Plume": [
+   225,
+   40,
+   45
+  ],
+  "Gold": [
+   255,
+   200,
+   50
+  ],
+  "Shield": [
+   40,
+   90,
+   200
+  ],
+  "Wood": [
+   130,
+   85,
+   50
+  ],
+  "Base": [
+   90,
+   90,
+   100
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

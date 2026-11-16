@@ -1,0 +1,51 @@
+{
+ "id": "ToyTreehouse",
+ "name": "Toy Treehouse",
+ "rarity": "Mythic",
+ "colors": {
+  "Trunk": [
+   120,
+   80,
+   45
+  ],
+  "Leaves": [
+   70,
+   170,
+   70
+  ],
+  "Leaves2": [
+   100,
+   200,
+   90
+  ],
+  "House": [
+   220,
+   170,
+   100
+  ],
+  "Roof": [
+   210,
+   60,
+   50
+  ],
+  "Window": [
+   130,
+   200,
+   245
+  ],
+  "Ladder": [
+   180,
+   130,
+   80
+  ],
+  "Grass": [
+   90,
+   180,
+   80
+  ]
+ },
+ "neon": [],
+ "glass": [
+  "Window"
+ ]
+}

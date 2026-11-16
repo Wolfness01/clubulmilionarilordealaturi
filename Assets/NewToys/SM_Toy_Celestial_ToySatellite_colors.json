@@ -1,0 +1,46 @@
+{
+ "id": "ToySatellite",
+ "name": "Toy Satellite",
+ "rarity": "Celestial",
+ "colors": {
+  "Body": [
+   230,
+   175,
+   60
+  ],
+  "Foil": [
+   250,
+   210,
+   90
+  ],
+  "Panels": [
+   40,
+   70,
+   170
+  ],
+  "Frame": [
+   200,
+   205,
+   215
+  ],
+  "Dish": [
+   240,
+   240,
+   245
+  ],
+  "Lights": [
+   90,
+   255,
+   140
+  ],
+  "Stand": [
+   40,
+   40,
+   55
+  ]
+ },
+ "neon": [
+  "Lights"
+ ],
+ "glass": []
+}

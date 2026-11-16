@@ -1,0 +1,24 @@
+{
+ "id": "StickyHand",
+ "name": "Stretchy Sticky Hand",
+ "rarity": "Uncommon",
+ "colors": {
+  "Hand": [
+   90,
+   230,
+   90
+  ],
+  "String": [
+   70,
+   200,
+   80
+  ],
+  "Base": [
+   250,
+   120,
+   200
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

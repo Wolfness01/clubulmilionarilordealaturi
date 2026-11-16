@@ -1,0 +1,42 @@
+{
+ "id": "RobotDragon",
+ "name": "Robot Dragon",
+ "rarity": "Godly",
+ "colors": {
+  "Metal": [
+   150,
+   160,
+   180
+  ],
+  "Dark": [
+   55,
+   60,
+   75
+  ],
+  "Accent": [
+   255,
+   90,
+   40
+  ],
+  "Eyes": [
+   60,
+   220,
+   255
+  ],
+  "Core": [
+   60,
+   220,
+   255
+  ],
+  "Wings": [
+   90,
+   100,
+   125
+  ]
+ },
+ "neon": [
+  "Eyes",
+  "Core"
+ ],
+ "glass": []
+}

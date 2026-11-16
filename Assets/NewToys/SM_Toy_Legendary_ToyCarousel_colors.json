@@ -1,0 +1,56 @@
+{
+ "id": "ToyCarousel",
+ "name": "Toy Carousel",
+ "rarity": "Legendary",
+ "colors": {
+  "Base": [
+   250,
+   250,
+   250
+  ],
+  "Trim": [
+   255,
+   200,
+   50
+  ],
+  "Canopy": [
+   225,
+   40,
+   45
+  ],
+  "CStripe": [
+   250,
+   250,
+   250
+  ],
+  "Pole": [
+   255,
+   200,
+   50
+  ],
+  "Horse1": [
+   250,
+   250,
+   250
+  ],
+  "Horse2": [
+   250,
+   160,
+   200
+  ],
+  "Saddle": [
+   60,
+   120,
+   230
+  ],
+  "Lights": [
+   255,
+   240,
+   150
+  ]
+ },
+ "neon": [
+  "Lights"
+ ],
+ "glass": []
+}

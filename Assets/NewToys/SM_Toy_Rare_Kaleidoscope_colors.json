@@ -1,0 +1,39 @@
+{
+ "id": "Kaleidoscope",
+ "name": "Kaleidoscope",
+ "rarity": "Rare",
+ "colors": {
+  "Tube": [
+   130,
+   60,
+   200
+  ],
+  "Bands": [
+   255,
+   205,
+   40
+  ],
+  "Prism": [
+   90,
+   220,
+   240
+  ],
+  "Gems": [
+   250,
+   110,
+   190
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ],
+  "Eye": [
+   40,
+   40,
+   45
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

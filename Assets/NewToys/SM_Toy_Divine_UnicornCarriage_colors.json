@@ -1,0 +1,58 @@
+{
+ "id": "UnicornCarriage",
+ "name": "Unicorn Carriage",
+ "rarity": "Divine",
+ "colors": {
+  "Carriage": [
+   250,
+   170,
+   220
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ],
+  "Wheels": [
+   255,
+   205,
+   60
+  ],
+  "Window": [
+   190,
+   230,
+   255
+  ],
+  "Unicorn": [
+   250,
+   250,
+   255
+  ],
+  "Mane": [
+   190,
+   120,
+   240
+  ],
+  "Horn": [
+   255,
+   230,
+   120
+  ],
+  "Hooves": [
+   255,
+   205,
+   60
+  ],
+  "Base": [
+   120,
+   200,
+   120
+  ]
+ },
+ "neon": [
+  "Horn"
+ ],
+ "glass": [
+  "Window"
+ ]
+}

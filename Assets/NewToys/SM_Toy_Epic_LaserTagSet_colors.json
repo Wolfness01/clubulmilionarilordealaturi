@@ -1,0 +1,42 @@
+{
+ "id": "LaserTagSet",
+ "name": "Laser Tag Set",
+ "rarity": "Epic",
+ "colors": {
+  "Body": [
+   40,
+   45,
+   60
+  ],
+  "Shell": [
+   60,
+   200,
+   255
+  ],
+  "Light": [
+   60,
+   255,
+   255
+  ],
+  "Red": [
+   255,
+   50,
+   70
+  ],
+  "Target": [
+   250,
+   250,
+   250
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [
+  "Light",
+  "Red"
+ ],
+ "glass": []
+}

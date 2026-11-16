@@ -1,0 +1,47 @@
+{
+ "id": "WizardWand",
+ "name": "Wizard Wand",
+ "rarity": "Legendary",
+ "colors": {
+  "Cushion": [
+   140,
+   50,
+   180
+  ],
+  "Tassels": [
+   255,
+   205,
+   40
+  ],
+  "Pedestal": [
+   60,
+   60,
+   80
+  ],
+  "Wand": [
+   110,
+   70,
+   40
+  ],
+  "Gold": [
+   255,
+   205,
+   40
+  ],
+  "Star": [
+   255,
+   240,
+   120
+  ],
+  "Orbs": [
+   150,
+   220,
+   255
+  ]
+ },
+ "neon": [
+  "Star",
+  "Orbs"
+ ],
+ "glass": []
+}

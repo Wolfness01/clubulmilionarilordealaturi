@@ -1,0 +1,61 @@
+{
+ "id": "SolarSystemMobile",
+ "name": "Solar System Mobile",
+ "rarity": "Celestial",
+ "colors": {
+  "Stand": [
+   40,
+   40,
+   60
+  ],
+  "Arms": [
+   255,
+   205,
+   60
+  ],
+  "Sun": [
+   255,
+   190,
+   40
+  ],
+  "Mercury": [
+   180,
+   170,
+   160
+  ],
+  "Earth": [
+   60,
+   140,
+   240
+  ],
+  "Mars": [
+   220,
+   90,
+   50
+  ],
+  "Jupiter": [
+   230,
+   170,
+   110
+  ],
+  "Saturn": [
+   240,
+   210,
+   140
+  ],
+  "Neptune": [
+   80,
+   110,
+   240
+  ],
+  "Rings": [
+   250,
+   230,
+   170
+  ]
+ },
+ "neon": [
+  "Sun"
+ ],
+ "glass": []
+}

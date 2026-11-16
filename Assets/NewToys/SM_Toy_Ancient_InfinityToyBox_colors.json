@@ -1,0 +1,63 @@
+{
+ "id": "InfinityToyBox",
+ "name": "Infinity Toy Box",
+ "rarity": "Ancient",
+ "colors": {
+  "Box": [
+   150,
+   60,
+   200
+  ],
+  "Gold": [
+   255,
+   200,
+   50
+  ],
+  "Inside": [
+   40,
+   20,
+   60
+  ],
+  "Glow": [
+   255,
+   230,
+   140
+  ],
+  "Infinity": [
+   90,
+   230,
+   255
+  ],
+  "Ball": [
+   230,
+   50,
+   60
+  ],
+  "Duck": [
+   255,
+   215,
+   40
+  ],
+  "Block": [
+   60,
+   140,
+   240
+  ],
+  "Bear": [
+   180,
+   120,
+   70
+  ],
+  "Star": [
+   255,
+   240,
+   120
+  ]
+ },
+ "neon": [
+  "Glow",
+  "Infinity",
+  "Star"
+ ],
+ "glass": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": "MinigunBlaster",
+ "name": "Minigun Water Blaster",
+ "rarity": "Godly",
+ "colors": {
+  "Body": [
+   255,
+   140,
+   30
+  ],
+  "Barrels": [
+   60,
+   200,
+   255
+  ],
+  "Dark": [
+   50,
+   55,
+   65
+  ],
+  "Tank": [
+   90,
+   220,
+   255
+  ],
+  "Water": [
+   60,
+   140,
+   245
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ],
+  "Grip": [
+   40,
+   40,
+   45
+  ]
+ },
+ "neon": [],
+ "glass": [
+  "Tank"
+ ]
+}

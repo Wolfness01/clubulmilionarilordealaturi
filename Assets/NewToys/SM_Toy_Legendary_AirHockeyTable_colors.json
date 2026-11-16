@@ -1,0 +1,54 @@
+{
+ "id": "AirHockeyTable",
+ "name": "Air Hockey Table",
+ "rarity": "Legendary",
+ "colors": {
+  "Table": [
+   40,
+   110,
+   220
+  ],
+  "Top": [
+   250,
+   250,
+   250
+  ],
+  "Rail": [
+   225,
+   40,
+   45
+  ],
+  "Lines": [
+   225,
+   40,
+   45
+  ],
+  "Goal": [
+   40,
+   40,
+   45
+  ],
+  "Mallet1": [
+   255,
+   205,
+   40
+  ],
+  "Mallet2": [
+   90,
+   220,
+   90
+  ],
+  "Puck": [
+   40,
+   40,
+   45
+  ],
+  "Legs": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

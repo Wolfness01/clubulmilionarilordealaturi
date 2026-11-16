@@ -1,0 +1,29 @@
+{
+ "id": "JumpRope",
+ "name": "Jump Rope",
+ "rarity": "Uncommon",
+ "colors": {
+  "Handle": [
+   220,
+   40,
+   45
+  ],
+  "Caps": [
+   250,
+   250,
+   250
+  ],
+  "Rope": [
+   255,
+   205,
+   40
+  ],
+  "Base": [
+   60,
+   150,
+   230
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

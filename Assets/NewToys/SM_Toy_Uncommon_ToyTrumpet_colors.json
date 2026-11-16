@@ -1,0 +1,29 @@
+{
+ "id": "ToyTrumpet",
+ "name": "Toy Trumpet",
+ "rarity": "Uncommon",
+ "colors": {
+  "Body": [
+   255,
+   200,
+   40
+  ],
+  "Valves": [
+   220,
+   40,
+   45
+  ],
+  "Stand": [
+   40,
+   110,
+   220
+  ],
+  "Mouth": [
+   245,
+   245,
+   245
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

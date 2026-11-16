@@ -1,0 +1,37 @@
+{
+ "id": "CrystalDragon",
+ "name": "Crystal Dragon",
+ "rarity": "Celestial",
+ "colors": {
+  "Crystal": [
+   150,
+   210,
+   255
+  ],
+  "CrystalDeep": [
+   90,
+   140,
+   240
+  ],
+  "Eyes": [
+   255,
+   80,
+   220
+  ],
+  "Base": [
+   60,
+   50,
+   100
+  ],
+  "Gems": [
+   220,
+   120,
+   255
+  ]
+ },
+ "neon": [
+  "Eyes",
+  "Gems"
+ ],
+ "glass": []
+}

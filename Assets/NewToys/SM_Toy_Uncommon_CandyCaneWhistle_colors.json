@@ -1,0 +1,34 @@
+{
+ "id": "CandyCaneWhistle",
+ "name": "Candy-Cane Whistle",
+ "rarity": "Uncommon",
+ "colors": {
+  "Red": [
+   215,
+   30,
+   40
+  ],
+  "White": [
+   250,
+   250,
+   250
+  ],
+  "Whistle": [
+   255,
+   200,
+   40
+  ],
+  "Slot": [
+   40,
+   40,
+   45
+  ],
+  "Stand": [
+   40,
+   140,
+   70
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

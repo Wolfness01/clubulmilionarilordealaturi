@@ -1,0 +1,34 @@
+{
+ "id": "PaddleBall",
+ "name": "Paddle Ball",
+ "rarity": "Rare",
+ "colors": {
+  "Paddle": [
+   205,
+   160,
+   100
+  ],
+  "Face": [
+   40,
+   120,
+   220
+  ],
+  "String": [
+   250,
+   250,
+   250
+  ],
+  "Ball": [
+   220,
+   40,
+   45
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

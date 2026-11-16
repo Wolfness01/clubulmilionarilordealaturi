@@ -1,0 +1,54 @@
+{
+ "id": "ToyPoliceCar",
+ "name": "Toy Police Car",
+ "rarity": "Rare",
+ "colors": {
+  "Body": [
+   40,
+   60,
+   120
+  ],
+  "White": [
+   250,
+   250,
+   250
+  ],
+  "Wheels": [
+   35,
+   35,
+   40
+  ],
+  "Hubs": [
+   200,
+   200,
+   205
+  ],
+  "Glass": [
+   150,
+   210,
+   245
+  ],
+  "SirenRed": [
+   255,
+   40,
+   40
+  ],
+  "SirenBlue": [
+   40,
+   120,
+   255
+  ],
+  "Lights": [
+   255,
+   240,
+   170
+  ]
+ },
+ "neon": [
+  "SirenRed",
+  "SirenBlue"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

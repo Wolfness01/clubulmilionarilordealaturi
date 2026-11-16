@@ -1,0 +1,29 @@
+{
+ "id": "BabyRattle",
+ "name": "Baby Rattle",
+ "rarity": "Uncommon",
+ "colors": {
+  "Handle": [
+   90,
+   190,
+   240
+  ],
+  "Ball": [
+   255,
+   150,
+   190
+  ],
+  "Ring": [
+   255,
+   220,
+   60
+  ],
+  "Beads": [
+   140,
+   220,
+   120
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

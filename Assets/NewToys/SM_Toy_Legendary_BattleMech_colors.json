@@ -1,0 +1,43 @@
+{
+ "id": "BattleMech",
+ "name": "Battle Mech",
+ "rarity": "Legendary",
+ "colors": {
+  "Armor": [
+   230,
+   230,
+   235
+  ],
+  "Dark": [
+   60,
+   65,
+   80
+  ],
+  "Accent": [
+   255,
+   140,
+   30
+  ],
+  "Glass": [
+   90,
+   200,
+   255
+  ],
+  "Eyes": [
+   255,
+   60,
+   60
+  ],
+  "Barrels": [
+   40,
+   40,
+   45
+  ]
+ },
+ "neon": [
+  "Eyes"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

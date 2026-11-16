@@ -1,0 +1,39 @@
+{
+ "id": "ToyCastle",
+ "name": "Toy Castle",
+ "rarity": "Epic",
+ "colors": {
+  "Stone": [
+   175,
+   180,
+   195
+  ],
+  "Roofs": [
+   60,
+   90,
+   210
+  ],
+  "Gate": [
+   130,
+   85,
+   50
+  ],
+  "Flags": [
+   225,
+   40,
+   45
+  ],
+  "Base": [
+   80,
+   170,
+   80
+  ],
+  "Windows": [
+   40,
+   40,
+   50
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

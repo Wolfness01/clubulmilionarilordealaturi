@@ -1,0 +1,52 @@
+{
+ "id": "MoonBunnyLamp",
+ "name": "Moon Bunny Lamp",
+ "rarity": "Celestial",
+ "colors": {
+  "Moon": [
+   255,
+   235,
+   150
+  ],
+  "Craters": [
+   235,
+   205,
+   120
+  ],
+  "Bunny": [
+   250,
+   250,
+   255
+  ],
+  "Ears": [
+   255,
+   170,
+   200
+  ],
+  "Eyes": [
+   40,
+   40,
+   50
+  ],
+  "Base": [
+   60,
+   70,
+   140
+  ],
+  "Stars": [
+   255,
+   250,
+   200
+  ],
+  "Cloud": [
+   220,
+   230,
+   255
+  ]
+ },
+ "neon": [
+  "Moon",
+  "Stars"
+ ],
+ "glass": []
+}

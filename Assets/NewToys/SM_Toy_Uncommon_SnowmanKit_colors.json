@@ -1,0 +1,44 @@
+{
+ "id": "SnowmanKit",
+ "name": "Mini Snowman Kit",
+ "rarity": "Uncommon",
+ "colors": {
+  "Snow": [
+   245,
+   248,
+   255
+  ],
+  "Coal": [
+   35,
+   35,
+   40
+  ],
+  "Carrot": [
+   255,
+   130,
+   30
+  ],
+  "Scarf": [
+   220,
+   40,
+   45
+  ],
+  "Hat": [
+   40,
+   40,
+   45
+  ],
+  "Band": [
+   40,
+   150,
+   70
+  ],
+  "Stand": [
+   190,
+   140,
+   90
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

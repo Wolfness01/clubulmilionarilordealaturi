@@ -1,0 +1,42 @@
+{
+ "id": "LaserBlaster",
+ "name": "Laser Blaster",
+ "rarity": "Godly",
+ "colors": {
+  "Body": [
+   240,
+   240,
+   245
+  ],
+  "Dark": [
+   45,
+   50,
+   65
+  ],
+  "Core": [
+   255,
+   60,
+   220
+  ],
+  "Rings": [
+   60,
+   230,
+   255
+  ],
+  "Fins": [
+   140,
+   60,
+   220
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ]
+ },
+ "neon": [
+  "Core",
+  "Rings"
+ ],
+ "glass": []
+}

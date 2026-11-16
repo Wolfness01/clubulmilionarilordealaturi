@@ -1,0 +1,29 @@
+{
+ "id": "FoxPlush",
+ "name": "Fox Plush",
+ "rarity": "Rare",
+ "colors": {
+  "Fur": [
+   240,
+   120,
+   40
+  ],
+  "White": [
+   250,
+   245,
+   235
+  ],
+  "Dark": [
+   60,
+   45,
+   40
+  ],
+  "Eyes": [
+   30,
+   30,
+   35
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

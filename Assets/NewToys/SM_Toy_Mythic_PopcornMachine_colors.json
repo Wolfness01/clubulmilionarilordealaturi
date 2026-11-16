@@ -1,0 +1,48 @@
+{
+ "id": "PopcornMachine",
+ "name": "Popcorn Machine",
+ "rarity": "Mythic",
+ "colors": {
+  "Cart": [
+   225,
+   40,
+   45
+  ],
+  "Gold": [
+   255,
+   200,
+   50
+  ],
+  "Glass": [
+   210,
+   235,
+   250
+  ],
+  "Popcorn": [
+   255,
+   245,
+   200
+  ],
+  "Kettle": [
+   190,
+   195,
+   205
+  ],
+  "Wheels": [
+   40,
+   40,
+   45
+  ],
+  "Sign": [
+   255,
+   240,
+   150
+  ]
+ },
+ "neon": [
+  "Sign"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

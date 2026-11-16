@@ -1,0 +1,39 @@
+{
+ "id": "MarbleRun",
+ "name": "Marble Run",
+ "rarity": "Rare",
+ "colors": {
+  "Base": [
+   40,
+   110,
+   220
+  ],
+  "Ramps": [
+   255,
+   205,
+   40
+  ],
+  "Rails": [
+   230,
+   45,
+   50
+  ],
+  "Posts": [
+   250,
+   250,
+   250
+  ],
+  "Marbles": [
+   90,
+   220,
+   120
+  ],
+  "Marble2": [
+   250,
+   110,
+   190
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

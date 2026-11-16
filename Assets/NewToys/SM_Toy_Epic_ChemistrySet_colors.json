@@ -1,0 +1,56 @@
+{
+ "id": "ChemistrySet",
+ "name": "Chemistry Set",
+ "rarity": "Epic",
+ "colors": {
+  "Rack": [
+   205,
+   160,
+   100
+  ],
+  "Glass": [
+   210,
+   235,
+   250
+  ],
+  "Green": [
+   90,
+   255,
+   100
+  ],
+  "Pink": [
+   255,
+   80,
+   200
+  ],
+  "Blue": [
+   60,
+   170,
+   255
+  ],
+  "Orange": [
+   255,
+   150,
+   30
+  ],
+  "Goggles": [
+   40,
+   40,
+   45
+  ],
+  "Lens": [
+   120,
+   200,
+   240
+  ]
+ },
+ "neon": [
+  "Green",
+  "Pink",
+  "Blue",
+  "Orange"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

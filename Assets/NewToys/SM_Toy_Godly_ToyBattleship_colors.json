@@ -1,0 +1,44 @@
+{
+ "id": "ToyBattleship",
+ "name": "Toy Battleship",
+ "rarity": "Godly",
+ "colors": {
+  "Hull": [
+   120,
+   130,
+   145
+  ],
+  "Deck": [
+   150,
+   120,
+   90
+  ],
+  "Super": [
+   170,
+   180,
+   195
+  ],
+  "Guns": [
+   60,
+   65,
+   75
+  ],
+  "Red": [
+   190,
+   40,
+   40
+  ],
+  "Water": [
+   60,
+   150,
+   230
+  ],
+  "Flags": [
+   255,
+   205,
+   40
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

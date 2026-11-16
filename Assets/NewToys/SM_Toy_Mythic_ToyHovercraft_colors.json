@@ -1,0 +1,46 @@
+{
+ "id": "ToyHovercraft",
+ "name": "Toy Hovercraft",
+ "rarity": "Mythic",
+ "colors": {
+  "Skirt": [
+   40,
+   40,
+   45
+  ],
+  "Deck": [
+   255,
+   140,
+   30
+  ],
+  "Cabin": [
+   250,
+   250,
+   250
+  ],
+  "Glass": [
+   130,
+   200,
+   245
+  ],
+  "Fans": [
+   60,
+   60,
+   70
+  ],
+  "Guards": [
+   40,
+   110,
+   220
+  ],
+  "Rudders": [
+   225,
+   40,
+   45
+  ]
+ },
+ "neon": [],
+ "glass": [
+  "Glass"
+ ]
+}

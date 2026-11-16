@@ -1,0 +1,47 @@
+{
+ "id": "RobotTitan",
+ "name": "Robot Titan",
+ "rarity": "Divine",
+ "colors": {
+  "Armor": [
+   60,
+   90,
+   170
+  ],
+  "Plates": [
+   220,
+   225,
+   235
+  ],
+  "Dark": [
+   45,
+   50,
+   60
+  ],
+  "Core": [
+   90,
+   230,
+   255
+  ],
+  "Eyes": [
+   255,
+   220,
+   60
+  ],
+  "Gold": [
+   255,
+   200,
+   50
+  ],
+  "Base": [
+   40,
+   40,
+   50
+  ]
+ },
+ "neon": [
+  "Core",
+  "Eyes"
+ ],
+ "glass": []
+}

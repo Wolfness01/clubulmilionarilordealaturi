@@ -1,0 +1,51 @@
+{
+ "id": "AuroraLamp",
+ "name": "Aurora Lamp",
+ "rarity": "Divine",
+ "colors": {
+  "Base": [
+   40,
+   40,
+   60
+  ],
+  "Crystal": [
+   200,
+   235,
+   255
+  ],
+  "Green": [
+   80,
+   255,
+   170
+  ],
+  "Purple": [
+   190,
+   110,
+   255
+  ],
+  "Pink": [
+   255,
+   110,
+   200
+  ],
+  "Stars": [
+   255,
+   250,
+   200
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ]
+ },
+ "neon": [
+  "Green",
+  "Purple",
+  "Pink",
+  "Stars"
+ ],
+ "glass": [
+  "Crystal"
+ ]
+}

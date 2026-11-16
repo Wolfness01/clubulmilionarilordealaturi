@@ -1,0 +1,34 @@
+{
+ "id": "SharkPlush",
+ "name": "Shark Plush",
+ "rarity": "Legendary",
+ "colors": {
+  "Body": [
+   90,
+   140,
+   200
+  ],
+  "Belly": [
+   250,
+   250,
+   250
+  ],
+  "Teeth": [
+   250,
+   250,
+   250
+  ],
+  "Mouth": [
+   200,
+   60,
+   80
+  ],
+  "Eyes": [
+   30,
+   30,
+   35
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

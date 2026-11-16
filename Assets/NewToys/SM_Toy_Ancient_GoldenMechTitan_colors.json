@@ -1,0 +1,52 @@
+{
+ "id": "GoldenMechTitan",
+ "name": "Golden Mech Titan",
+ "rarity": "Ancient",
+ "colors": {
+  "Gold": [
+   255,
+   195,
+   40
+  ],
+  "GoldDark": [
+   200,
+   140,
+   30
+  ],
+  "White": [
+   250,
+   248,
+   240
+  ],
+  "Dark": [
+   45,
+   40,
+   50
+  ],
+  "Core": [
+   255,
+   60,
+   90
+  ],
+  "Eyes": [
+   80,
+   230,
+   255
+  ],
+  "Wings": [
+   255,
+   225,
+   120
+  ],
+  "Base": [
+   50,
+   45,
+   60
+  ]
+ },
+ "neon": [
+  "Core",
+  "Eyes"
+ ],
+ "glass": []
+}

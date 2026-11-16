@@ -1,0 +1,34 @@
+{
+ "id": "MiniRollerCoaster",
+ "name": "Mini Roller Coaster",
+ "rarity": "Mythic",
+ "colors": {
+  "Track": [
+   225,
+   40,
+   45
+  ],
+  "Supports": [
+   250,
+   250,
+   250
+  ],
+  "Base": [
+   80,
+   170,
+   80
+  ],
+  "Car": [
+   255,
+   205,
+   40
+  ],
+  "Seats": [
+   40,
+   110,
+   220
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

@@ -1,0 +1,52 @@
+{
+ "id": "FrostKingCrown",
+ "name": "Frost King Crown",
+ "rarity": "Ancient",
+ "colors": {
+  "Crown": [
+   200,
+   225,
+   255
+  ],
+  "Ice": [
+   140,
+   200,
+   255
+  ],
+  "Gems": [
+   90,
+   230,
+   255
+  ],
+  "Gem2": [
+   200,
+   120,
+   255
+  ],
+  "Pillow": [
+   60,
+   40,
+   140
+  ],
+  "Tassels": [
+   255,
+   205,
+   60
+  ],
+  "Pedestal": [
+   230,
+   235,
+   245
+  ],
+  "Fur": [
+   250,
+   252,
+   255
+  ]
+ },
+ "neon": [
+  "Gems",
+  "Gem2"
+ ],
+ "glass": []
+}

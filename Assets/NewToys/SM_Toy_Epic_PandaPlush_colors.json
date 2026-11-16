@@ -1,0 +1,34 @@
+{
+ "id": "PandaPlush",
+ "name": "Panda Plush",
+ "rarity": "Epic",
+ "colors": {
+  "White": [
+   250,
+   250,
+   250
+  ],
+  "Black": [
+   40,
+   40,
+   45
+  ],
+  "Eyes": [
+   250,
+   250,
+   250
+  ],
+  "Bamboo": [
+   110,
+   200,
+   80
+  ],
+  "Nose": [
+   40,
+   40,
+   45
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

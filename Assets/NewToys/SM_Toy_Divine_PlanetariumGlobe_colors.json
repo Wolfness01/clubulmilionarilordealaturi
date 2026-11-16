@@ -1,0 +1,46 @@
+{
+ "id": "PlanetariumGlobe",
+ "name": "Planetarium Globe",
+ "rarity": "Divine",
+ "colors": {
+  "Globe": [
+   30,
+   40,
+   90
+  ],
+  "Stars": [
+   255,
+   245,
+   180
+  ],
+  "Ring": [
+   255,
+   200,
+   50
+  ],
+  "Stand": [
+   60,
+   50,
+   90
+  ],
+  "Base": [
+   40,
+   35,
+   60
+  ],
+  "Planet": [
+   255,
+   130,
+   60
+  ],
+  "Moon": [
+   220,
+   220,
+   235
+  ]
+ },
+ "neon": [
+  "Stars"
+ ],
+ "glass": []
+}

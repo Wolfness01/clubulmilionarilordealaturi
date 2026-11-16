@@ -1,0 +1,46 @@
+{
+ "id": "IglooPlayhouse",
+ "name": "Igloo Playhouse",
+ "rarity": "Legendary",
+ "colors": {
+  "Ice": [
+   225,
+   240,
+   255
+  ],
+  "Lines": [
+   170,
+   205,
+   235
+  ],
+  "Snow": [
+   250,
+   252,
+   255
+  ],
+  "Door": [
+   40,
+   60,
+   100
+  ],
+  "Flag": [
+   225,
+   40,
+   45
+  ],
+  "Pole": [
+   190,
+   195,
+   205
+  ],
+  "Window": [
+   120,
+   200,
+   250
+  ]
+ },
+ "neon": [],
+ "glass": [
+  "Window"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "CrystalPhoenix",
+ "name": "Crystal Phoenix",
+ "rarity": "Ancient",
+ "colors": {
+  "Crystal": [
+   255,
+   170,
+   230
+  ],
+  "CrystalDeep": [
+   220,
+   90,
+   200
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ],
+  "Eyes": [
+   255,
+   250,
+   200
+  ],
+  "Flame": [
+   255,
+   120,
+   220
+  ],
+  "Base": [
+   50,
+   40,
+   80
+  ]
+ },
+ "neon": [
+  "Eyes",
+  "Flame"
+ ],
+ "glass": []
+}

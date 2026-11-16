@@ -1,0 +1,34 @@
+{
+ "id": "ABCBlocks",
+ "name": "ABC Wooden Blocks",
+ "rarity": "Uncommon",
+ "colors": {
+  "BlockRed": [
+   225,
+   60,
+   55
+  ],
+  "BlockBlue": [
+   60,
+   120,
+   220
+  ],
+  "BlockGreen": [
+   80,
+   185,
+   90
+  ],
+  "Letters": [
+   255,
+   245,
+   225
+  ],
+  "Edge": [
+   205,
+   160,
+   100
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

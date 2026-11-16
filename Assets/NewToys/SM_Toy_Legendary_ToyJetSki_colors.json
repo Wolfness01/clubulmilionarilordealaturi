@@ -1,0 +1,44 @@
+{
+ "id": "ToyJetSki",
+ "name": "Toy Jet Ski",
+ "rarity": "Legendary",
+ "colors": {
+  "Hull": [
+   250,
+   250,
+   250
+  ],
+  "Accent": [
+   255,
+   60,
+   120
+  ],
+  "Seat": [
+   40,
+   40,
+   45
+  ],
+  "Handle": [
+   60,
+   60,
+   70
+  ],
+  "Water": [
+   60,
+   170,
+   245
+  ],
+  "Foam": [
+   240,
+   250,
+   255
+  ],
+  "Stand": [
+   190,
+   195,
+   205
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

@@ -1,0 +1,51 @@
+{
+ "id": "PhoenixPlush",
+ "name": "Phoenix Plush",
+ "rarity": "Divine",
+ "colors": {
+  "Body": [
+   255,
+   110,
+   30
+  ],
+  "Belly": [
+   255,
+   210,
+   60
+  ],
+  "Wings": [
+   240,
+   50,
+   40
+  ],
+  "Tips": [
+   255,
+   230,
+   80
+  ],
+  "Beak": [
+   255,
+   200,
+   40
+  ],
+  "Eyes": [
+   30,
+   30,
+   35
+  ],
+  "Flame": [
+   255,
+   170,
+   40
+  ],
+  "Perch": [
+   120,
+   80,
+   45
+  ]
+ },
+ "neon": [
+  "Flame"
+ ],
+ "glass": []
+}

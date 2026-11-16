@@ -1,0 +1,44 @@
+{
+ "id": "PullAlongPhone",
+ "name": "Pull-Along Toy Phone",
+ "rarity": "Uncommon",
+ "colors": {
+  "Body": [
+   220,
+   40,
+   45
+  ],
+  "Face": [
+   250,
+   250,
+   250
+  ],
+  "Dial": [
+   255,
+   205,
+   40
+  ],
+  "Eyes": [
+   30,
+   30,
+   35
+  ],
+  "Handset": [
+   220,
+   40,
+   45
+  ],
+  "Wheels": [
+   40,
+   40,
+   45
+  ],
+  "Cord": [
+   40,
+   110,
+   220
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

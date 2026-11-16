@@ -1,0 +1,48 @@
+{
+ "id": "BlackHoleSpinner",
+ "name": "Black Hole Spinner",
+ "rarity": "Celestial",
+ "colors": {
+  "Hole": [
+   15,
+   10,
+   25
+  ],
+  "Disk1": [
+   255,
+   140,
+   40
+  ],
+  "Disk2": [
+   255,
+   220,
+   120
+  ],
+  "Disk3": [
+   200,
+   80,
+   255
+  ],
+  "Stand": [
+   45,
+   40,
+   70
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ],
+  "Debris": [
+   190,
+   180,
+   220
+  ]
+ },
+ "neon": [
+  "Disk1",
+  "Disk2",
+  "Disk3"
+ ],
+ "glass": []
+}

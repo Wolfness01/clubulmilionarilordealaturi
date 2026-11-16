@@ -1,0 +1,50 @@
+{
+ "id": "GalaxyJar",
+ "name": "Galaxy Jar",
+ "rarity": "Celestial",
+ "colors": {
+  "Jar": [
+   210,
+   230,
+   255
+  ],
+  "Space": [
+   40,
+   25,
+   80
+  ],
+  "Swirl1": [
+   255,
+   110,
+   230
+  ],
+  "Swirl2": [
+   110,
+   200,
+   255
+  ],
+  "Stars": [
+   255,
+   250,
+   200
+  ],
+  "Cork": [
+   190,
+   140,
+   90
+  ],
+  "Twine": [
+   230,
+   200,
+   150
+  ]
+ },
+ "neon": [
+  "Swirl1",
+  "Swirl2",
+  "Stars"
+ ],
+ "glass": [
+  "Jar"
+ ]
+}

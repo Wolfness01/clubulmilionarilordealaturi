@@ -1,0 +1,36 @@
+{
+ "id": "SlimeJar",
+ "name": "Slime Jar",
+ "rarity": "Rare",
+ "colors": {
+  "Jar": [
+   200,
+   235,
+   255
+  ],
+  "Slime": [
+   90,
+   230,
+   80
+  ],
+  "Lid": [
+   150,
+   70,
+   210
+  ],
+  "Bubbles": [
+   190,
+   255,
+   160
+  ],
+  "Label": [
+   255,
+   205,
+   40
+  ]
+ },
+ "neon": [],
+ "glass": [
+  "Jar"
+ ]
+}

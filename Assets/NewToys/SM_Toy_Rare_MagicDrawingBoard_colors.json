@@ -1,0 +1,39 @@
+{
+ "id": "MagicDrawingBoard",
+ "name": "Magic Drawing Board",
+ "rarity": "Rare",
+ "colors": {
+  "Frame": [
+   215,
+   35,
+   40
+  ],
+  "Screen": [
+   190,
+   192,
+   185
+  ],
+  "Knobs": [
+   250,
+   250,
+   250
+  ],
+  "Lines": [
+   60,
+   60,
+   65
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ],
+  "Gold": [
+   255,
+   200,
+   50
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

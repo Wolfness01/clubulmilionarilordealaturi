@@ -1,0 +1,42 @@
+{
+ "id": "VolcanoKit",
+ "name": "Volcano Science Kit",
+ "rarity": "Mythic",
+ "colors": {
+  "Tray": [
+   40,
+   110,
+   220
+  ],
+  "Rock": [
+   120,
+   85,
+   60
+  ],
+  "Lava": [
+   255,
+   90,
+   20
+  ],
+  "Lava2": [
+   255,
+   200,
+   40
+  ],
+  "Grass": [
+   80,
+   170,
+   80
+  ],
+  "Dino": [
+   90,
+   200,
+   120
+  ]
+ },
+ "neon": [
+  "Lava",
+  "Lava2"
+ ],
+ "glass": []
+}

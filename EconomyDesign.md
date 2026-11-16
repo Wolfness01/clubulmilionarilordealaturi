@@ -807,6 +807,113 @@ Final list (2026-11-09). Counts follow the Economy Master Chart (13 / 13 / 11 / 
 | 95 | Labubu | Ancient |
 | 96 | Toy UFO | Ancient |
 
+### New toys (97-196)
+
+Built 2026-11-16 (CLAUDE.md "100 new toys"). They are showcase models only: incomes and drops are not configured yet. Base incomes still need to be assigned (for example in roster order, rarity minimum to maximum, like the first 96).
+
+| # | Toy | Rarity |
+|---:|---|---|
+| 97 | Spinning Top | Uncommon |
+| 98 | Candy-Cane Whistle | Uncommon |
+| 99 | ABC Wooden Blocks | Uncommon |
+| 100 | Marble Bag | Uncommon |
+| 101 | Toy Trumpet | Uncommon |
+| 102 | Baby Rattle | Uncommon |
+| 103 | Squeaky Hammer | Uncommon |
+| 104 | Stretchy Sticky Hand | Uncommon |
+| 105 | Wind-Up Mouse | Uncommon |
+| 106 | Jump Rope | Uncommon |
+| 107 | Pull-Along Toy Phone | Uncommon |
+| 108 | Crayon Box | Uncommon |
+| 109 | Mini Snowman Kit | Uncommon |
+| 110 | Magic Drawing Board | Rare |
+| 111 | Toy Tea Set | Rare |
+| 112 | Paddle Ball | Rare |
+| 113 | Toy Xylophone | Rare |
+| 114 | Kaleidoscope | Rare |
+| 115 | Slime Jar | Rare |
+| 116 | Toy Police Car | Rare |
+| 117 | Doctor Kit | Rare |
+| 118 | Stacking Rings | Rare |
+| 119 | Suction-Cup Bow | Rare |
+| 120 | Fox Plush | Rare |
+| 121 | Marble Run | Rare |
+| 122 | Toy Tractor | Rare |
+| 123 | Toy Castle | Epic |
+| 124 | Chemistry Set | Epic |
+| 125 | Mini Bowling Set | Epic |
+| 126 | Ice Cream Cart | Epic |
+| 127 | Toy Drone | Epic |
+| 128 | Laser Tag Set | Epic |
+| 129 | Toy Kitchen | Epic |
+| 130 | Panda Plush | Epic |
+| 131 | Toy Microscope | Epic |
+| 132 | Magnetic Dart Board | Epic |
+| 133 | RC Speedboat | Epic |
+| 134 | Magnetic Fishing Game | Epic |
+| 135 | Dragon Plush | Legendary |
+| 136 | Toy Carousel | Legendary |
+| 137 | Loop Race Track | Legendary |
+| 138 | Toy Vending Machine | Legendary |
+| 139 | Talking Owl | Legendary |
+| 140 | Air Hockey Table | Legendary |
+| 141 | Battle Mech | Legendary |
+| 142 | Wizard Wand | Legendary |
+| 143 | Toy Jet Ski | Legendary |
+| 144 | Igloo Playhouse | Legendary |
+| 145 | Shark Plush | Legendary |
+| 146 | Mini Roller Coaster | Mythic |
+| 147 | Popcorn Machine | Mythic |
+| 148 | DJ Turntable | Mythic |
+| 149 | Robot Spider | Mythic |
+| 150 | Knight Armor Set | Mythic |
+| 151 | Toy Hovercraft | Mythic |
+| 152 | Toy Lighthouse | Mythic |
+| 153 | Volcano Science Kit | Mythic |
+| 154 | Bumper Car | Mythic |
+| 155 | Toy Treehouse | Mythic |
+| 156 | Penguin Race Slide | Mythic |
+| 157 | Robot Dragon | Godly |
+| 158 | Toy Battleship | Godly |
+| 159 | Toy Airship | Godly |
+| 160 | Minigun Water Blaster | Godly |
+| 161 | Robot Battle Arena | Godly |
+| 162 | Haunted Dollhouse | Godly |
+| 163 | Laser Blaster | Godly |
+| 164 | Mini Golf Course | Godly |
+| 165 | Space Rover | Godly |
+| 166 | Toy Crane Truck | Godly |
+| 167 | Mystery Box | Secret |
+| 168 | Clock Tower | Secret |
+| 169 | Robot Butler | Secret |
+| 170 | Ice Palace | Secret |
+| 171 | Dragon Egg Incubator | Secret |
+| 172 | Toy Fighter Jet | Secret |
+| 173 | Carnival Game Booth | Secret |
+| 174 | Pirate Cannon | Secret |
+| 175 | Gold Mine Cart | Secret |
+| 176 | Planetarium Globe | Divine |
+| 177 | Phoenix Plush | Divine |
+| 178 | Toy Space Station | Divine |
+| 179 | Robot Titan | Divine |
+| 180 | Cloud Castle | Divine |
+| 181 | Unicorn Carriage | Divine |
+| 182 | Aurora Lamp | Divine |
+| 183 | Mermaid Aquarium | Divine |
+| 184 | Solar System Mobile | Celestial |
+| 185 | Crystal Dragon | Celestial |
+| 186 | Galaxy Jar | Celestial |
+| 187 | Comet Racer | Celestial |
+| 188 | Moon Bunny Lamp | Celestial |
+| 189 | Star Scepter | Celestial |
+| 190 | Black Hole Spinner | Celestial |
+| 191 | Toy Satellite | Celestial |
+| 192 | Golden Mech Titan | Ancient |
+| 193 | Pharaoh Sarcophagus Toy | Ancient |
+| 194 | Frost King Crown | Ancient |
+| 195 | Crystal Phoenix | Ancient |
+| 196 | Infinity Toy Box | Ancient |
+
 ### Toy base incomes (Lv.1 Default, $/s)
 
 Assigned 2026-11-09 in roster order (first toy of a rarity = rarity minimum, last = maximum), using the Brainrot Golf values. Source of truth in code: `ReplicatedStorage.Shared.ToyData` (`BaseIncome`).

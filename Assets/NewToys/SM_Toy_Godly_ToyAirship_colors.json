@@ -1,0 +1,49 @@
+{
+ "id": "ToyAirship",
+ "name": "Toy Airship",
+ "rarity": "Godly",
+ "colors": {
+  "Envelope": [
+   225,
+   60,
+   60
+  ],
+  "Stripe": [
+   255,
+   205,
+   40
+  ],
+  "Fins": [
+   40,
+   110,
+   220
+  ],
+  "Gondola": [
+   130,
+   85,
+   50
+  ],
+  "Windows": [
+   150,
+   210,
+   245
+  ],
+  "Props": [
+   60,
+   60,
+   70
+  ],
+  "Stand": [
+   60,
+   60,
+   70
+  ],
+  "Ropes": [
+   230,
+   220,
+   200
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

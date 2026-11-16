@@ -1,0 +1,36 @@
+{
+ "id": "RobotSpider",
+ "name": "Robot Spider",
+ "rarity": "Mythic",
+ "colors": {
+  "Body": [
+   60,
+   65,
+   80
+  ],
+  "Plates": [
+   170,
+   175,
+   190
+  ],
+  "Eyes": [
+   255,
+   40,
+   60
+  ],
+  "Legs": [
+   90,
+   95,
+   110
+  ],
+  "Joints": [
+   255,
+   140,
+   30
+  ]
+ },
+ "neon": [
+  "Eyes"
+ ],
+ "glass": []
+}

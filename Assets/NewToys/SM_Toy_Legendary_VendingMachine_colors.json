@@ -1,0 +1,69 @@
+{
+ "id": "VendingMachine",
+ "name": "Toy Vending Machine",
+ "rarity": "Legendary",
+ "colors": {
+  "Body": [
+   225,
+   40,
+   45
+  ],
+  "Glass": [
+   190,
+   225,
+   245
+  ],
+  "Shelves": [
+   190,
+   195,
+   205
+  ],
+  "Snack1": [
+   255,
+   205,
+   40
+  ],
+  "Snack2": [
+   60,
+   180,
+   240
+  ],
+  "Snack3": [
+   120,
+   210,
+   80
+  ],
+  "Snack4": [
+   250,
+   120,
+   190
+  ],
+  "Panel": [
+   40,
+   40,
+   45
+  ],
+  "Buttons": [
+   90,
+   255,
+   120
+  ],
+  "Sign": [
+   255,
+   240,
+   160
+  ],
+  "Slot": [
+   30,
+   30,
+   35
+  ]
+ },
+ "neon": [
+  "Buttons",
+  "Sign"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "HauntedDollhouse",
+ "name": "Haunted Dollhouse",
+ "rarity": "Godly",
+ "colors": {
+  "Walls": [
+   120,
+   95,
+   140
+  ],
+  "Roof": [
+   55,
+   45,
+   70
+  ],
+  "Trim": [
+   60,
+   50,
+   60
+  ],
+  "Windows": [
+   180,
+   255,
+   120
+  ],
+  "Door": [
+   70,
+   45,
+   35
+  ],
+  "Ghost": [
+   235,
+   245,
+   255
+  ],
+  "Bats": [
+   35,
+   30,
+   40
+  ],
+  "Fence": [
+   40,
+   40,
+   45
+  ],
+  "Grass": [
+   70,
+   100,
+   70
+  ]
+ },
+ "neon": [
+  "Windows"
+ ],
+ "glass": []
+}

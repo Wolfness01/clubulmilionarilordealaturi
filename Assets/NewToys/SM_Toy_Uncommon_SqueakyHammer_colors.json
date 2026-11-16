@@ -1,0 +1,29 @@
+{
+ "id": "SqueakyHammer",
+ "name": "Squeaky Hammer",
+ "rarity": "Uncommon",
+ "colors": {
+  "Head": [
+   220,
+   40,
+   45
+  ],
+  "Caps": [
+   255,
+   205,
+   40
+  ],
+  "Handle": [
+   50,
+   110,
+   220
+  ],
+  "Grip": [
+   255,
+   205,
+   40
+  ]
+ },
+ "neon": [],
+ "glass": []
+}

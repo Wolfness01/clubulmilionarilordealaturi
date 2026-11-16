@@ -1,0 +1,62 @@
+{
+ "id": "CometRacer",
+ "name": "Comet Racer",
+ "rarity": "Celestial",
+ "colors": {
+  "Body": [
+   60,
+   40,
+   140
+  ],
+  "Stripe": [
+   90,
+   220,
+   255
+  ],
+  "Glass": [
+   180,
+   230,
+   255
+  ],
+  "Wheels": [
+   30,
+   30,
+   40
+  ],
+  "Rims": [
+   90,
+   220,
+   255
+  ],
+  "Comet": [
+   255,
+   200,
+   60
+  ],
+  "Tail1": [
+   255,
+   120,
+   220
+  ],
+  "Tail2": [
+   110,
+   200,
+   255
+  ],
+  "Stand": [
+   40,
+   40,
+   60
+  ]
+ },
+ "neon": [
+  "Stripe",
+  "Rims",
+  "Comet",
+  "Tail1",
+  "Tail2"
+ ],
+ "glass": [
+  "Glass"
+ ]
+}

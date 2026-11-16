@@ -1,0 +1,49 @@
+{
+ "id": "StarWand",
+ "name": "Star Scepter",
+ "rarity": "Celestial",
+ "colors": {
+  "Staff": [
+   240,
+   240,
+   255
+  ],
+  "Gold": [
+   255,
+   205,
+   60
+  ],
+  "Star": [
+   255,
+   230,
+   90
+  ],
+  "Gem": [
+   255,
+   80,
+   200
+  ],
+  "Rings": [
+   120,
+   220,
+   255
+  ],
+  "Base": [
+   60,
+   40,
+   110
+  ],
+  "Sparkles": [
+   255,
+   250,
+   220
+  ]
+ },
+ "neon": [
+  "Star",
+  "Gem",
+  "Rings",
+  "Sparkles"
+ ],
+ "glass": []
+}

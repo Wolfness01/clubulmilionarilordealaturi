@@ -1,0 +1,51 @@
+{
+ "id": "RobotArena",
+ "name": "Robot Battle Arena",
+ "rarity": "Godly",
+ "colors": {
+  "Floor": [
+   60,
+   65,
+   80
+  ],
+  "Grid": [
+   90,
+   95,
+   110
+  ],
+  "Posts": [
+   255,
+   205,
+   40
+  ],
+  "Ropes": [
+   225,
+   40,
+   45
+  ],
+  "Bot1": [
+   40,
+   140,
+   240
+  ],
+  "Bot2": [
+   240,
+   60,
+   60
+  ],
+  "Dark": [
+   40,
+   40,
+   45
+  ],
+  "Lights": [
+   255,
+   240,
+   140
+  ]
+ },
+ "neon": [
+  "Lights"
+ ],
+ "glass": []
+}

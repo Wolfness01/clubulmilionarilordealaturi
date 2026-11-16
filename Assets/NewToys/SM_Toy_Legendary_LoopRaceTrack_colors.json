@@ -1,0 +1,44 @@
+{
+ "id": "LoopRaceTrack",
+ "name": "Loop Race Track",
+ "rarity": "Legendary",
+ "colors": {
+  "Track": [
+   255,
+   120,
+   30
+  ],
+  "Base": [
+   60,
+   60,
+   70
+  ],
+  "Tower": [
+   40,
+   110,
+   220
+  ],
+  "Car": [
+   225,
+   40,
+   45
+  ],
+  "Wheels": [
+   35,
+   35,
+   40
+  ],
+  "Flag": [
+   250,
+   250,
+   250
+  ],
+  "Check": [
+   30,
+   30,
+   35
+  ]
+ },
+ "neon": [],
+ "glass": []
+}
