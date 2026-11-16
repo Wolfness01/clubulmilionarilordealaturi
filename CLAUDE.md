@@ -69,6 +69,16 @@ This place is a **duplicate of Brainrot Golf**. The Studio place still contains 
 - **Snowboard flicker (2026-11-15, issue 49, not playtested):** the board's underside sat flush with the snow floor, and the white snow track (`RideFXClient`, Z 1.8) started under the board, so the ground under the board flickered. The board now floats 0.08 studs (`EquipmentData.Items.Snowboard`: `Hover = 0.08`, `GearHeight` 0.14 → 0.22 so the feet stay on the deck); the snow track starts behind the tail (Z 2.45) and so does the trail (`TrailData.Gear.Snowboard.Z` 2.2 → 2.5).
 - **Cash stays on screen in the shops (2026-11-14, issue 26, not playtested):** `Shared.MenuGuiController` slides the HUD away when a menu opens; the `Money` gui now stays when the menu is a cash shop (`KEEP_MONEY_MENUS` = `Shops.Treadmills` / `Equipment` / `Trails`, tracked as `currentMenu` from `Open`, cleared when it starts closing). Other menus (Robux shop, Rebirth, Index, spin wheel, offline income) still hide it. The cash sits bottom-left and the shop panel ends at 76% of the screen height, so they never overlap (both scale-sized).
 
+### Showcases moved to ServerStorage (2026-11-17)
+
+Everything that only stood on display in the map now lives in **`ServerStorage.Showcase`**, so it no longer sits in the live game:
+- `Equipment` (raw Ski / Snowboard / Sled / Ice Skate imports) and `Bats` (raw bat import). The real templates were already in `ServerStorage.Equipment.<Id>` and `ServerStorage.Tools.Bat` (checked: Ski accessories with foot attachments, Snowboard / Sled `Mount` with PrimaryPart + `OriginLocal`, Bat `Handle` + `IconModels.Tools.Bat`). No script read the Workspace copies.
+- `Platforms`: the 11 `TEMP - TOYS <RARITY>` / `TEMP - ENEMY` platforms (were in `Insula main.Constructii`), plus `Toys` (the showcase toys, was `Workspace.Toys`), `Presents` (was `Workspace.Presents`) and `TreadmillShowcase`.
+- `Enemies`: the 6 enemies with no plot yet (Yule Cat, Frost Wolf Pack, Ornament Spider, Wind-Up Teddy, Candy Serpent, Frost Zombie), still tagged `Enemy`. `EnemyService.setupEnemy` now skips tagged models outside Workspace. To give one a plot, move it back into `Workspace.Enemy` **before** the server starts (setup only runs at start / when the tag is added).
+- The 12 plot guards stay in `Workspace.Enemy`; in edit mode they were moved from the old enemy platform onto the centre of their own plot floor (they're unanchored; at runtime `EnemyService` still puts them on a random free spot).
+- Scripts updated: `LoadingScreen` (`LateMapRoots` = Enemy only, `BackgroundMapRoots` empty), `TreadmillClient` (`FindFirstChild` instead of a 15s wait), `NewToysBuilder` / `NewToysTemplater` (read `ServerStorage.Showcase.Toys` / `.Platforms`). The Studio "run on the showcase treadmills" test is gone with the showcase; use `/treadmill <tier>` instead.
+- Older notes below that say `Workspace.Toys`, `Workspace.Presents`, `Workspace.TreadmillShowcase` or "standing on `TEMP - …`" now mean the same objects inside `ServerStorage.Showcase`.
+
 ### Testing in Studio
 
 - **Studio API access is ON** (Game Settings → Security), so playtests use the real data store and keep toys/presents between tests.
