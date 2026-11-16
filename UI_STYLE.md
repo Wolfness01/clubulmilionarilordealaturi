@@ -65,6 +65,7 @@ How we build and style every UI in the game: screen menus, HUD, popups, in-world
 
 ### Rounded-corner clipping (important)
 - `ClipsDescendants` clips to a rectangle, not to a `UICorner`. Put gloss, studs, rays, glows and shines on a rounded card inside a **`CornerClip` CanvasGroup** with the same UICorner, or you get grey square corners.
+- **But a CanvasGroup re-renders every frame while anything inside it moves** (a sweeping shine, turning rays). One or two are fine; a scrolling list of cards each with its own animated CanvasGroup lags (Advent Calendar v3, 2026-11-16). Cheaper way, used there: give each overlay (studs ImageLabel, gloss Frame, shine Frame) its **own copy of the parent's UICorner** (Frames and ImageLabels clip themselves to it), make the shine a light band in a `UIGradient` and slide its `Offset`, and keep rotating rays as a round burst sized inside the card (no clip needed). Never pulse a UIScale over text every frame: pulse a glow image instead.
 
 ### Pills and badges
 - Count pill: dark rounded, white text (green when complete).
