@@ -97,6 +97,19 @@ Toys run through the existing golf base code (stands, placing, income loop, coll
 - **Limit:** toy parts are split by colour, not by moving piece (e.g. `Wheels` = all wheels in one mesh), so a part can only spin when it is one piece or shares an axis (Fidget Spinner, Disco Ball, Ferris Wheel, train on its track, Jukebox record). Motions were picked from part names + bounding boxes, not by eye: tune per toy in `ToyAnimData` after playtests. A toy with no entry uses `ToyAnimData.Default`; `Enabled = false` turns everything off.
 - Checked: all 101 configs evaluate without errors, every part name exists in all variants (against `IconModels.Toys`).
 
+### Holo Trading Card holo effect (2026-11-16, not seen in game)
+
+The Ancient toy `HoloCard` (4 templates in `ServerStorage.Brainrots.Toys.HoloCard` + 4 showcase copies) has:
+- **`HoloVFX`:** an invisible part on the card face. In the templates it is welded to `ToyRoot` with a `ToyWeld`, so it spins with the card on a pod. It holds rainbow particles: `HoloSparkle` (twinkles), `HoloStars` (rising stars) and `HoloGlow` (soft rainbow glow locked to the card).
+- **`HoloSheen`:** a SurfaceGui on the glass `Case` front (tag `HoloSheen`) with a rainbow `Tint` gradient and a diagonal rainbow `Band`.
+- **Tags on `HoloA/B/C`:** `HoloLayer`, with attributes `HoloBase`, `HoloPhase` and `HoloRainbow`.
+
+`StarterPlayerScripts.HoloCardClient` animates both within 110 studs (tuning in `CONFIG`):
+- Default cards cycle the holo layers through the rainbow; mutated cards shimmer between their mutation colour and white.
+- The tint drifts, and the band sweeps across every 2.8s.
+
+`IconModels` are unchanged (particles don't show in a ViewportFrame).
+
 ### Presents on NPC plots (`StealService` + `PresentData`)
 
 - **Plots are always full:** all 12 plots (`PresentData.Plots`: main rarity + the `platforma plot` floor part) hold `PresentsPerPlot` (**8**, was 5 until the plots grew, user 2026-11-11) presents at random free spots (a raycast must hit the bare floor, a clearance box keeps them out of trees/decor, min spacing 9). Spawns run in their own threads and reserve their spot first. A keeper loop in `startPlots` tops every plot up every 2s to `PresentsPerPlot × EventData.Effect("PresentSpawns")` (Blizzard = 16); a despawned / stolen present is only replaced while the plot is under that target, so the extra ones fade out after the event.
