@@ -5,6 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) and to anyone joinin
 Related docs (read them when the task touches their area):
 - Economy numbers: @EconomyDesign.md
 - Blender / 3D asset rules: @BLENDER.md
+- UI look and rules (menus, HUD, popups, world signs): `UI_STYLE.md` (read it before building or restyling any UI)
 - Menu / UI look (studded premium shops, Rebirth, Index): UI_STYLE.md
 
 ## Shared repo (two people)
@@ -286,6 +287,13 @@ The three NPC shops (`StarterGui.Shops.Treadmills` / `Trails` / `Equipment`) res
 - `ShopLayout` (ModuleScript in the gui): rows carry an `Aspect` attribute (width / height); `Apply` sets their heights, the list gap, stud tile size and every UIStroke with `BaseThickness` from the panel width (in local units: divided by every UIScale above, so the menu animation / hover don't change it). `LayoutButton` centres the Robux glyph (`TextLabel` "Robux", Builder Sans `U+E002`) + the number.
 - `ShopFX` (LocalScript): turns "R$499" into glyph + "499", greys buttons that say Owned / CLAIMED, hover 1.05 / press 0.93 bounces.
 - Not done: gift buttons (no gifting system) and a Speed packs section (no Speed Developer Products exist).
+
+### Leaderboards v2 (2026-11-16, issue 46, seen in edit mode with fake data, not playtested)
+
+Four physical boards on the main island walls, same spots as before: `Insula main.Constructii."Leaderboard Cash"` / `"Leaderboard Speed"` (east wall, x 1, face −X) and `"Leaderboard Playtime"` / `"Leaderboard Robux"` (west wall, x −222, face +X). Old boards + the 4 old clients: `ServerStorage.Backups."Leaderboards_2026-11-16"`. The servers are unchanged (`LeaderboardService`, `PowerLeaderboardService`, `PlaytimeLeaderboardService`, `RobuxLeaderboardService`, top 30 every ~3 min).
+- **Model** (tag `Leaderboard`, attribute `Kind`, 82 parts): snowy wooden base, navy backing, `Screen` (17 × 21) in a gold frame, Neon `Glow` strips in the theme colour, candy-cane posts with gold caps, `Crest` title sign (15 × 3.6) with gold trim + snow, a bauble topper, and 15 Christmas bulbs (`Lights`, tag `ChristmasBulb`, animated by `ChristmasLightsClient`). Only base, backing and posts collide.
+- **Config** `Shared.LeaderboardData` (titles, remote, value field, format, icon, `ColorA/B/Dark` per Kind; podium colours; art ids). Playtime uses a ⏰ emoji until the Golden Clock icon can be uploaded (`Packs` is not an approved upload folder).
+- **Client** `StarterPlayerScripts.LeaderboardBoardClient` builds two SurfaceGuis per board in PlayerGui (Adornee): crest (theme gradient, studs, gloss, title, icons, shine) and screen ("TOP PLAYERS • ALL SERVERS", podium cards for 1-3 with headshots, rings, medals, value pills, crown and rays on #1; rows 4-10; your own rank in the footer, your row outlined in gold). Within 170 studs: rays spin, podium bobs, ring gradients turn, crown sways, sparkles, shine sweeps, title shimmer, neon strips pulse. New data pops the changed cards/rows.
 
 ### Rebirth panel v2 (2026-11-16, checked in a playtest)
 
