@@ -305,18 +305,20 @@ Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, o
 
 | Day | Rewards | Day | Rewards |
 |---:|---|---:|---|
-| 1 | 3 spins | 13 | VIP 1 hour (real VIP: x2 Money 2h) |
-| 2 | x2 Money 15 min | 14 | 1 present +1 rarity |
-| 3 | 1 present | 15 | 7 spins |
-| 4 | x2 Speed 15 min | 16 | x2 Money 1h |
-| 5 | x2 Luck 15 min + 2 spins | 17 | 2 presents, Gold or better |
-| 6 | 1 present, Gold or better | 18 | VIP 1 hour + x2 Luck 1h |
-| 7 | 5 spins | 19 | x2 Speed 1h + 5 spins |
-| 8 | x2 Money 30 min | 20 | 3 presents |
-| 9 | 2 presents | 21 | 1 present +1 rarity, Gold or better |
-| 10 | x2 Luck 30 min | 22 | 10 spins |
-| 11 | x2 Speed 30 min + 3 spins | 23 | x2 Money 2h + x2 Luck 2h |
+| 1 | 3 spins | 13 | 7 spins |
+| 2 | 1 present | 14 | 2 presents, Gold or better |
+| 3 | x2 Money 30 min | 15 | x2 Speed 1h |
+| 4 | 5 spins | 16 | 3 presents |
+| 5 | 1 present, Gold or better | 17 | 10 spins |
+| 6 | 2 presents | 18 | 1 present +1 rarity, Gold or better |
+| 7 | 7 spins | 19 | 3 presents |
+| 8 | x2 Luck 30 min | 20 | x2 Money 1h + 5 spins |
+| 9 | 2 presents | 21 | 2 presents +1 rarity |
+| 10 | 5 spins | 22 | 10 spins |
+| 11 | 1 present +1 rarity | 23 | 3 presents, Gold or better |
 | 12 | **Advent Star trail** (owned: 10 spins) + 1 present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 15 spins) |
+
+No VIP hours on the doors and only 4 timed x2 boosts (user, 2026-11-16: the first table had too many x2s); the rest is spins and presents.
 
 **Opening all 24 doors: VIP for 30 days** (real days, also offline): x2 Money, +50% Luck, VIP tag; never the real VIP pass. Real VIP owners get x2 Money + x2 Luck for 3 hours instead. Shown openly at the bottom of the calendar.
 
