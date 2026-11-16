@@ -5,6 +5,7 @@ This file provides guidance to Claude Code (claude.ai/code) and to anyone joinin
 Related docs (read them when the task touches their area):
 - Economy numbers: @EconomyDesign.md
 - Blender / 3D asset rules: @BLENDER.md
+- Menu / UI look (studded premium shops, Rebirth, Index): UI_STYLE.md
 
 ## Shared repo (two people)
 
