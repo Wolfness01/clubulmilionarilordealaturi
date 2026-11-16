@@ -132,52 +132,54 @@ Speed Required replaces Power Required with the same thresholds. Toy counts per 
 
 ## Speed System
 
-Display Speed (what players see and what treadmills add) is a big number. Real `WalkSpeed` is derived from it on a log curve and capped.
+Display Speed (what players see and what treadmills add) is a big number. Real `WalkSpeed` is derived from it on a log curve, **with no cap** since v4.
 
-Live formula (v3, 2026-11-14, issues 11 + 16, `ReplicatedStorage.Shared.SpeedData`; not playtested):
+Live formula (v4, 2026-11-17, `ReplicatedStorage.Shared.SpeedData`; checked in a playtest: 17K Speed = 167 WalkSpeed in plot 5):
 
 ```text
-RealWalkSpeed = min(36 + 18 * log10(max(DisplaySpeed, 1)), 200)      (only inside the NPC plots)
+RealWalkSpeed = 40 + 30 * log10(max(DisplaySpeed, 1))      (only inside the NPC plots, no cap)
 EnemySpeed[plot] = RealWalkSpeed(RequiredSpeed[plot]) * 0.98
 ```
 
-- **Why v3:** with v2 (`16 + 11·log10`, cap 120, enemies at 95%, plots 2 and 4 built from their rarity's requirement) a player with ~51 Speed outran the enemies of plots 1-4: plot 4's requirement was 75 but its enemy was built from 50, and the flat curve made 50 vs 75 only 2 WalkSpeed apart. Plots also felt slow (16 at 1 Speed, slower than the island's 36).
-- **Faster:** 1 Speed = 36 (the island speed, so the plots are never slower), +18 per x10 Speed, cap **200** reached at ~1.3B Speed (was 120 at ~2.8B). Plot 12 runs at ~187 instead of ~108. (Same day, user asked twice for faster at the top: +14 / cap 160 → +16 / 180 → +18 / 200.)
-- **Each enemy uses its own plot's requirement** at 98% (was 95% of the rarity's requirement, x1.05 on plots 2 and 4), so having the requirement means you're 2% faster and anything clearly below gets caught.
-- **Steeper early requirements** (user, same day: 50 for plot 3 was too easy): plots 1-5 need 1, **100**, **500**, **2K**, **8K** (first v3 try: 1, 8, 50, 300, 2.2K; v2: 1, 2, 50, 75, 2.2K). Plots 6-12 keep the golf values. Rough training time with the treadmill a player has by then (1.326s ticks, no 2x): plot 2 ~1 min on Normal, plot 3 ~5.5 min on Normal (~1 min on Candy), plot 4 ~4.4 min on Candy, plot 5 ~3.5 min on Gold, plot 6 ~5 min on Ocean. Rebirth 1 (1K) now falls between plots 3 and 4. These override only `SpeedData`; the golf `EconomyConfig.PowerZones` (and the "Speed Required" column of the master chart above) are unchanged.
-- **Two separate speeds:** trained Speed applies only inside the NPC plots. Everywhere else (main island: bases, spawn, shops) everyone walks at the fixed speed 36 (`DefaultWalkSpeed`).
+- **Why v4 (user, 2026-11-17):** the game had to feel faster, with running clearly quicker, and the plots were made 3x longer (600-1020 studs) for that. v3 was `min(36 + 18·log10, 200)`; plot 12 ran at ~187.
+- **Faster:** 1 Speed = 40 (= the island speed, so the plots are never slower), +30 per x10 Speed. Plot 2 at its requirement runs 100, plot 6 ~176, plot 12 ~292.
+- **No cap:** more Speed is always faster. 1B Speed = 310 and 30B (the last rebirth) = 354, so rebirth Speed is no longer wasted past a cap. The growth is logarithmic, so it never explodes: 1T would be 400.
+- **Each enemy uses its own plot's requirement** at 98%, so having the requirement means you're 2% faster and anything clearly below gets caught.
+- **Requirements unchanged** from v3: 1, 100, 500, 2K, 8K, 33K, 225K, 1.05M, 3.6M, 10.5M, 30M, 250M (plots 1-5 from `SpeedData.RequiredSpeedOverride`, 6-12 from the golf `EconomyConfig.PowerZones`).
+- **Two separate speeds:** trained Speed applies only inside the NPC plots. Everywhere else (main island: bases, spawn, shops) everyone walks at the fixed speed 40 (`DefaultWalkSpeed`).
+- **Feeling of speed:** the camera FOV widens with running speed (`SpeedFeelClient`: +20° at 280 studs/s).
+- **Run home (3x plots):** escaping plot 12 crosses ~9,500 studs, about 33s at 292 WalkSpeed; plot 6 ~4,200 studs, about 24s at 176.
 - Enemies wander calmly on their plot (6 + 0.25 × height: 7.6 to 13.5). Their chase speed below is only used once you steal a present; the chase ends when you reach the main island (present secured) or when you are caught (present lost, respawn at your base).
-- All constants (36, 18, 200, 0.98, the overrides) are tuning values in `SpeedData`; enemy speeds are computed from them. Old values: `ServerStorage.Backups.SpeedData_2026-11-14`. **Not final:** tweak them in playtests until the chase feels right.
-- Equipment (skates, snowboard, ski, sled) stats are still open to tweaking.
+- All constants (40, 30, 0.98, the overrides) are tuning values in `SpeedData`; enemy speeds are computed from them. Old values: v3 `ServerStorage.Backups."SpeedData_2026-11-17"`, v2 `ServerStorage.Backups.SpeedData_2026-11-14`. **Not final:** tweak them in playtests until the chase feels right.
 
 ### Speed needed to escape each enemy
 
-The table uses the live formula above. You escape an enemy when your WalkSpeed is higher than its chase speed. The enemy also roars for 0.45s before running, so a head start helps.
+The table uses the live formula above. You escape an enemy when your WalkSpeed is higher than its chase speed. The enemy also reacts for 0.7s before running, so you get a head start.
 - **Bare minimum:** the lowest Speed that is faster than the enemy at all. You only get away if you already have a lead, and the gap grows very slowly.
-- **Required:** the plot's design requirement (golf PowerZones; plots 2 and 4 from `SpeedData.RequiredSpeedOverride`). It makes you 2% faster than the enemy.
-- **Safe:** about 10% faster than the enemy. You pull away clearly even if it starts close.
+- **Required:** the plot's design requirement. It makes you 2% faster than the enemy.
+- **Safe:** 10% faster than the enemy. You pull away clearly even if it starts close.
 
 | Plot | Category (rarity) | Enemy | Enemy chase speed | Bare minimum Speed | Required Speed (your WalkSpeed) | Safe Speed (10% faster) |
 | ---: | --- | --- | ---: | ---: | ---: | ---: |
-| 1 | Uncommon | Gingerbread Man | 35.3 | 1 | 1 (36.0) | 2 |
-| 2 | Uncommon | Penguin Squad | 70.6 | 84 | 100 (72.0) | 206 |
-| 3 | Rare | Evil Elf | 82.9 | 403 | 500 (84.6) | 1.16K |
-| 4 | Rare | Nutcracker Soldier | 93.5 | 1.56K | 2K (95.4) | 5.17K |
-| 5 | Epic | Evil Skeleton | 104.1 | 6.07K | 8K (106.3) | 23K |
-| 6 | Legendary | Evil Snowman | 115.0 | 24.5K | 33K (117.3) | 107K |
-| 7 | Mythic | Ice Yeti | 129.7 | 161K | 225K (132.3) | 844K |
-| 8 | Godly | Evil Polar Bear | 141.5 | 726K | 1.05M (144.4) | 4.44M |
-| 9 | Secret | Krampus | 150.9 | 2.42M | 3.6M (154.0) | 16.7M |
-| 10 | Divine | Frost Bird | 159.1 | 6.9M | 10.5M (162.4) | 52.8M |
-| 11 | Celestial | Evil Walrus | 167.2 | 19.4M | 30M (170.6) | 165M |
-| 12 | Ancient | Evil Santa (boss) | 183.4 | 154M | 250M (187.2) | cap (200) |
+| 1 | Uncommon | Gingerbread Man | 39.2 | 1 | 1 (40.0) | 2 |
+| 2 | Uncommon | Penguin Squad | 98.0 | 86 | 100 (100.0) | 182 |
+| 3 | Rare | Evil Elf | 118.5 | 416 | 500 (121.0) | 1.03K |
+| 4 | Rare | Nutcracker Soldier | 136.3 | 1.62K | 2K (139.0) | 4.6K |
+| 5 | Epic | Evil Skeleton | 154.0 | 6.29K | 8K (157.1) | 20.5K |
+| 6 | Legendary | Evil Snowman | 172.0 | 25.2K | 33K (175.6) | 94.4K |
+| 7 | Mythic | Ice Yeti | 196.6 | 165K | 225K (200.6) | 748K |
+| 8 | Godly | Evil Polar Bear | 216.2 | 748K | 1.05M (220.6) | 3.93M |
+| 9 | Secret | Krampus | 232.0 | 2.5M | 3.6M (236.7) | 14.8M |
+| 10 | Divine | Frost Bird | 245.6 | 7.15M | 10.5M (250.6) | 47.1M |
+| 11 | Celestial | Evil Walrus | 259.0 | 20M | 30M (264.3) | 146M |
+| 12 | Ancient | Evil Santa (boss) | 286.1 | 160M | 250M (291.9) | 1.44B |
 
-Example (issue 16): **52 Speed** = 66.9 WalkSpeed. That outruns only plot 1 (35.3); the Penguin Squad on plot 2 runs 70.6. Whether a slower player is really caught also depends on how far the enemy starts and how long the run home is: the chase lasts until the main island.
+Example: **52 Speed** = 91.5 WalkSpeed. That outruns only plot 1 (39.2); the Penguin Squad on plot 2 runs 98.0. Whether a slower player is really caught also depends on how far the enemy starts and how long the run home is: the chase lasts until the main island.
 
 ## Presents on Plots
 
 Set 2026-11-09 (`ReplicatedStorage.Shared.PresentData`):
-- Every NPC plot always holds **12 presents** at random free spots (issue 82, 2026-11-17: plots 2x longer, 162 × 400-680 studs; was 8, and 5 before 2026-11-11). **24 during the Blizzard event.** Longer plots mean longer runs home: escaping plot 12 now crosses ~6,400 studs (~35s at 187 WalkSpeed), so each steal takes more time. Speed requirements and enemy speeds are unchanged.
+- Every NPC plot always holds **16 presents** at random free spots (issue 82, 2026-11-17: plots 3x longer, 162 × 600-1020 studs; was 12 on the 2x plots, 8 before, and 5 before 2026-11-11). **32 during the Blizzard event.** Longer plots mean longer runs home: escaping plot 12 crosses ~9,500 studs (~33s at 292 WalkSpeed), so each steal takes more time. Running is faster too (Speed v4, no cap; see Speed System).
 - A present's rarity rolls on the plot's drop table (below) and its mutation on the mutation table (below) **when it appears**.
 - Despawn timer: **12-18s**, ×0.7 for each rarity step above the plot's rarity, ×0.8 Gold / ×0.65 Emerald / ×0.5 Diamond, never under 5s. A despawned or stolen present is replaced at a random spot.
 - Steal = hold E 0.5s. **One steal per run.** The plot's enemy chases the thief. The present becomes yours (saved) only when you reach the main island; caught = present lost, respawn at your base.
@@ -366,7 +368,7 @@ Built 2026-11-11 (`ReplicatedStorage.Shared.EventData`; Santa in `SantaEventData
 | :00 | Flying Santa | ~1-1.5 min flight | 3 Santa's Gifts (Special presents) dropped on 3 random plots |
 | :10 | Night | 1 min | 5x unwrap speed (1 minute = 5 minutes of unwrapping); the world goes dark |
 | :20 | Night | 1 min | 5x unwrap speed |
-| :30 | Blizzard | 10 min (until :40) | 2x mutation chance on presents that appear on plots, 2x presents per plot (16); snowstorm everywhere |
+| :30 | Blizzard | 10 min (until :40) | 2x mutation chance on presents that appear on plots, 2x presents per plot (32); snowstorm everywhere |
 | :45 | Night | 1 min | 5x unwrap speed |
 | :55 | Night | 1 min | 5x unwrap speed |
 
