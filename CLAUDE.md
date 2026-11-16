@@ -186,7 +186,15 @@ Hourly rhythm (UTC clock, same on every server): **:00 Santa** (own system, `San
   4. **Wait** for the timer, 5. **Open** ("Click the present or press E"); hidden during the luck reveal / roulette / opening animation.
   6. **Collect** (the stand's money pad, `PlotUpgradeFeedback` "cashCollected"; moves on after 60s), 7. **Upgrade** (the stand's `Panou upgrade`, "upgraded"; "not enough cash" points back at the pad for 7s), 8. **Treadmill** (ends on the first Speed gain while running) → "You're ready!" card for 5s.
   - Stages 1-5 are derived from the game state every 0.15s, so they recover from anything (present sold, caught, rejoin); 6-8 advance on their events.
-- **Look:** small card at the bottom centre (46% wide, max 440×104, bottom edge at 80% of the screen: icon, "TUTORIAL n/8", title, one line of help, progress bar, Skip with a "Sure?" confirm); over the target a bouncing gold arrow (BillboardGui, two rotated bars, no image asset) + gold `Highlight`; flowing Neon dots on the ground from the player to the target (14, raycast to the floor); an edge-of-screen arrow with the distance when the target is out of view. Sounds: `RankClimb0n` per finished stage 0.12, `UISwoosh` 0.06, `Brainrot Won` 0.14 at the end.
+- **Look v2 (2026-11-16, user: prettier, premium, fewer words, kids play this; seen in an edit-mode preview, not playtested; old script in `ServerStorage.Backups."TutorialClient_2026-11-16"`):**
+  - **Card:** chunky, at the bottom centre (42% of the screen width, aspect 3.4, 280×82 to 470×138, bottom edge at 82% of the screen). Navy gradient, faint studs, gloss, a shine sweep (in a `CornerClip`) and a shining gold border.
+  - **Icon bubble:** pops out of the left end, coloured per stage (pack icons: gift, lightning, cash, star; ⏳ emoji for the wait), with spinning rays. It bobs and tilts.
+  - **On the card:** 8 progress dots (done green, current gold and pulsing), a short title and a tiny hint, plus a pulsing key chip **E / TAP / X** (keyboard / touch / gamepad) on the steps where a prompt is pressed.
+  - **Skip:** a round X on the corner; tap it twice ("Skip?" pill).
+  - **Each finished step:** a "NICE!" / "GREAT!" / … pop above the card, with stars and a `Power Bar/Pop` 0.12. **The end:** a crown, "You're ready! / Have fun!", "YAY!" and confetti.
+  - **Texts** (all in `STAGES`): Steal a present! / Go to Plot 1 (lost: Oops! Try again! / Grab another one) · Run home! / Back to the island · Place it! / Put it on a stand (or Pick it from your bar) · Unwrapping... / Wait a moment · Open it! / Your toy is inside · Collect cash! / Step on the green pad · Upgrade your toy! / Click the upgrade sign (or Need more cash first) · Get faster! / Run on your treadmill (or Keep running!).
+  - **World:** a glowing gold double arrow over the target (the two chevrons breathe, soft glow behind) plus a gold `Highlight`. Neon dots run on the ground as before. When the target is off screen, a gold round bubble with a chevron and the distance in m sits at the screen edge.
+  - **Sounds:** `RankClimb0n` per finished stage 0.12, `UISwoosh` 0.06, `Brainrot Won` 0.14 at the end.
 - The golf tutorial (`NewPlayerTutorialService` / `NewPlayerTutorialClient`) stays disabled.
 
 ### Loading screen (rebuilt 2026-11-11, **not playtested**)
