@@ -301,7 +301,26 @@ Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting
 
 ## Advent Calendar
 
-Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. **Rewards are not decided yet:** every door is "?" and can't be opened until its rewards are set in `DailyRewardData.Days`. Opening door 24 gives the Advent Star trail. The table below is the old 7-day calendar, kept as a starting point for the 24 days (`DailyRewardData.OldWeek`).
+Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Presents are the rarity of the player's best toy (+1 where noted); boosts count down only online.
+
+| Day | Rewards | Day | Rewards |
+|---:|---|---:|---|
+| 1 | 3 spins | 13 | VIP 1 hour (real VIP: x2 Money 2h) |
+| 2 | x2 Money 15 min | 14 | 1 present +1 rarity |
+| 3 | 1 present | 15 | 7 spins |
+| 4 | x2 Speed 15 min | 16 | x2 Money 1h |
+| 5 | x2 Luck 15 min + 2 spins | 17 | 2 presents, Gold or better |
+| 6 | 1 present, Gold or better | 18 | VIP 1 hour + x2 Luck 1h |
+| 7 | 5 spins | 19 | x2 Speed 1h + 5 spins |
+| 8 | x2 Money 30 min | 20 | 3 presents |
+| 9 | 2 presents | 21 | 1 present +1 rarity, Gold or better |
+| 10 | x2 Luck 30 min | 22 | 10 spins |
+| 11 | x2 Speed 30 min + 3 spins | 23 | x2 Money 2h + x2 Luck 2h |
+| 12 | **Advent Star trail** (owned: 10 spins) + 1 present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 15 spins) |
+
+**Opening all 24 doors: VIP for 30 days** (real days, also offline): x2 Money, +50% Luck, VIP tag; never the real VIP pass. Real VIP owners get x2 Money + x2 Luck for 3 hours instead. Shown openly at the bottom of the calendar.
+
+**Broom luck:** x1.8 sits between the Skis (x1.6) and the Sled (x1.9), below the Robux Snowmobile (x2.1) and Snowboard (x2.67).
 
 **Toy drops (issue 75, 2026-11-16):** the toy from a present is an equal pick among the toys of its rarity (a 3x weight for never-found toys was tried and reverted the same day, user: every toy must have the same chance). Special toys keep their own weights.
 
@@ -389,6 +408,7 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Reindeer | +25% Luck | x1.25 | Cash, $100M (2026-11-15) |
 | Polar Bear | +50% Luck | x1.5 | Cash, $25B (2026-11-15) |
 | Santa's Sled | +75% Luck | x1.75 | Cash, $1T (2026-11-15) |
+| Broom | +80% Luck | x1.8 | Advent Calendar door 24 only (2026-11-16) |
 | Snowmobile | +110% Luck | x2.1 | Robux, R$499 (2026-11-16: below the Snowboard) |
 | VIP | +50% Luck | x1.5 | VIP gamepass (R$499) |
 | "+100% Luck" pass | +100% Luck | x2 | Robux gamepass (`PermanentMutationLuckMultiplier`) |
