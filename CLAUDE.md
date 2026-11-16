@@ -571,6 +571,7 @@ The picture in the Roblox purchase dialog is the product's `iconImageAssetId`. A
 - Skip Rebirth 1-10: were Toy Santa, now the pack rebirth icon (`Assets/UI/Shop/Shop_Rebirth.png`).
 - Snowmobile: description said +150% Luck, now "+110% Luck!" (picture = `Render_Snowmobile.png`).
 - Kept: Speed packs (shoe piles = the shop cards), Snowboard (render), trails (renders), steal products, Instant Unwrap and the ad reward (Santa gift = a present).
+**Game Pass pictures (2026-11-17, user: VIP showed the Sled, etc.):** the 5 passes had leftover pictures (VIP = sled, x2 Money and Auto Collect = golden bell, x2 Speed = treadmill, +100% Luck = Santa gift). Now the shop card art from `Assets/UI/Shop` (PATCH with `imageFile`, prices resent unchanged): VIP `Shop_Crown.png` (icon 112207322387634), x2 Money `Shop_PassMoney.png` (98078832765413), x2 Speed `Shop_PassSpeed.png` (73762468025444), +100% Luck `Shop_PassLuck.png` (91879312439348), Auto Collect `Shop_PassAuto.png` (139251848080403). All Developer Products were looked at again the same day (thumbnails): they match (steal / unwrap / ad = present, cash piles, shoe piles, wheel, rebirth, server luck globe, equipment and trail renders).
 A new product needs a matching picture; check it with `MarketplaceService:GetProductInfo(id, Enum.InfoType.Product).IconImageAssetId`.
 
 ### Shops (cash + Robux) (wired 2026-11-10, **not playtested**)
