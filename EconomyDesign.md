@@ -295,6 +295,10 @@ Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy 
 
 All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is more than half of it). Speed resets on rebirth like any Speed; a claimed reward can't be claimed again.
 
+## Free Gift (like + join the group)
+
+Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting the game and joining the group: **a present one rarity above the best toy they own** (at least Rare, at most Ancient) with a **sure Gold / Emerald / Diamond** mutation (weighted by that rarity's own odds), **+ 5 spins**. A new player gets a Rare Gold+ present (a big early boost, $150-1200/s); later it stays worth it without breaking the economy (same rule as the old daily day 7 present).
+
 ## Advent Calendar
 
 Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. **Rewards are not decided yet:** every door is "?" and can't be opened until its rewards are set in `DailyRewardData.Days`. Opening door 24 gives the Advent Star trail. The table below is the old 7-day calendar, kept as a starting point for the 24 days (`DailyRewardData.OldWeek`).
