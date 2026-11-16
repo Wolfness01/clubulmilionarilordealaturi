@@ -391,6 +391,14 @@ TRAILS = {
                    P("StarsPink", "Star", 5, 0.9, speed=(2, 5), color=(255, 110, 190), le=1, bright=1.8),
                    P("StarsBlue", "Star", 5, 0.9, speed=(2, 5), color=(100, 200, 255), le=1, bright=1.8),
                    P("Twinkles", "Twinkle", 11, 0.7, life=(0.5, 0.8), le=1, bright=2.2)]),
+    "AdventStar": dict(      # Daily Rewards: first full week (2026-11-16), not sold
+        Layers=[L("Main", "Gold", 2.7, 18, WHITE, [(0, 0), (0.75, 0.12), (1, 1)], [(0, 1), (1, 0.55)], texlength=7, le=0.4, bright=1.3),
+                L("Core", "Soft", 0.9, 9, (255, 245, 210), [(0, 0.15), (1, 1)], [(0, 1), (1, 0.5)], mode="Stretch", lift=0.05, le=1, bright=1.5),
+                L("Glow", "Soft", 0, 12, [(0, (255, 60, 70)), (0.5, (255, 210, 70)), (1, (60, 220, 110))], [(0, 0.4), (1, 1)], [(0, 1), (1, 0.8)], mode="Stretch", plane="Up", y1=2.3, le=1, bright=1.4)],
+        Particles=[P("StarsGold", "Star", 7, 1.05, speed=(2, 5), color=(255, 215, 60), rotspeed=(-120, 120), le=1, bright=1.8),
+                   P("StarsRed", "Star", 4, 0.8, speed=(2, 5), color=(255, 70, 80), rotspeed=(-120, 120), le=1, bright=1.8),
+                   P("StarsGreen", "Star", 4, 0.8, speed=(2, 5), color=(70, 230, 110), rotspeed=(-120, 120), le=1, bright=1.8),
+                   P("Twinkles", "Twinkle", 11, 0.7, life=(0.5, 0.8), color=(255, 235, 150), le=1, bright=2.2)]),
     "PresentParade": dict(
         Layers=[L("Main", "Wrap", 2.4, 14, WHITE, [(0, 0), (0.75, 0.1), (1, 1)], [(0, 1), (1, 0.7)], le=0.2)],
         Particles=[P("Presents", "Present", 6, 1.05, life=(0.8, 1.1), speed=(6, 9), accel=(0, -24, 0), spread=35, rot=(-25, 25), rotspeed=(-160, 160), le=0,
@@ -431,7 +439,7 @@ for _tid, _t in TRAILS.items():
             _c = WHITE_TINT.get(_tid, (110, 180, 255))
             _p["Color"] = [(0, _c), (1, _c)]
 
-ORDER = ["SnowDust", "CandyCane", "FrostBite", "ChristmasLights", "Aurora", "GoldenRibbon", "Starfall", "PresentParade", "Blizzard", "Frostfire"]
+ORDER = ["SnowDust", "CandyCane", "FrostBite", "ChristmasLights", "Aurora", "GoldenRibbon", "Starfall", "PresentParade", "Blizzard", "Frostfire", "AdventStar"]
 
 SPRITES = {      # particle Tex key -> local PNG for the render
     "Snowflake": os.path.join(VFX, "T_VFX_Snowflake.png"), "Twinkle": os.path.join(VFX, "T_VFX_Twinkle.png"),

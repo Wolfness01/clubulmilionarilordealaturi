@@ -295,6 +295,22 @@ Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy 
 
 All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is more than half of it). Speed resets on rebirth like any Speed; a claimed reward can't be claimed again.
 
+## Daily rewards
+
+Built 2026-11-16 (`ReplicatedStorage.Shared.DailyRewardData`). One claim every 20h; missing 48h resets to day 1. Presents are the rarity of the player's best toy (so they stay useful at every stage without breaking the economy). Boosts only count down while the player is online.
+
+| Day | Rewards |
+|---:|---|
+| 1 | 3 spins |
+| 2 | x2 Money, 30 min |
+| 3 | 1 present + x2 Speed, 15 min |
+| 4 | x2 Luck, 30 min + 3 spins |
+| 5 | 1 present with a sure mutation (Gold or better) + x2 Money, 30 min |
+| 6 | 2 presents + x2 Speed, 30 min |
+| 7 | VIP for 1 hour (x2 Money, +50% Luck, Sled lent, [VIP] tag) + 1 present one rarity up with a sure mutation + 3 spins |
+
+Real VIP owners get x2 Money for 2 hours instead of the VIP hour. The first full week also gives the exclusive **Advent Star** trail (once). Boosts stack with everything else (they multiply).
+
 ## Spin Wheel
 
 Set 2026-11-10 (`ReplicatedStorage.SpinAsset.SpinnerReward`; the wheel labels are rewritten in-game from this config).
@@ -518,6 +534,7 @@ Cosmetic only (no Speed, Luck or cash effect). 10 trails (2026-11-10; looks rewo
 | 8 | Present Parade | Robux | 99 R$ | Red wrapping paper with a gold ribbon, wrapped presents and confetti popping out |
 | 9 | Blizzard | Robux | 199 R$ | The widest: wind streaks over blue haze + a standing gale, a storm of snowflakes and gusts |
 | 10 | Frostfire | Robux | 349 R$ | Blue ice flames with an orange inner flame + a standing blaze, blue fire, embers |
+| 11 | Advent Star | Daily rewards (first full week) | Free | Gold ribbon with a soft core and a red-gold-green glow band, gold / red / green stars, twinkles (2026-11-16) |
 
 ## Income Examples
 
