@@ -412,9 +412,9 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Santa's Sled | +75% Luck | x1.75 | Cash, $1T (2026-11-15) |
 | Broom | +80% Luck | x1.8 | Advent Calendar door 24 only (2026-11-16) |
 | Snowmobile | +110% Luck | x2.1 | Robux, R$499 (2026-11-16: below the Snowboard) |
-| VIP | +50% Luck | x1.5 | VIP gamepass (R$499) |
-| "+100% Luck" pass | +100% Luck | x2 | Robux gamepass (`PermanentMutationLuckMultiplier`) |
-| Server Luck | +100% Luck | x2 | Robux, whole server, 15 min (`ServerMutationLuckMultiplier`) |
+| VIP | +50% Luck | x1.5 | VIP gamepass (R$599) |
+| "+100% Luck" pass | +100% Luck | x2 | Robux gamepass, R$449 (`PermanentMutationLuckMultiplier`) |
+| Server Luck | +100% Luck | x2 | Robux, R$349, whole server, 15 min (`ServerMutationLuckMultiplier`) |
 
 **Issue 80 (2026-11-16, user):** equipment Luck raised: Skis x1.5 → x1.6, Sled x1.75 → x1.9, Snowmobile x2 → x2.1, Snowboard x2.5 → x2.67 (cards rewritten; the cash mounts are unchanged). The charts below are kept at their round reference multipliers (x1.5, x2, x2.625, x3), so they no longer match an exact item.
 
@@ -503,7 +503,7 @@ Everything stacked (Snowboard + VIP + pass + Server Luck = x12) is capped at **x
 
 ### Equipment and VIP
 
-**VIP perks (R$499, set by the user 2026-11-10):**
+**VIP perks (R$599 since 2026-11-17, was R$499; set by the user 2026-11-10):**
 
 | Perk | In code |
 |---|---|
