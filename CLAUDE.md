@@ -623,6 +623,10 @@ Toys and presents use **live 3D icons** (user's choice over rendered PNGs): `Rep
 - **Only in the NPC plots (2026-11-15, issue 48):** `BatData.OnlyInPlots` = true: the swinger must be inside `Zones.InPlots` (the same box as SpeedService) and only players inside it can be hit (`BatService` checks on the click and again at the hit). On the main island (bases, spawn, shops) `BatClient` doesn't play the swing and shows "The bat only works outside the safe zone!" (`BatData.IslandHint`, wording changed 2026-11-16, at most every 2s). Checked in a playtest: no swing + hint on the island, normal swing in Plot 1 (the hit itself needs 2 players, not tested).
 - **Only before stealing:** during a run (`PresentRun`) the bat tool is disabled and unequipped if held. No present is taken by the bat (base-raid stealing is still TBA).
 
+### No tripping at high speed (2026-11-17, issue 85, not playtested)
+
+Running into a wall or decor at high speed made the character trip (`FallingDown`) and fall over. `StarterPlayerScripts.RampGuardClient` (which before only turned `FallingDown` off on the plot ramp) now turns `FallingDown` and `Ragdoll` off for the local character everywhere, on every spawn. Every frame (`standUp`), a character still in one of those states, or tipped over (root `UpVector.Y` < `CONFIG.UprightBelow` 0.6), is turned upright facing the same way, its spin is stopped, and it goes back to Running. Skipped while `PlatformStand` (bat stun), sitting, anchored (treadmill, rebirth cinematic) or flung by the admin panel: `AdminPanelClient` Fling sets the player attribute `AdminFlung` and turns `FallingDown` back on for 3s. Never re-enable `FallingDown` in another script.
+
 ### Hidden codes (2026-11-17, issue 13, not playtested)
 
 Three secret spots on the map: walking close shows an E / tap prompt ("Search", "???"); pressing it pops a "SECRET CODE FOUND!" card with the code, which the player then types in the Robux shop code box. Each code works once per player (saved like the other promo codes, `PlayerData` shop items `PromoCodes`).
