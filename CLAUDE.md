@@ -570,6 +570,7 @@ A premium restyle of the `Panou upgrade` panels was built and then undone, so al
     - The brag fires only from 100M.
     - The banner builds without errors.
   - Not seen drawn or heard.
+  - **Test:** `/pull <N>` (e.g. `/pull 10b`, `/pull 680m`: the toy + mutation whose N is closest) or `/pull <toy> [gold|emerald|diamond]` plays the whole case opening + crescendo without giving anything (`_G.RoulettePullTest` at the end of `StealService`; `SpeedTestCommands`, TextChatCommand `Pull_Test`, same permission as `/speed`). It arms the brag too, so `/pull 1b` also shows the server banner / chat line / fireworks (the banner only on other players' screens).
 
 ### Spin wheel animation v2 (2026-11-14, issue 27, **not playtested, sounds not listened to**)
 
