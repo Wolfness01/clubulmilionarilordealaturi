@@ -153,6 +153,7 @@ EnemySpeed[plot] = RealWalkSpeed(RequiredSpeed[plot]) * 0.98
 - All constants (40, 30, 0.98, the overrides) are tuning values in `SpeedData`; enemy speeds are computed from them. Old values: v3 `ServerStorage.Backups."SpeedData_2026-11-17"`, v2 `ServerStorage.Backups.SpeedData_2026-11-14`. **Not final:** tweak them in playtests until the chase feels right.
 
 - **Ambush + catch-up (2026-11-17):** a guard more than 80 studs away bursts out of the snow 80 studs behind the thief, and the chaser runs up to x1.5 faster while far away (x1 within 40 studs, x1.5 from 250). So the requirement matters again: on plot 6, a quarter of the requirement is caught in ~6s, a bit below it (20K) in ~18s, and the requirement escapes with the guard ~80 studs behind (`EnemyData.Defaults`).
+- **The run home ends at the bottom of the ramp** up to the island (2026-11-17): the ramp counts as the safe zone, so it never slows a runner down. Inside the plots nothing collides with players (enemies, other players, decor); only the floor and the walls.
 
 ### Speed needed to escape each enemy
 
