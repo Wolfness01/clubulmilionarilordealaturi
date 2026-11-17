@@ -97,6 +97,15 @@ Everything that only stood on display in the map now lives in **`ServerStorage.S
 - **Purchases checked:** all 111 IDs in code exist on Roblox with the right name and price; all 102 Developer Products have a receipt handler at runtime; simulated receipts granted cash once per PurchaseId (a resent one adds nothing), Speed pack, spins, Server Luck x2, Offline x10, Instant Unwrap.
 - **Receipt test hook (Studio only):** `RobuxLeaderboardService` makes `ServerStorage.ReceiptTest` (BindableFunction) in Studio: `:Invoke("Ids")` = product ids with a handler, `:Invoke("Run", player, productId, purchaseId?)` runs that handler like a real receipt (really grants, saved). `_G` from an MCP `execute_luau` is not the game's `_G`, so use this instead.
 - Known: Instant Unwrap / Offline x10 receipts that arrive with nothing to apply are acknowledged and grant nothing (the buttons only show when there is something, so only a race can hit it).
+### Server Luck announcement (2026-11-17, checked in a playtest)
+
+When someone buys Server Luck **or an admin starts it from the admin panel**, everyone sees a banner + corner effects (the old plain yellow "X just bought server luck" text in `RobuxShopClient` is gone). `StarterPlayerScripts.ServerLuckAnnounceClient` (built in code, ScreenGui `ServerLuckAnnounce`, DisplayOrder 1780, tuning in `CONFIG` + `FX`), listening to `Remotes.RobuxShopStatus` "ServerLuckPurchased" (displayName, expiresAt, userId, source = "Purchase" / "Admin"):
+- **Banner** at the top (y 0.2): navy studded card with a gold edge, the player's headshot in a gold ring with a clover badge popping over the left end (rays + glow behind), "x2 SERVER LUCK!" with a shine, "<Name> bought x2 Luck for everyone!" / "<Name> gave everyone x2 Luck!", a mint "15 MIN" pill (minutes left, so an extension shows the total). Drops in, clover + sparkle burst, twinkles on the edges, shine sweeps; after 4.8s the pill pulses twice and it slides up + fades.
+- **Corner effects:** confetti cannons (confetti, clovers, sparkles) from both bottom corners (3 shots), green / gold light beams sweeping in from both top corners, stars streaming from the top corners.
+- Sounds: `UISwoosh` 0.1, `Pop` 0.3, `Brainrot Won` 0.2.
+- Server: `RobuxShopService` sends the buyer's DisplayName; `_G.AdminServerLuck(admin)` fires the same event with source "Admin" (`AdminPanelService` passes the admin).
+- Preview from the client console: `_G.ServerLuckAnnounceTest("Admin")`.
+- Gotchas found: a `UIGradient` on a CanvasGroup tints everything inside it (put the background in its own Frame); a `UIAspectRatioConstraint` can't grow a frame whose Size is 0 on one axis (give both axes a size).
 ### Admin panel v2 (2026-11-17, server checked in a playtest; panel look not seen yet)
 
 - **Only 3 admins:** EdiedtZD, WolfnessDEV, bagzaza1337 (`Shared.AdminConfig.UserIds`; no group ranks). Only they get the panel and the crown button (right edge, or F2): the server answers `Bootstrap` only for them, so nothing of the panel is built for anyone else. Add an admin = add a UserId there.
