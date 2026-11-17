@@ -280,6 +280,36 @@ Added 2026-11-15 (`RobuxShopConfig.SpeedPacks`, Robux shop "SPEED" section). Spe
 | +500K | R$1299 | 385 |
 | +1M | R$1999 | 500 |
 
+## Toy rarity 1 in N
+
+Approved by the user on 2026-11-17 (chart artifact "Toy Rarity 1 in N"). Every toy + mutation has a "1 in N" number that is **only** shown at case opening (count-up sticker in `RouletteClient`), never on nameplates. Code: `ReplicatedStorage.Shared.ToyOdds`.
+
+It is a **rarity scale** (how hard the toy is to reach), not the exact drop chance. The real per-present chance doesn't rise with rarity because of how the plots are gated (a Divine would come out "more common" than an Uncommon), which would confuse kids.
+
+```text
+Default N = Base[rarity] * (Base[next rarity] / Base[rarity]) ^ (0.85 * f)
+    f = position inside the rarity, sorted by base income (0 = lowest earner, 1 = highest)
+Mutation N = Default N * Default% / Mutation%   (the real mutation chart of that rarity)
+Special N = 500,000 / (DropWeight / 100)        (no mutations)
+Rounded to 3 significant digits (under 100: whole numbers)
+```
+
+| Rarity | Base | Default range | Diamond multiplier | Rarest Diamond |
+|---|---:|---:|---:|---:|
+| Uncommon | 10 | 1 in 10 - 39 | ×86.5 | 1 in 3,400 |
+| Rare | 50 | 1 in 50 - 196 | ×96.7 | 1 in 19,000 |
+| Epic | 250 | 1 in 250 - 812 | ×103 | 1 in 83,600 |
+| Legendary | 1K | 1 in 1K - 3.93K | ×118 | 1 in 462K |
+| Mythic | 5K | 1 in 5K - 19.6K | ×137 | 1 in 2.69M |
+| Godly | 25K | 1 in 25K - 81.2K | ×150 | 1 in 12.2M |
+| Secret | 100K | 1 in 100K - 393K | ×182 | 1 in 71.5M |
+| Divine | 500K | 1 in 500K - 1.96M | ×230 | 1 in 452M |
+| Celestial | 2.5M | 1 in 2.5M - 8.12M | ×266 | 1 in 2.16B |
+| Ancient | 10M | 1 in 10M - 32.5M | ×313 | 1 in 10.2B |
+| Santa's Gifts | | 1 in 1.43M (Reindeer Plush) - 8.33M (Toy Santa) | none | |
+
+Gold and Emerald use the same rule (Uncommon: Gold ×11.5, Emerald ×17.3). Tier ribbon after the count: RARE! ≥ 1K, SUPER RARE! ≥ 100K, ULTRA RARE! ≥ 10M, INSANE! ≥ 1B.
+
 ## Toy Index rewards
 
 Set 2026-11-15 (`ReplicatedStorage.Shared.IndexRewardsData`). Finding every toy of a rarity (in one mutation tab) unlocks a one-time reward of cash + Speed. It's a small boost on purpose: the cash is about 1-3 minutes of that rarity's full set income (Lv.1 Default), and the Speed is about 10-15% of the plot's requirement. Mutation tabs pay more because they're much harder to complete: Gold ×2, Emerald ×4, Diamond ×8. Santa's Gifts only has the Normal tab. Since 2026-11-16 each rarity has about twice as many toys (26 Uncommon ... 11 Ancient), so completing a tab takes longer; the rewards were not changed.

@@ -538,6 +538,13 @@ A premium restyle of the `Panou upgrade` panels was built and then undone, so al
 - **Client** `StarterPlayerScripts.RouletteClient` (all UI built in code): strip of 40 cards (winner = card 34, the rest random toys of the same rarity), each card = **blacked-out** 3D icon (`IconModels` in a ViewportFrame with `ImageColor3` black), mutation, $/s (`ToyEconomy.ComputeIncome`), rarity colour bar. Spin 5.2s, ease `1-(1-u)^4`, tick per card (`UIClick`, pitch drops as it slows), centre marker, SKIP button. Landing: card pops out to the middle, two heartbeats, flash + silhouette → coloured toy that turns, spinning rays, sparkles + confetti, name / rarity / mutation / $/s, sounds `Pop`, `UISwoosh`, `Brainrot Won`; closes after 2.8s or on the "AWESOME!" button.
 - **Tuning:** `PresentData.Roulette` (`Cards`, `WinnerIndex`, `SpinSeconds`, `EasePower`, `RevealSeconds`, `MaxSeconds`). Rarity colours are a local table in `RouletteClient`.
 - Only the opener sees it. A second opening while one plays ends the first at once (its toy is placed).
+- **"1 in N" sticker (2026-11-17, numbers approved by the user, the animation not playtested):**
+  - **What it shows:** after the reveal, a sticker sits over the bottom edge of the won card: "1 IN" plus a number that climbs from 1 to the toy's N. It starts fast and slows down near the end, with a `UIClick` tick that rises in pitch. The count takes 1.2-3.5s depending on the digits.
+  - **The finish:** a pop, a star burst and a gold edge that keeps turning. A tier ribbon pops in: RARE! from 1K, SUPER RARE! from 100K, ULTRA RARE! from 10M, INSANE! from 1B. INSANE also gets a rainbow edge, a short shake and `WOOW`.
+  - **Not on nameplates:** the number is never shown anywhere else (user).
+  - **Code:** `RouletteClient.oddsBadge` (tuning in its `ODDS` table). The name / AWESOME button move down `0.11 × card height` to make room. The reveal now stays up until the count is done + `ODDS.Hold` 1.5s (3.6-5.6s; AWESOME still closes it at once).
+  - **Numbers:** `ReplicatedStorage.Shared.ToyOdds` (`Get(toyId, mutation)`, `Tier(n)`, `Commas(n)`), computed from `ToyData` + `EconomyConfig.Mutations.NormalByRarity`, so new toys get a number automatically. Formula and table in EconomyDesign.md "Toy rarity 1 in N".
+  - Checked in edit mode: the module matches the approved chart, and the sticker counts 10 / 1,860 / 32,500,000 / 10,200,000,000 with the right ribbons and no errors. Not seen drawn.
 
 ### Spin wheel animation v2 (2026-11-14, issue 27, **not playtested, sounds not listened to**)
 
