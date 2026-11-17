@@ -306,7 +306,7 @@ Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting
 
 ## Advent Calendar
 
-Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Boosts count down only online.
+Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. **Opens on 1 December** (00:00 UTC, user 2026-11-17). 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Boosts count down only online.
 
 | Day | Rewards | Day | Rewards |
 |---:|---|---:|---|
