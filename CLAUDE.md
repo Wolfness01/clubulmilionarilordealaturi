@@ -674,6 +674,23 @@ A cosmic decor for plots 10-12 was built and then undone (user: it looked awful)
 
 Running into a wall or decor at high speed made the character trip (`FallingDown`) and fall over. `StarterPlayerScripts.RampGuardClient` (which before only turned `FallingDown` off on the plot ramp) now turns `FallingDown` and `Ragdoll` off for the local character everywhere, on every spawn. Every frame (`standUp`), a character still in one of those states, or tipped over (root `UpVector.Y` < `CONFIG.UprightBelow` 0.6), is turned upright facing the same way, its spin is stopped, and it goes back to Running. Skipped while `PlatformStand` (bat stun), sitting, anchored (treadmill, rebirth cinematic) or flung by the admin panel: `AdminPanelClient` Fling sets the player attribute `AdminFlung` and turns `FallingDown` back on for 3s. Never re-enable `FallingDown` in another script.
 
+### Achievements = Roblox badges (2026-11-17, not playtested)
+
+Achievements are plain Roblox badges with **no in-game rewards and no UI of our own** (user): Roblox shows its own "badge earned" popup. 20 were approved; 5 exist so far (Roblox gives 5 free badges a day).
+
+| Badge | Badge id | Earned by |
+|---|---|---|
+| First Heist | 2336503040933082 | secure 1 stolen present |
+| Sticky Fingers | 1900075062194624 | secure 100 |
+| Master Thief | 1331913726138248 | secure 1,000 |
+| Close Call | 1428573144411811 | secure a present with the chaser < 10 studs behind (`CloseCallStuds`) |
+| Untouchable | 2649488315210642 | secure 25 in a row without being caught / dying on a run |
+
+- **Still to create (15, approved list):** Boss Raid (Plot 12 present), Santa's Helper (grab a Santa's Gift), Unwrapper (open 100), Lucky! (luck upgrade), Diamond Hands (Diamond toy), Ancient Find (Ancient toy), Against the Odds (pull rarer than 1 in 1M), Collector (50 toys found), Complete Set (any Index rarity), Millionaire ($1M/s), Full House (24 slots), Speedster (1M Speed), Reborn (first rebirth), Max Rebirth (Rebirth 10), Night Owl (open a present at Night). Each needs a new stat + event hook.
+- **Code:** config `Shared.AchievementData` (`List` = Id, Name, Stat, Goal, BadgeId; BadgeId 0 = not created, progress still counts). Server `ServerScriptService.AchievementService`: `_G.AchievementEvent(player, "Secured", { gap })` / `"RunLost"`, saved in `profile.Achievements = { Stats, Awarded }`, awards with `BadgeService:AwardBadge`, re-checks 3s after the profile loads (so a badge created later reaches players who already met it). Hooks: `StealService.finishRun` (Secured / Caught / Died), `EnemyChase` passes the escape gap to `OnEscaped(player, gap)`. Counting started 2026-11-17 (earlier steals aren't counted).
+- **Icons:** `Assets/Badges/make_badges.py` (Pillow, 512² round, pack icon on a coloured ray background + gold rim, optional count pill) → `Badge_<Id>.png`; add the next badges to its `BADGES` list.
+- **Creating badges:** the Studio Assistant has no badge-create scope (`legacy-universe.badge:manage-and-spend-robux` isn't in its MCP Permissions list), so badges are made by hand in Creator Hub (Engagement → Badges). Check an id with `BadgeService:GetBadgeInfoAsync`.
+
 ### Hidden codes (2026-11-17, issue 13, not playtested)
 
 Three secret spots on the map: walking close shows an E / tap prompt ("Search", "???"); pressing it pops a "SECRET CODE FOUND!" card with the code, which the player then types in the Robux shop code box. Each code works once per player (saved like the other promo codes, `PlayerData` shop items `PromoCodes`).
