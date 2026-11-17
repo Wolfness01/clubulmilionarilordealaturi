@@ -633,9 +633,10 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 | `ICE` | (-185.41, 369.074, 1247.512), inside an ice cube on plot 2 | Diamond Epic present (`_G.StealGivePresent`) |
 | `ALIEN` | (-38.722, 382.654, 9512.211), in a tree on plot 12 | Ancient present, mutation rolled like a plot present |
 
-- **Rewards:** `ServerScriptService.PromoCodeService` `PROMO_CODES` (new reward types `Spins` and `Present`; codes are lowercase keys, typing is case-insensitive). A failed grant isn't marked as claimed.
-- **Spots:** `ServerScriptService.SecretCodeService` `SPOTS` (code, position, reward text). At start it builds invisible 2-stud parts in `Workspace.SecretCodeSpots` with a Custom prompt (range 10, drawn by `NpcShopsController`); nothing is saved in the place. Pressing it fires `Remotes.SecretCode_Found` (code, reward text) to that player only.
-- **Card:** `StarterPlayerScripts.SecretCodeClient` (ScreenGui `SecretCodeFX`, tuning in `CONFIG`): navy panel with a gold border, gold title, the code in a pill, "Redeem it in the Shop for …!", turning rays, a shine sweep, a pop-in; `Pop` + `Brainrot Won`, closes after 7s.
+- **Rewards:** `ServerScriptService.PromoCodeService` `PROMO_CODES` (new reward types `Spins` and `Present`; codes are lowercase keys, typing is case-insensitive). **One redeem per player per code:** the code is marked claimed before the grant (grants can yield, so two fast requests can't both pass) and unmarked if the grant fails.
+- **No spoilers (user):** the card and the prompt never say what a code gives; the reward is only named in the shop's "Success!" text after redeeming.
+- **Spots:** `ServerScriptService.SecretCodeService` `SPOTS` (code, position). At start it builds invisible 2-stud parts in `Workspace.SecretCodeSpots` with a Custom prompt (range 10, drawn by `NpcShopsController`); nothing is saved in the place. Pressing it fires `Remotes.SecretCode_Found` (code) to that player only.
+- **Card:** `StarterPlayerScripts.SecretCodeClient` (ScreenGui `SecretCodeFX`, tuning in `CONFIG`): navy panel with a gold border, gold title, the code in a pill, "Redeem it in the Shop!", turning rays, a shine sweep, a pop-in; `Pop` + `Brainrot Won`, closes after 7s.
 - A new code = one entry in `PROMO_CODES` + one in `SPOTS`.
 
 ### Developer Product pictures (2026-11-16, issue 81)
