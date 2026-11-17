@@ -87,6 +87,15 @@ Everything that only stood on display in the map now lives in **`ServerStorage.S
 
 ## Systems In Detail
 
+### Admin panel v2 (2026-11-17, server checked in a playtest; panel look not seen yet)
+
+- **Only 3 admins:** EdiedtZD, WolfnessDEV, bagzaza1337 (`Shared.AdminConfig.UserIds`; no group ranks). Only they get the panel and the crown button (right edge, or F2): the server answers `Bootstrap` only for them, so nothing of the panel is built for anyone else. Add an admin = add a UserId there.
+- **Scripts:** `Shared.AdminConfig` (admins, icons from the UIverse Admin kit, ban lengths, colours), `ServerScriptService.AdminPanelService` (checks every request, `Remotes.AdminPanel_Request` / `AdminPanel_Event`), `StarterPlayerScripts.AdminPanelClient` (UI built in code, ScreenGui `AdminPanelUI`, plus fly / noclip / fling and the announcement banner for everyone).
+- **Pages:** Home (quick self powers + events), Players (kick, ban, mute, message, freeze, jail, spectate, fly, noclip, god, invisible, walk speed, jump, teleports, heal / kill / fling / explode, cash, Speed, rebirth, spins, x2 boosts, presents, toys, equipment, trails, VIP, reset save), Server (Blizzard / Night / Santa / Server Luck, announcements for this or all servers, lock, bring all, shutdown), Servers (list + join, join a player by name), Bans (ban by name, unban), Logs.
+- **Saved:** bans in DataStore `AdminPanelBans_v2` + Roblox `BanAsync`, log in `AdminPanelHistory_v2`. MessagingService topics `AdminServers_v1`, `AdminAnnounce_v1`.
+- **Patches:** `SpeedService` honours the player attribute `AdminWalkSpeed`; `RobuxShopService` exposes `_G.AdminServerLuck`.
+- Old panel: `ServerStorage.Backups."AdminPanel_2026-11-17"`.
+
 ### Toy bridge into the golf base pipeline
 
 Toys run through the existing golf base code (stands, placing, income loop, collect, upgrades, offline cash, steal, PlayerData saves) instead of a new PlotManager, so the economy and base logic stay untouched:
