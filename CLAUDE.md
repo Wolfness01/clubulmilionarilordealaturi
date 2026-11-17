@@ -711,6 +711,7 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 - **Spots:** `ServerScriptService.SecretCodeService` `SPOTS` (code, position). At start it builds invisible 2-stud parts in `Workspace.SecretCodeSpots` with a Custom prompt (range 10, drawn by `NpcShopsController`); nothing is saved in the place. Pressing it fires `Remotes.SecretCode_Found` (code) to that player only.
 - **Card:** `StarterPlayerScripts.SecretCodeClient` (ScreenGui `SecretCodeFX`, tuning in `CONFIG`): navy panel with a gold border, gold title, the code in a pill, "Redeem it in the Shop!", turning rays, a shine sweep, a pop-in; `Pop` + `Brainrot Won`, closes after 7s.
 - A new code = one entry in `PROMO_CODES` + one in `SPOTS`.
+- **Plain code `STAR` (2026-11-17, user):** +1 free spin, once per player; not hidden on the map (no `SPOTS` entry), only in `PROMO_CODES`.
 
 ### Developer Product pictures (2026-11-16, issue 81)
 
