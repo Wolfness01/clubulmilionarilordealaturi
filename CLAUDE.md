@@ -481,6 +481,8 @@ After a rebirth or a rebirth skip, `RebirthService` fires `Remotes.Rebirth_FX:Fi
 
 A premium restyle of the `Panou upgrade` panels was built and then undone, so all 56 panels have the original orange gui again. The v2 pieces are kept in `ServerStorage.Backups."UpgradePanels_2026-11-16"`, which holds the original panels and the disabled `UpgradePanelClient`, the per-state colours/icons client. Ask the user before trying again.
 
+**Blank panels fix (2026-11-17, checked in a playtest):** on every base's floor 1 the 4 panels of the x −212 row (relative to Baza 1) were turned 180° around Y (Orientation (0, 0, 30.075) instead of the template's (0, 180, −30.075)): same tilted plate, but the `SurfaceGui buton upgrade` (Face Left) was on the back, so players saw an empty orange panel. All 20 were turned 180° around their own Y and now match `ServerStorage."Platforme baze"`. Check: the gui face's normal must point toward the stand's `platforma text bani`.
+
 ### Money button press (built 2026-11-11, **not playtested**)
 
 `StarterPlayerScripts.MoneyButtonClient`: the base money pads (`Platforma bani."platforma text bani"`, a thin green plate on its brown frame `Part`; collected server-side by `PlotCollectService` Touched). On each client the plate is shown as a raised button (Size.Y +0.3, same bottom, so its top is 0.3 higher), sinks 0.3 (back to its real top) while any character's root is over it (footprint + 0.6, up to 6.5 studs above), and springs back (Back Out 0.35s) when they step off. Client only, pads within 120 studs of the camera, 30 checks/s; the server part never moves or resizes. New floors' pads are picked up via `DescendantAdded`.
