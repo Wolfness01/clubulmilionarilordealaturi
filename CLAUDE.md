@@ -538,13 +538,38 @@ A premium restyle of the `Panou upgrade` panels was built and then undone, so al
 - **Client** `StarterPlayerScripts.RouletteClient` (all UI built in code): strip of 40 cards (winner = card 34, the rest random toys of the same rarity), each card = **blacked-out** 3D icon (`IconModels` in a ViewportFrame with `ImageColor3` black), mutation, $/s (`ToyEconomy.ComputeIncome`), rarity colour bar. Spin 5.2s, ease `1-(1-u)^4`, tick per card (`UIClick`, pitch drops as it slows), centre marker, SKIP button. Landing: card pops out to the middle, two heartbeats, flash + silhouette → coloured toy that turns, spinning rays, sparkles + confetti, name / rarity / mutation / $/s, sounds `Pop`, `UISwoosh`, `Brainrot Won`; closes after 2.8s or on the "AWESOME!" button.
 - **Tuning:** `PresentData.Roulette` (`Cards`, `WinnerIndex`, `SpinSeconds`, `EasePower`, `RevealSeconds`, `MaxSeconds`). Rarity colours are a local table in `RouletteClient`.
 - Only the opener sees it. A second opening while one plays ends the first at once (its toy is placed).
-- **"1 in N" sticker (2026-11-17, numbers approved by the user, the animation not playtested):**
-  - **What it shows:** after the reveal, a sticker sits over the bottom edge of the won card: "1 IN" plus a number that climbs from 1 to the toy's N. It starts fast and slows down near the end, with a `UIClick` tick that rises in pitch. The count takes 1.2-3.5s depending on the digits.
-  - **The finish:** a pop, a star burst and a gold edge that keeps turning. A tier ribbon pops in: RARE! from 1K, SUPER RARE! from 100K, ULTRA RARE! from 10M, INSANE! from 1B. INSANE also gets a rainbow edge, a short shake and `WOOW`.
+- **"1 in N" crescendo (2026-11-17, numbers and labels chosen by the user; the animation is not playtested):**
+  - **The number:** a sticker over the bottom edge of the won card counts "1 IN 1" up to the toy's N. The count is on a log scale (value = N ^ p), fast then slowing down, with a `UIClick` tick rising in pitch. It takes 1.2-3.6s by digit count; from UNREAL! up it adds a 1.8s **drumroll**, a crawl before the last digits with heartbeats and the sticker pulsing (plus a rising `RankClimb` riser from ONE IN A BILLION!).
+  - **The label levels up live:** a big label replaces the "YOU GOT" / "NEW TOY!" header and switches every time the number passes a threshold. Each switch has its own gradient, a pop, a star burst and a note: `RankClimb01-09`, then 09 pitched up. The 16 labels (`ToyOdds.Tiers`, user): NO WAY! 1K → INCREDIBLE! 3K → ABSURD! 10K → UNBELIEVABLE! 30K → MIND-BLOWING! 100K → UNSTOPPABLE! 300K → ONE IN A MILLION! 1M → UNREAL! 3M → IMPOSSIBLE! 10M → ASTRONOMICAL! 30M → OUTRAGEOUS! 100M → INSANE! 300M → ONE IN A BILLION! 1B → GLITCHED! 3B → HACKER?! 6B → ADMIN?! 9B. Nothing shows below 1 in 1K. No Christmas wording (user).
+  - **Effects stack:** every step keeps the ones below and adds one (`OddsFX.FX` = the step each joins):
+    - 2 extra confetti bursts at the end
+    - 3 pulsing card glow
+    - 4 screen flash
+    - 5 rays take the label colour and spin faster
+    - 6 shake
+    - 7 3D label (2 depth copies, thicker outline) + pulsing aura
+    - 8 drumroll
+    - 9 screen goes almost black + spotlight + low `Bong`
+    - 10 camera FOV punch (adds only its own share)
+    - 11 server announce
+    - 12 rainbow (label, sticker edge, rays) + `WOOW`
+    - 13 white blast + bigger slam
+    - 14 glitch (red/cyan split copies of the number, scrambled digits, twitching label)
+    - 15 static bars + glitch ticks
+    - 16 ADMIN?!: everything snaps clean, then a red→gold double flash, 4 bursts and a big shake
   - **Not on nameplates:** the number is never shown anywhere else (user).
-  - **Code:** `RouletteClient.oddsBadge` (tuning in its `ODDS` table). The name / AWESOME button move down `0.11 × card height` to make room. The reveal now stays up until the count is done + `ODDS.Hold` 1.5s (3.6-5.6s; AWESOME still closes it at once).
-  - **Numbers:** `ReplicatedStorage.Shared.ToyOdds` (`Get(toyId, mutation)`, `Tier(n)`, `Commas(n)`), computed from `ToyData` + `EconomyConfig.Mutations.NormalByRarity`, so new toys get a number automatically. Formula and table in EconomyDesign.md "Toy rarity 1 in N".
-  - Checked in edit mode: the module matches the approved chart, and the sticker counts 10 / 1,860 / 32,500,000 / 10,200,000,000 with the right ribbons and no errors. Not seen drawn.
+  - **Code:** `StarterPlayerScripts.RouletteClient.OddsFX` (ModuleScript, tuning in `OddsFX.CFG` / `OddsFX.FX`; it also turns the rays while it runs), created in `RouletteClient.run`. The name / AWESOME button move down `0.11 × card height`. The reveal stays up until the show is over (3.8s for small N, up to ~10.6s for ADMIN?!; AWESOME still closes it at once). `PresentData.Roulette.MaxSeconds` 16 → 24 so the server never places the toy before the longest show ends.
+  - **Server announce (from OUTRAGEOUS!, `ToyOdds.AnnounceMin` 1e8):**
+    - When the count lands, the opener's client sends `Remotes.Roulette_Brag` (token). `StealService` (block before `HatchSave.roulette`, `HatchSave.brag[player]` = the current roulette's token, toy and mutation) checks the token once and works out N itself, then fires `Remotes.Roulette_Announce` to all.
+    - `StarterPlayerScripts.RarePullAnnounceClient`: a banner slides down at the top for everyone else (avatar, "ALEX PULLED", "1 IN 680,000,000", mutation + toy, the label chip; ScreenGui `RarePullFX`, DisplayOrder 1760, queued, 5.5s) and a coloured chat line for everyone.
+    - From INSANE! (`ToyOdds.FireworksMin` 3e8): 16 fireworks over the player's base for everyone within 1200 studs.
+  - **Numbers:** `ReplicatedStorage.Shared.ToyOdds` (`Get(toyId, mutation)`, `TierIndex(n)`, `Tier(n)`, `Commas(n)`), computed from `ToyData` + `EconomyConfig.Mutations.NormalByRarity`, so new toys get a number automatically. Formula and table in EconomyDesign.md "Toy rarity 1 in N".
+  - Checked in edit mode (UI not drawn):
+    - The module matches the approved chart.
+    - The show runs without errors for 500 / 1,860 / 3M / 32.5M / 680M / 4B / 7B / 10.2B, levels up through every label in order and lands on the right final one: none / NO WAY! / UNREAL! / ASTRONOMICAL! / INSANE! / GLITCHED! / HACKER?! / ADMIN?!.
+    - The brag fires only from 100M.
+    - The banner builds without errors.
+  - Not seen drawn or heard.
 
 ### Spin wheel animation v2 (2026-11-14, issue 27, **not playtested, sounds not listened to**)
 

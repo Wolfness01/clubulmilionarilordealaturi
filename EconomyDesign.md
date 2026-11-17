@@ -308,7 +308,7 @@ Rounded to 3 significant digits (under 100: whole numbers)
 | Ancient | 10M | 1 in 10M - 32.5M | ×313 | 1 in 10.2B |
 | Santa's Gifts | | 1 in 1.43M (Reindeer Plush) - 8.33M (Toy Santa) | none | |
 
-Gold and Emerald use the same rule (Uncommon: Gold ×11.5, Emerald ×17.3). Tier ribbon after the count: RARE! ≥ 1K, SUPER RARE! ≥ 100K, ULTRA RARE! ≥ 10M, INSANE! ≥ 1B.
+Gold and Emerald use the same rule (Uncommon: Gold ×11.5, Emerald ×17.3). Labels (they level up live while the number counts): NO WAY! 1K, INCREDIBLE! 3K, ABSURD! 10K, UNBELIEVABLE! 30K, MIND-BLOWING! 100K, UNSTOPPABLE! 300K, ONE IN A MILLION! 1M, UNREAL! 3M, IMPOSSIBLE! 10M, ASTRONOMICAL! 30M, OUTRAGEOUS! 100M (the whole server is told), INSANE! 300M (fireworks over the base), ONE IN A BILLION! 1B, GLITCHED! 3B, HACKER?! 6B, ADMIN?! 9B (only the very top Diamond Ancients).
 
 ## Toy Index rewards
 
