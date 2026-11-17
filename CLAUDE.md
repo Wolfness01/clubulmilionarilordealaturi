@@ -702,7 +702,7 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 
 | Code | Spot | Reward |
 |---|---|---|
-| `SAFE` | (-11.986, 371.567, 112.984), main island safe zone floor | 3 free spins (`_G.SpinAddTickets`) |
+| `SAFE` | (-0.2, 373.2, 117.4), main island, in the corner of the two safe-zone walls right of the Sell shop (moved 2026-11-17, user; was the middle of the strip in front of the shop) | 3 free spins (`_G.SpinAddTickets`) |
 | `ICE` | (-185.41, 369.074, 1247.512), inside an ice cube on plot 2 | Diamond Epic present (`_G.StealGivePresent`) |
 | `ALIEN` | (-38.722, 382.654, 9512.211), in a tree on plot 12 | Ancient present, mutation rolled like a plot present |
 
@@ -710,6 +710,7 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 - **No spoilers (user):** the card and the prompt never say what a code gives; the reward is only named in the shop's "Success!" text after redeeming.
 - **Spots:** `ServerScriptService.SecretCodeService` `SPOTS` (code, position). At start it builds invisible 2-stud parts in `Workspace.SecretCodeSpots` with a Custom prompt (range 10, drawn by `NpcShopsController`); nothing is saved in the place. Pressing it fires `Remotes.SecretCode_Found` (code) to that player only.
 - **Card:** `StarterPlayerScripts.SecretCodeClient` (ScreenGui `SecretCodeFX`, tuning in `CONFIG`): navy panel with a gold border, gold title, the code in a pill, "Redeem it in the Shop!", turning rays, a shine sweep, a pop-in; `Pop` + `Brainrot Won`, closes after 7s.
+- **Gone once redeemed (2026-11-17, user; checked in a playtest):** each spot part carries the attribute `SecretCode` (lowercase); `SecretCodeService` sets the player attribute `SecretCodesRedeemed` ("safe,ice") from the saved `PromoCodes` on join (waits for the profile) and `PromoCodeService` refreshes it after a successful redeem (`_G.SecretCodesSync`); `SecretCodeClient` disables those prompts locally, so a redeemed spot never shows again for that player (others still see it). Checked: redeeming SAFE turned its prompt off at once, a second redeem said "Already claimed!".
 - A new code = one entry in `PROMO_CODES` + one in `SPOTS`.
 
 ### Developer Product pictures (2026-11-16, issue 81)
