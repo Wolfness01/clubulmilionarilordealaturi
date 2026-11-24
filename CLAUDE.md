@@ -722,7 +722,7 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 - **Gone once redeemed (2026-11-17, user; checked in a playtest):** each spot part carries the attribute `SecretCode` (lowercase); `SecretCodeService` sets the player attribute `SecretCodesRedeemed` ("safe,ice") from the saved `PromoCodes` on join (waits for the profile) and `PromoCodeService` refreshes it after a successful redeem (`_G.SecretCodesSync`); `SecretCodeClient` disables those prompts locally, so a redeemed spot never shows again for that player (others still see it). Checked: redeeming SAFE turned its prompt off at once, a second redeem said "Already claimed!".
 - A new code = one entry in `PROMO_CODES` + one in `SPOTS`.
 - **Plain code `STAR` (2026-11-17, user):** +1 free spin, once per player; not hidden on the map (no `SPOTS` entry), only in `PROMO_CODES`.
-- **Plain code `TIKTOK` (2026-11-24, compile-checked, not redeemed in a test):** one **Epic present**, mutation rolled like a plot present (`RewardType = "Present"`), once per player. A first version (5 spins + x2 Money 15 min, through a new `Bundle` reward type) was too strong (user); the `Bundle` type is still in `PromoCodeService` but unused.
+- **Plain code `TIKTOK` (2026-11-24, compile-checked, not redeemed in a test):** one **Epic present** (mutation rolled like a plot present) **+ $150K** (`RewardType = "Present"` with the new optional `Cash` field, paid after the present), once per player. A first version (5 spins + x2 Money 15 min, through a new `Bundle` reward type) was too strong (user); the `Bundle` type is still in `PromoCodeService` but unused.
 
 ### Developer Product pictures (2026-11-16, issue 81)
 
