@@ -273,12 +273,41 @@ Added 2026-11-15 (`RobuxShopConfig.SpeedPacks`, Robux shop "SPEED" section). Spe
 
 | Pack | Price | Speed per Robux |
 |---|---:|---:|
-| +5K | R$49 | 102 |
-| +25K | R$149 | 168 |
-| +100K | R$399 | 251 |
-| +250K | R$799 | 313 |
-| +500K | R$1299 | 385 |
-| +1M | R$1999 | 500 |
+| +5K | R$39 | 128 |
+| +25K | R$119 | 210 |
+| +100K | R$319 | 313 |
+| +250K | R$639 | 391 |
+| +500K | R$1049 | 477 |
+| +1M | R$1599 | 625 |
+
+Prices lowered ~20% on 2026-12-03 (were 49 / 149 / 399 / 799 / 1299 / 1999), see "Robux prices (2026-12-03)".
+
+## Robux prices (2026-12-03)
+
+User: the passes were too expensive, and everything else should be a bit cheaper, except Instant Unwrap. Changed on Roblox through Open Cloud (pictures kept), and in every in-game text.
+
+**Game Passes (prices set by the user):**
+
+| Pass | Old | New | Crossed-out in the shop |
+|---|---:|---:|---:|
+| VIP | R$499 | **R$250** | R$499 |
+| x2 Money | R$399 | **R$149** | R$399 |
+| x2 Speed | R$399 | **R$149** | R$399 |
+| +100% Luck | R$349 | **R$139** | R$349 |
+| Auto Collect | R$69 | **R$29** | none (it already had a card in the Robux shop PASSES section) |
+
+**Developer Products (about 20% off):**
+
+| Product | Old | New |
+|---|---:|---:|
+| $100K / $1M / $5M / $50M / $100M cash | 39 / 69 / 99 / 199 / 299 | 29 / 55 / 79 / 159 / 239 |
+| Server Luck (crossed-out R$249) | 249 | 199 |
+| Snowboard / Snowmobile / Skis | 799 / 499 / 199 | 639 / 399 / 159 |
+| Trails Present Parade / Blizzard / Frostfire | 99 / 199 / 349 | 79 / 159 / 279 |
+| Offline Claim x10 | 69 | 55 |
+| Skip Rebirth 1-10 | 29 / 49 / 79 / 129 / 199 / 299 / 449 / 649 / 899 / 1199 | 25 / 39 / 65 / 99 / 159 / 239 / 359 / 519 / 719 / 959 |
+
+**Not changed (user):** Instant Unwrap, the ad reward and every steal product. Spin packs are off sale (wheel vaulted), so they were left alone. The old Snowboard product 3730252311 (R$619) is still for sale on Roblox but never prompted (only kept for late receipts).
 
 ## Toy rarity 1 in N
 
@@ -443,15 +472,15 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Ice Skates | – | x1 | Default |
 | Skis | +60% Luck | x1.6 | Robux, R$199 (since 2026-12-03; was the spin wheel 1%) |
 | Sled | +90% Luck | x1.9 | VIP only |
-| Snowboard | +167% Luck | x2.67 | Robux, R$799 (best equipment, 2026-11-16) |
+| Snowboard | +167% Luck | x2.67 | Robux, R$639 (best equipment; R$799 until 2026-12-03) |
 | Reindeer | +25% Luck | x1.25 | Cash, $100M (2026-11-15) |
 | Polar Bear | +50% Luck | x1.5 | Cash, $25B (2026-11-15) |
 | Santa's Sled | +75% Luck | x1.75 | Cash, $1T (2026-11-15) |
 | Broom | +80% Luck | x1.8 | Advent Calendar door 24 only (2026-11-16) |
-| Snowmobile | +110% Luck | x2.1 | Robux, R$499 (2026-11-16: below the Snowboard) |
-| VIP | +50% Luck | x1.5 | VIP gamepass (R$499, shown as a sale from R$599) |
-| "+100% Luck" pass | +100% Luck | x2 | Robux gamepass, R$349, shown as a sale from R$449 (`PermanentMutationLuckMultiplier`) |
-| Server Luck | +100% Luck | x2 | Robux, R$249 (shown as a sale from R$349), whole server, 15 min (`ServerMutationLuckMultiplier`) |
+| Snowmobile | +110% Luck | x2.1 | Robux, R$399 (below the Snowboard; R$499 until 2026-12-03) |
+| VIP | +50% Luck | x1.5 | VIP gamepass (R$250 since 2026-12-03, crossed-out R$499) |
+| "+100% Luck" pass | +100% Luck | x2 | Robux gamepass, R$139 since 2026-12-03 (crossed-out R$349) (`PermanentMutationLuckMultiplier`) |
+| Server Luck | +100% Luck | x2 | Robux, R$199 since 2026-12-03 (crossed-out R$249), whole server, 15 min (`ServerMutationLuckMultiplier`) |
 
 **Issue 80 (2026-11-16, user):** equipment Luck raised: Skis x1.5 → x1.6, Sled x1.75 → x1.9, Snowmobile x2 → x2.1, Snowboard x2.5 → x2.67 (cards rewritten; the cash mounts are unchanged). The charts below are kept at their round reference multipliers (x1.5, x2, x2.625, x3), so they no longer match an exact item.
 
@@ -540,7 +569,7 @@ Everything stacked (Snowboard + VIP + pass + Server Luck = x12) is capped at **x
 
 ### Equipment and VIP
 
-**VIP perks (R$499, shown in the store as a sale from a crossed-out R$599 since 2026-11-17; set by the user 2026-11-10):**
+**VIP perks (R$250 since 2026-12-03, crossed-out R$499 in the store; set by the user 2026-11-10):**
 
 | Perk | In code |
 |---|---|

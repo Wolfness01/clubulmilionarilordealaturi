@@ -756,6 +756,10 @@ Three secret spots on the map: walking close shows an E / tap prompt ("Search", 
 - **Plain code `STAR` (2026-11-17, user):** x2 Money for 10 min since 2026-12-03 (was +1 free spin), once per player; not hidden on the map (no `SPOTS` entry), only in `PROMO_CODES`.
 - **Plain code `TIKTOK` (2026-11-24, compile-checked, not redeemed in a test):** one **Epic present** (mutation rolled like a plot present) **+ $150K** (`RewardType = "Present"` with the new optional `Cash` field, paid after the present), once per player. A first version (5 spins + x2 Money 15 min, through a new `Bundle` reward type) was too strong (user); the `Bundle` type is still in `PromoCodeService` but unused.
 
+### Robux prices lowered (2026-12-03, user)
+
+Passes VIP R$250, x2 Money / x2 Speed R$149, +100% Luck R$139, Auto Collect R$29; every other product ~20% cheaper except Instant Unwrap, the ad reward and the steal products (full table in EconomyDesign.md "Robux prices (2026-12-03)"). The crossed-out `WasPrice` on VIP / x2 Money / x2 Speed / +100% Luck / Server Luck now shows the old real price. Updated: `RobuxShopConfig`, `ShopConfig`, `TrailData`, `EconomyConfig.Rebirth` `SkipPrice`, `VipClient` (hardcoded "R$250"), the button texts in `robux shop`, `Shops.Trails` / `Shops.Equipment` and the offline x10 tag. Checked against Open Cloud; not bought live. **Changing a Developer Product price without changing its picture:** `PATCH /developer-products/v2/universes/10775433835/developer-products/<id>` multipart with body `{"price":"N"}` and any approved image sent as the file field `unusedField` (not `imageFile`), the same trick as for Game Passes. `GetProductInfo` in Studio stays cached for a while; read the price with `GET .../developer-products/<id>/creator`.
+
 ### Developer Product pictures (2026-11-16, issue 81)
 
 The picture in the Roblox purchase dialog is the product's `iconImageAssetId`. All products were checked; the wrong ones were replaced (`PATCH /developer-products/v2/universes/10775433835/developer-products/<id>`, multipart with `imageFile`, files in `Assets/UI/Shop` or `Renders`):
