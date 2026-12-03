@@ -379,7 +379,7 @@ Real VIP owners get x2 Money for 2 hours instead of the VIP hour. The first full
 
 ## Spin Wheel (vaulted 2026-12-03)
 
-**Vaulted (user, 2026-12-03):** the wheel is off. Leftover tickets became $25K each (once), the spin packs are off sale, and the Skis are a Robux product (R$199). The table below is the old wheel, kept for reference.
+**Vaulted (user, 2026-12-03):** the wheel is off. Leftover tickets give nothing (a $25K-per-ticket payout was built and turned off the same day, user: the wheel going away is no reason to hand out money), the spin packs are off sale, and the Skis are a Robux product (R$199). The table below is the old wheel, kept for reference.
 
 Set 2026-11-10 (`ReplicatedStorage.SpinAsset.SpinnerReward`; the wheel labels are rewritten in-game from this config).
 
