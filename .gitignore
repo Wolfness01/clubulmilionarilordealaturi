@@ -18,3 +18,8 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# TikTok recordings and renders stay local
+Renders/TikTok/raw/
+Renders/TikTok/work/
+Renders/TikTok/**/*.mp4

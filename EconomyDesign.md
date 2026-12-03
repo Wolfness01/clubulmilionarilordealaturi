@@ -203,20 +203,20 @@ Set 2026-11-09 (`ReplicatedStorage.Shared.PresentData`):
 
 ### Instant Unwrap prices (Robux)
 
-Price = rarity base × mutation multiplier (Gold 1.25, Emerald 1.5, Diamond 2), rounded **up** to the next of 18 tiers (9, 15, 19, 25, 39, 49, 59, 75, 79, 99, 119, 149, 199, 249, 299, 399, 449, 599). Each tier is one Developer Product, "Instant Unwrap <price>" (created 2026-11-10; IDs in `PresentData.InstantUnwrap.ProductIds` and CLAUDE.md "Unwrapping and opening"). Special presents use the R$149 tier.
+**-25% since 2026-12-03 (user).** Price = rarity base × mutation multiplier (Gold 1.25, Emerald 1.5, Diamond 2), rounded **up** to the next of the 18 old tiers (9, 15, 19, 25, 39, 49, 59, 75, 79, 99, 119, 149, 199, 249, 299, 399, 449, 599), then mapped to its discounted price (7, 11, 14, 19, 29, 37, 44, 56, 59, 74, 89, 112, 149, 187, 224, 299, 337, 449; `PresentData.InstantUnwrap.Discount`). Each tier is one Developer Product, "Instant Unwrap <price>" (created 2026-11-10, re-priced 2026-12-03 with the same IDs; `PresentData.InstantUnwrap.ProductIds`). Special presents use the R$112 tier.
 
 | Rarity | Default | Gold | Emerald | Diamond |
 |---|---:|---:|---:|---:|
-| Uncommon | 9 | 15 | 15 | 19 |
-| Rare | 15 | 19 | 25 | 39 |
-| Epic | 25 | 39 | 39 | 59 |
-| Legendary | 39 | 49 | 59 | 99 |
-| Mythic | 59 | 75 | 99 | 119 |
-| Godly | 79 | 99 | 119 | 199 |
-| Secret | 99 | 149 | 149 | 199 |
-| Divine | 149 | 199 | 249 | 299 |
-| Celestial | 199 | 249 | 299 | 399 |
-| Ancient | 299 | 399 | 449 | 599 |
+| Uncommon | 7 | 11 | 11 | 14 |
+| Rare | 11 | 14 | 19 | 29 |
+| Epic | 19 | 29 | 29 | 44 |
+| Legendary | 29 | 37 | 44 | 74 |
+| Mythic | 44 | 56 | 74 | 89 |
+| Godly | 59 | 74 | 89 | 149 |
+| Secret | 74 | 112 | 112 | 149 |
+| Divine | 112 | 149 | 187 | 224 |
+| Celestial | 149 | 187 | 224 | 299 |
+| Ancient | 224 | 299 | 337 | 449 |
 
 ## Drop Chances
 
@@ -332,28 +332,28 @@ All 41 rewards add up to about $41.8B cash and 544M Speed (the Diamond tab is mo
 
 ## Free Gift (like + join the group)
 
-Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting the game and joining the group: **x2 Money for 10 min + 2 spins** (issue 83, 2026-11-16; was x2 Money + x2 Speed for 15 min each) (the same timed boosts as the daily calendar: they count down only while online and stack with everything). A first version gave a present one rarity above the best toy + 5 spins; the user found it too strong for a new player (a Celestial present early on), so it became a small, short boost.
+Built 2026-11-16 (`Shared.FreeGiftData`). Once per player ever, after favoriting the game and joining the group: **x2 Money for 10 min + 1 Rare present** (2026-12-03: the present replaced the 2 spins when the wheel was vaulted; issue 83, 2026-11-16: was x2 Money + x2 Speed for 15 min each) (the same timed boosts as the daily calendar: they count down only while online and stack with everything). A first version gave a present one rarity above the best toy + 5 spins; the user found it too strong for a new player (a Celestial present early on), so it became a small, short boost.
 
 ## Advent Calendar
 
-Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. **Opens on 1 December** (00:00 UTC, user 2026-11-17). 24 doors, one every 20h, in order; missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Boosts count down only online.
+Built 2026-11-16 (issue 72), replaces the 7-day daily rewards below. **Opens on 1 December** (00:00 UTC, user 2026-11-17). 24 doors; **door N opens on December N** (date sync since 2026-12-03: a player who starts on the 3rd opens doors 1-3 at once, in order); missing a day resets nothing. Rewards set 2026-11-16 (`DailyRewardData.Days`); the doors only show black silhouettes, except the Broom on door 24, which players can recognise. Boosts count down only online.
 
 | Day | Rewards | Day | Rewards |
 |---:|---|---:|---|
-| 1 | 2 spins | 13 | 4 spins |
+| 1 | 1 Rare present | 13 | x2 Luck 30 min |
 | 2 | 1 Rare present | 14 | 2 Legendary presents, Gold or better |
 | 3 | x2 Money 30 min | 15 | x2 Speed 1h |
-| 4 | 3 spins | 16 | 2 Mythic presents |
-| 5 | 1 Rare present, Gold or better | 17 | 5 spins |
+| 4 | x2 Speed 30 min | 16 | 2 Mythic presents |
+| 5 | 1 Rare present, Gold or better | 17 | 1 Godly present |
 | 6 | 2 Epic presents | 18 | 1 Godly present, Gold or better |
-| 7 | 3 spins | 19 | 2 Mythic presents |
-| 8 | x2 Luck 30 min | 20 | x2 Money 1h + 3 spins |
+| 7 | 1 Epic present, Gold or better | 19 | 2 Mythic presents |
+| 8 | x2 Luck 30 min | 20 | x2 Money 1h + 1 Mythic present, Gold or better |
 | 9 | 2 Epic presents | 21 | 2 Godly presents |
-| 10 | 3 spins | 22 | 5 spins |
+| 10 | x2 Money 45 min | 22 | 1 Secret present |
 | 11 | 1 Legendary present | 23 | 1 Secret present, Gold or better |
-| 12 | **Advent Star trail** (owned: 5 spins) + 1 Legendary present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 10 spins) |
+| 12 | **Advent Star trail** (owned: 1 Legendary present, Gold or better) + 1 Legendary present | 24 | **Broom** equipment, +80% Luck, exclusive (owned: 1 Divine present) |
 
-No VIP hours on the doors, only 4 timed x2 boosts and 28 spins in all (user, 2026-11-16: too many x2s and spins). Presents have a **fixed rarity per door** (`Rarity` on the reward) that climbs from Rare to Secret, the same for every player (the first table used the rarity of the player's best toy).
+No VIP hours on the doors. The 9 spin doors were replaced on 2026-12-03 (spin wheel vaulted) by presents and short x2 boosts. Presents have a **fixed rarity per door** (`Rarity` on the reward) that climbs from Rare to Secret, the same for every player (the first table used the rarity of the player's best toy).
 
 **Opening all 24 doors: VIP for 30 days** (real days, also offline): x2 Money, +50% Luck, VIP tag; never the real VIP pass. Real VIP owners get x2 Money + x2 Luck for 3 hours instead. Shown openly at the bottom of the calendar.
 
@@ -377,7 +377,9 @@ Built 2026-11-16 (`ReplicatedStorage.Shared.DailyRewardData`). One claim every 2
 
 Real VIP owners get x2 Money for 2 hours instead of the VIP hour. The first full week also gives the exclusive **Advent Star** trail (once). Boosts stack with everything else (they multiply).
 
-## Spin Wheel
+## Spin Wheel (vaulted 2026-12-03)
+
+**Vaulted (user, 2026-12-03):** the wheel is off. Leftover tickets give nothing (a $25K-per-ticket payout was built and turned off the same day, user: the wheel going away is no reason to hand out money), the spin packs are off sale, and the Skis are a Robux product (R$199). The table below is the old wheel, kept for reference.
 
 Set 2026-11-10 (`ReplicatedStorage.SpinAsset.SpinnerReward`; the wheel labels are rewritten in-game from this config).
 
@@ -439,7 +441,7 @@ Luck multiplies the Gold, Emerald and Diamond chances of a rarity; Default loses
 | Source | Card | Multiplier | How you get it |
 |---|---|---:|---|
 | Ice Skates | – | x1 | Default |
-| Skis | +60% Luck | x1.6 | Spin wheel, 1% (duplicate = $100M) |
+| Skis | +60% Luck | x1.6 | Robux, R$199 (since 2026-12-03; was the spin wheel 1%) |
 | Sled | +90% Luck | x1.9 | VIP only |
 | Snowboard | +167% Luck | x2.67 | Robux, R$799 (best equipment, 2026-11-16) |
 | Reindeer | +25% Luck | x1.25 | Cash, $100M (2026-11-15) |
@@ -544,7 +546,7 @@ Everything stacked (Snowboard + VIP + pass + Server Luck = x12) is capped at **x
 |---|---|
 | VIP tag above the head | Built (`OwnerRankService`, "[VIP]" nameplate) |
 | +50% Luck (x1.5, multiplies the equipment) | Built 2026-11-10: `LuckData.VipMultiplier` (reads player attribute `IsVIP`) |
-| 2x free spins at the wheel, permanent | Built 2026-11-10: `LuckyWheel.SpinnerServerHandler` gives VIPs 2 tickets per regen instead of 1 (every 5 min online, cap 10) |
+| **x1.25 unwrap speed** (2026-12-03, replaced "2x free spins" when the wheel was vaulted) | Built: `PresentData.VipUnwrapSpeed`, multiplied with the rebirth unwrap speed (real VIP only) |
 | Sled (VIP-only equipment) | `ShopPurchaseService` grants the Sled to VIPs; Equipment shop card says "VIP" |
 | **x2 Money** (2026-11-16, user) | Built: `PlayerData.GetMoneyMultiplier` multiplies by 2 for `IsVIP` (live income, offline cash, Rebirth panel numbers via `RebirthService`); stacks with rebirth, friend boost and the x2 Money pass (all multiply). Golf's old +0.5 on the rebirth multiplier stays removed. Store VIP card shows a "2x MONEY" chip |
 
